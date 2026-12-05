@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1e3a5f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>ميزان — اختبارات محاسبية</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">
+    <img src="img/icon-192.png" alt="ميزان" class="brand-logo">
+    <div>
+      <div class="brand-name">ميزان</div>
+      <div class="brand-sub">اختبارات محاسبية</div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="view active" id="view-home">
+    <div class="card mock-card">
+      <div class="card-title">اختبار تجريبي شامل</div>
+      <p class="muted">٢٠ سؤالًا عشوائيًا من كل المواضيع بمؤقت ٢٠ دقيقة</p>
+      <button class="btn" id="mockBtn">ابدأ الاختبار التجريبي</button>
+      <div class="mock-best" id="mockBest"></div>
+    </div>
+    <div class="card-title sect">المواضيع</div>
+    <div id="topicList"></div>
+  </section>
+
+  <section class="view" id="view-levels">
+    <div class="reader-head">
+      <button class="btn ghost" id="lvlBack">‹ المواضيع</button>
+      <div class="reader-title" id="lvlTopicName"></div>
+      <span></span>
+    </div>
+    <div id="levelList"></div>
+  </section>
+
+  <section class="view" id="view-quiz">
+    <div class="quiz-head">
+      <div class="quiz-prog-text" id="quizProg"></div>
+      <div class="quiz-timer" id="quizTimer" style="display:none"></div>
+    </div>
+    <div class="quiz-bar"><i id="quizBarFill"></i></div>
+    <div class="card q-card">
+      <div class="q-text" id="qText"></div>
+      <div id="qOpts"></div>
+      <div class="q-exp" id="qExp" style="display:none"></div>
+      <button class="btn" id="qNext" style="display:none">التالي</button>
+    </div>
+  </section>
+
+  <section class="view" id="view-result">
+    <div class="card result-card">
+      <div class="res-score" id="resScore"></div>
+      <div class="res-msg" id="resMsg"></div>
+      <div class="res-detail" id="resDetail"></div>
+      <div class="res-btns">
+        <button class="btn" id="resRetry">إعادة</button>
+        <button class="btn ghost" id="resReview">مراجعة الأخطاء</button>
+        <button class="btn ghost" id="resHome">الرئيسية</button>
+      </div>
+    </div>
+    <div id="reviewList"></div>
+  </section>
+
+</main>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>
