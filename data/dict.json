@@ -2,681 +2,817 @@
  {
   "ar": "محاسبة",
   "en": "Accounting",
-  "d": "تسجيل وقياس وتوصيل المعلومات المالية عن المنشأة"
+  "d": "تسجيل وقياس وتوصيل المعلومات المالية عن المنشأة",
+  "de": "Recording, measuring and communicating the entity's financial information"
  },
  {
   "ar": "قيد اليومية",
   "en": "Journal Entry",
-  "d": "تسجيل العملية المالية بصيغة مدين/دائن في دفتر اليومية"
+  "d": "تسجيل العملية المالية بصيغة مدين/دائن في دفتر اليومية",
+  "de": "Recording a financial transaction in debit/credit form in the journal"
  },
  {
   "ar": "الأستاذ العام",
   "en": "General Ledger",
-  "d": "سجل يجمع كل حسابات المنشأة وحركاتها"
+  "d": "سجل يجمع كل حسابات المنشأة وحركاتها",
+  "de": "A record that gathers all the entity's accounts and their movements"
  },
  {
   "ar": "ميزان المراجعة",
   "en": "Trial Balance",
-  "d": "قائمة أرصدة الحسابات للتحقق من توازن المدين والدائن"
+  "d": "قائمة أرصدة الحسابات للتحقق من توازن المدين والدائن",
+  "de": "A list of account balances checking that debits equal credits"
  },
  {
   "ar": "الأصول",
   "en": "Assets",
-  "d": "موارد تملكها المنشأة وتتوقع منفعة منها"
+  "d": "موارد تملكها المنشأة وتتوقع منفعة منها",
+  "de": "Resources the entity owns and expects future benefit from"
  },
  {
   "ar": "الأصول المتداولة",
   "en": "Current Assets",
-  "d": "أصول يتوقع تحويلها لنقد خلال سنة (نقدية، مخزون، ذمم)"
+  "d": "أصول يتوقع تحويلها لنقد خلال سنة (نقدية، مخزون، ذمم)",
+  "de": "Assets expected to turn to cash within a year (cash, inventory, receivables)"
  },
  {
   "ar": "الأصول الثابتة",
   "en": "Fixed Assets",
-  "d": "أصول طويلة الأجل تستخدم في التشغيل (مبانٍ، آلات)"
+  "d": "أصول طويلة الأجل تستخدم في التشغيل (مبانٍ، آلات)",
+  "de": "Long-term assets used in operations (buildings, machines)"
  },
  {
   "ar": "الأصول غير الملموسة",
   "en": "Intangible Assets",
-  "d": "أصول لا مادية (شهرة، براءات اختراع، علامات تجارية)"
+  "d": "أصول لا مادية (شهرة، براءات اختراع، علامات تجارية)",
+  "de": "Non-physical assets (goodwill, patents, trademarks)"
  },
  {
   "ar": "الالتزامات",
   "en": "Liabilities",
-  "d": "ديون والتزامات المنشأة تجاه الغير"
+  "d": "ديون والتزامات المنشأة تجاه الغير",
+  "de": "The entity's debts and obligations to others"
  },
  {
   "ar": "الالتزامات المتداولة",
   "en": "Current Liabilities",
-  "d": "التزامات مستحقة السداد خلال سنة"
+  "d": "التزامات مستحقة السداد خلال سنة",
+  "de": "Obligations due for settlement within one year"
  },
  {
   "ar": "حقوق الملكية",
   "en": "Equity",
-  "d": "حصة المالك في الأصول بعد خصم الالتزامات"
+  "d": "حصة المالك في الأصول بعد خصم الالتزامات",
+  "de": "The owner's stake in assets after deducting liabilities"
  },
  {
   "ar": "رأس المال",
   "en": "Capital",
-  "d": "ما استثمره المالك في المنشأة"
+  "d": "ما استثمره المالك في المنشأة",
+  "de": "What the owner has invested in the entity"
  },
  {
   "ar": "الأرباح المحتجزة",
   "en": "Retained Earnings",
-  "d": "أرباح متراكمة لم توزع على المالكين"
+  "d": "أرباح متراكمة لم توزع على المالكين",
+  "de": "Accumulated profits not distributed to owners"
  },
  {
   "ar": "المسحوبات",
   "en": "Drawings",
-  "d": "ما يسحبه المالك لاستخدامه الشخصي"
+  "d": "ما يسحبه المالك لاستخدامه الشخصي",
+  "de": "What the owner withdraws for personal use"
  },
  {
   "ar": "الإيرادات",
   "en": "Revenue",
-  "d": "ما تحققه المنشأة من بيع سلع أو خدمات"
+  "d": "ما تحققه المنشأة من بيع سلع أو خدمات",
+  "de": "What the entity earns from selling goods or services"
  },
  {
   "ar": "المصروفات",
   "en": "Expenses",
-  "d": "تكاليف تتحملها المنشأة لتحقيق الإيرادات"
+  "d": "تكاليف تتحملها المنشأة لتحقيق الإيرادات",
+  "de": "Costs the entity bears to generate revenues"
  },
  {
   "ar": "صافي الربح",
   "en": "Net Income",
-  "d": "الإيرادات ناقص المصروفات عن الفترة"
+  "d": "الإيرادات ناقص المصروفات عن الفترة",
+  "de": "Revenues minus expenses for the period"
  },
  {
   "ar": "مجمل الربح",
   "en": "Gross Profit",
-  "d": "المبيعات ناقص تكلفة البضاعة المباعة"
+  "d": "المبيعات ناقص تكلفة البضاعة المباعة",
+  "de": "Sales minus cost of goods sold"
  },
  {
   "ar": "قائمة الدخل",
   "en": "Income Statement",
-  "d": "قائمة تعرض إيرادات ومصروفات فترة ونتيجتها"
+  "d": "قائمة تعرض إيرادات ومصروفات فترة ونتيجتها",
+  "de": "A statement showing a period's revenues, expenses and its result"
  },
  {
   "ar": "قائمة المركز المالي",
   "en": "Balance Sheet",
-  "d": "قائمة تعرض الأصول والالتزامات وحقوق الملكية في تاريخ معين"
+  "d": "قائمة تعرض الأصول والالتزامات وحقوق الملكية في تاريخ معين",
+  "de": "A statement showing assets, liabilities and equity at a specific date"
  },
  {
   "ar": "قائمة التدفقات النقدية",
   "en": "Cash Flow Statement",
-  "d": "قائمة تعرض حركة النقد تشغيليًا واستثماريًا وتمويليًا"
+  "d": "قائمة تعرض حركة النقد تشغيليًا واستثماريًا وتمويليًا",
+  "de": "A statement showing cash movement: operating, investing and financing"
  },
  {
   "ar": "قائمة التغير في حقوق الملكية",
   "en": "Statement of Changes in Equity",
-  "d": "توضح حركة حقوق الملكية خلال الفترة"
+  "d": "توضح حركة حقوق الملكية خلال الفترة",
+  "de": "Shows the movement of equity during the period"
  },
  {
   "ar": "النقدية",
   "en": "Cash",
-  "d": "النقد بالصندوق والحسابات البنكية الجارية"
+  "d": "النقد بالصندوق والحسابات البنكية الجارية",
+  "de": "Cash on hand and current bank accounts"
  },
  {
   "ar": "الذمم المدينة",
   "en": "Accounts Receivable",
-  "d": "مستحقات على العملاء عن مبيعات آجلة"
+  "d": "مستحقات على العملاء عن مبيعات آجلة",
+  "de": "Amounts owed by customers from credit sales"
  },
  {
   "ar": "الذمم الدائنة",
   "en": "Accounts Payable",
-  "d": "مستحقات للموردين عن مشتريات آجلة"
+  "d": "مستحقات للموردين عن مشتريات آجلة",
+  "de": "Amounts owed to suppliers from credit purchases"
  },
  {
   "ar": "أوراق القبض",
   "en": "Notes Receivable",
-  "d": "التزامات كتابية مستحقة للمنشأة (كمبيالات مثلًا)"
+  "d": "التزامات كتابية مستحقة للمنشأة (كمبيالات مثلًا)",
+  "de": "Written obligations owed to the entity (e.g. promissory notes)"
  },
  {
   "ar": "أوراق الدفع",
   "en": "Notes Payable",
-  "d": "التزامات كتابية على المنشأة"
+  "d": "التزامات كتابية على المنشأة",
+  "de": "Written obligations owed by the entity"
  },
  {
   "ar": "المخزون",
   "en": "Inventory",
-  "d": "بضاعة معدة للبيع أو مواد للإنتاج"
+  "d": "بضاعة معدة للبيع أو مواد للإنتاج",
+  "de": "Goods held for sale or materials for production"
  },
  {
   "ar": "مخزون أول المدة",
   "en": "Beginning Inventory",
-  "d": "رصيد المخزون في بداية الفترة"
+  "d": "رصيد المخزون في بداية الفترة",
+  "de": "The inventory balance at the start of the period"
  },
  {
   "ar": "مخزون آخر المدة",
   "en": "Ending Inventory",
-  "d": "رصيد المخزون في نهاية الفترة"
+  "d": "رصيد المخزون في نهاية الفترة",
+  "de": "The inventory balance at the end of the period"
  },
  {
   "ar": "تكلفة البضاعة المباعة",
   "en": "Cost of Goods Sold (COGS)",
-  "d": "تكلفة البضاعة التي بيعت فعلًا خلال الفترة"
+  "d": "تكلفة البضاعة التي بيعت فعلًا خلال الفترة",
+  "de": "The cost of goods actually sold during the period"
  },
  {
   "ar": "الوارد أولًا صادر أولًا",
   "en": "FIFO",
-  "d": "تقييم المخزون على أساس أن الأقدم يباع أولًا"
+  "d": "تقييم المخزون على أساس أن الأقدم يباع أولًا",
+  "de": "Valuing inventory on the basis that the oldest is sold first"
  },
  {
   "ar": "المتوسط المرجح",
   "en": "Weighted Average",
-  "d": "تقييم المخزون بمتوسط تكلفة الوحدة"
+  "d": "تقييم المخزون بمتوسط تكلفة الوحدة",
+  "de": "Valuing inventory at the average unit cost"
  },
  {
   "ar": "الإهلاك",
   "en": "Depreciation",
-  "d": "توزيع تكلفة الأصل الثابت على سنوات عمره الإنتاجي"
+  "d": "توزيع تكلفة الأصل الثابت على سنوات عمره الإنتاجي",
+  "de": "Spreading a fixed asset's cost over the years of its useful life"
  },
  {
   "ar": "مجمع الإهلاك",
   "en": "Accumulated Depreciation",
-  "d": "إجمالي الإهلاك المتراكم على الأصل، يخصم من تكلفته"
+  "d": "إجمالي الإهلاك المتراكم على الأصل، يخصم من تكلفته",
+  "de": "Total depreciation accumulated on an asset, deducted from its cost"
  },
  {
   "ar": "القيمة الدفترية",
   "en": "Book Value",
-  "d": "تكلفة الأصل ناقص مجمع إهلاكه"
+  "d": "تكلفة الأصل ناقص مجمع إهلاكه",
+  "de": "An asset's cost minus its accumulated depreciation"
  },
  {
   "ar": "العمر الإنتاجي",
   "en": "Useful Life",
-  "d": "المدة المتوقع استفادة المنشأة من الأصل"
+  "d": "المدة المتوقع استفادة المنشأة من الأصل",
+  "de": "The period the entity is expected to benefit from the asset"
  },
  {
   "ar": "قيمة الخردة",
   "en": "Salvage Value",
-  "d": "القيمة المتوقعة للأصل في نهاية عمره الإنتاجي"
+  "d": "القيمة المتوقعة للأصل في نهاية عمره الإنتاجي",
+  "de": "The asset's expected value at the end of its useful life"
  },
  {
   "ar": "طريقة القسط الثابت",
   "en": "Straight-Line Method",
-  "d": "إهلاك بقسط سنوي متساوٍ"
+  "d": "إهلاك بقسط سنوي متساوٍ",
+  "de": "Depreciation in equal annual installments"
  },
  {
   "ar": "الرصيد المتناقص",
   "en": "Declining Balance",
-  "d": "إهلاك بنسبة ثابتة من القيمة الدفترية"
+  "d": "إهلاك بنسبة ثابتة من القيمة الدفترية",
+  "de": "Depreciation at a fixed percentage of the book value"
  },
  {
   "ar": "الاستهلاك (الموارد الطبيعية)",
   "en": "Depletion",
-  "d": "توزيع تكلفة الموارد الطبيعية على استخراجها"
+  "d": "توزيع تكلفة الموارد الطبيعية على استخراجها",
+  "de": "Allocating the cost of natural resources over their extraction"
  },
  {
   "ar": "الإطفاء",
   "en": "Amortization",
-  "d": "توزيع تكلفة الأصول غير الملموسة على عمرها"
+  "d": "توزيع تكلفة الأصول غير الملموسة على عمرها",
+  "de": "Spreading the cost of intangible assets over their lives"
  },
  {
   "ar": "أساس الاستحقاق",
   "en": "Accrual Basis",
-  "d": "تسجيل الإيراد عند تحققه والمصروف عند استحقاقه"
+  "d": "تسجيل الإيراد عند تحققه والمصروف عند استحقاقه",
+  "de": "Recording revenue when earned and expense when incurred"
  },
  {
   "ar": "الأساس النقدي",
   "en": "Cash Basis",
-  "d": "تسجيل العمليات عند القبض والدفع فقط"
+  "d": "تسجيل العمليات عند القبض والدفع فقط",
+  "de": "Recording transactions only on collection and payment"
  },
  {
   "ar": "مصروف مقدم",
   "en": "Prepaid Expense",
-  "d": "مصروف مدفوع عن فترة قادمة، يعامل كأصل"
+  "d": "مصروف مدفوع عن فترة قادمة، يعامل كأصل",
+  "de": "An expense paid for a coming period, treated as an asset"
  },
  {
   "ar": "مصروف مستحق",
   "en": "Accrued Expense",
-  "d": "مصروف مستحق الأداء ولم يدفع بعد، يعامل كالتزام"
+  "d": "مصروف مستحق الأداء ولم يدفع بعد، يعامل كالتزام",
+  "de": "An expense incurred but not yet paid, treated as a liability"
  },
  {
   "ar": "إيراد مقدم",
   "en": "Unearned Revenue",
-  "d": "نقد مقبوض عن خدمة لم تقدم بعد، يعامل كالتزام"
+  "d": "نقد مقبوض عن خدمة لم تقدم بعد، يعامل كالتزام",
+  "de": "Cash collected for a service not yet delivered, treated as a liability"
  },
  {
   "ar": "إيراد مستحق",
   "en": "Accrued Revenue",
-  "d": "إيراد تحقق ولم يقبض بعد، يعامل كأصل"
+  "d": "إيراد تحقق ولم يقبض بعد، يعامل كأصل",
+  "de": "Revenue earned but not yet collected, treated as an asset"
  },
  {
   "ar": "قيود التسوية",
   "en": "Adjusting Entries",
-  "d": "قيود نهاية الفترة لتحميل كل فترة ما يخصها"
+  "d": "قيود نهاية الفترة لتحميل كل فترة ما يخصها",
+  "de": "Period-end entries charging each period with what belongs to it"
  },
  {
   "ar": "قيود الإقفال",
   "en": "Closing Entries",
-  "d": "قيود إقفال الإيرادات والمصروفات في حساب الأرباح"
+  "d": "قيود إقفال الإيرادات والمصروفات في حساب الأرباح",
+  "de": "Entries closing revenues and expenses into the profit account"
  },
  {
   "ar": "مخصص الديون المشكوك فيها",
   "en": "Allowance for Doubtful Accounts",
-  "d": "تقدير الديون التي قد لا تحصل، يخصم من الذمم"
+  "d": "تقدير الديون التي قد لا تحصل، يخصم من الذمم",
+  "de": "An estimate of debts that may not be collected, deducted from receivables"
  },
  {
   "ar": "إعدام الدين",
   "en": "Write-off",
-  "d": "إزالة دين يائس من الذمم مقابل المخصص"
+  "d": "إزالة دين يائس من الذمم مقابل المخصص",
+  "de": "Removing a hopeless debt from receivables against the allowance"
  },
  {
   "ar": "ضريبة القيمة المضافة",
   "en": "Value Added Tax (VAT)",
-  "d": "ضريبة غير مباشرة 15% في السعودية على معظم السلع والخدمات"
+  "d": "ضريبة غير مباشرة 15% في السعودية على معظم السلع والخدمات",
+  "de": "An indirect 15% tax in Saudi Arabia on most goods and services"
  },
  {
   "ar": "ضريبة المخرجات",
   "en": "Output VAT",
-  "d": "الضريبة المحصلة من العملاء على المبيعات"
+  "d": "الضريبة المحصلة من العملاء على المبيعات",
+  "de": "The tax collected from customers on sales"
  },
  {
   "ar": "ضريبة المدخلات",
   "en": "Input VAT",
-  "d": "الضريبة المدفوعة للموردين وتكون قابلة للخصم"
+  "d": "الضريبة المدفوعة للموردين وتكون قابلة للخصم",
+  "de": "The tax paid to suppliers, which is deductible"
  },
  {
   "ar": "الإقرار الضريبي",
   "en": "Tax Return",
-  "d": "النموذج الدوري المرفوع للهيئة بصافي الضريبة"
+  "d": "النموذج الدوري المرفوع للهيئة بصافي الضريبة",
+  "de": "The periodic form filed with the authority for the net tax"
  },
  {
   "ar": "الزكاة",
   "en": "Zakat",
-  "d": "ما تؤديه المنشأة السعودية وفق وعاء الزكاة النظامي"
+  "d": "ما تؤديه المنشأة السعودية وفق وعاء الزكاة النظامي",
+  "de": "What a Saudi entity pays under the statutory zakat base"
  },
  {
   "ar": "المبيعات الآجلة",
   "en": "Credit Sales",
-  "d": "مبيعات بأجل سداد تسجل في الذمم المدينة"
+  "d": "مبيعات بأجل سداد تسجل في الذمم المدينة",
+  "de": "Sales with deferred payment, recorded in accounts receivable"
  },
  {
   "ar": "مردودات المبيعات",
   "en": "Sales Returns",
-  "d": "بضاعة مباعة أعادها العميل"
+  "d": "بضاعة مباعة أعادها العميل",
+  "de": "Sold goods returned by the customer"
  },
  {
   "ar": "مسموحات المبيعات",
   "en": "Sales Allowances",
-  "d": "تخفيض للعميل دون إعادة البضاعة"
+  "d": "تخفيض للعميل دون إعادة البضاعة",
+  "de": "A reduction granted to the customer without returning the goods"
  },
  {
   "ar": "الخصم النقدي",
   "en": "Cash Discount",
-  "d": "تخفيض لتشجيع السداد المبكر"
+  "d": "تخفيض لتشجيع السداد المبكر",
+  "de": "A reduction to encourage early payment"
  },
  {
   "ar": "الخصم التجاري",
   "en": "Trade Discount",
-  "d": "تخفيض من قائمة الأسعار قبل الفاتورة"
+  "d": "تخفيض من قائمة الأسعار قبل الفاتورة",
+  "de": "A reduction from the price list before invoicing"
  },
  {
   "ar": "بنود التسوية البنكية",
   "en": "Bank Reconciliation Items",
-  "d": "فروق بين دفاتر المنشأة وكشف البنك (شيكات تحت الصرف، إيداعات بالطريق)"
+  "d": "فروق بين دفاتر المنشأة وكشف البنك (شيكات تحت الصرف، إيداعات بالطريق)",
+  "de": "Differences between the entity's books and the bank statement (outstanding checks, deposits in transit)"
  },
  {
   "ar": "شيكات تحت الصرف",
   "en": "Outstanding Checks",
-  "d": "شيكات صدرت ولم تخصم من البنك بعد"
+  "d": "شيكات صدرت ولم تخصم من البنك بعد",
+  "de": "Checks issued but not yet deducted by the bank"
  },
  {
   "ar": "إيداعات بالطريق",
   "en": "Deposits in Transit",
-  "d": "مبالغ أودعت ولم تظهر في كشف البنك بعد"
+  "d": "مبالغ أودعت ولم تظهر في كشف البنك بعد",
+  "de": "Amounts deposited but not yet shown on the bank statement"
  },
  {
   "ar": "العهد النقدية",
   "en": "Petty Cash",
-  "d": "مبلغ نقدي صغير للمصروفات النثرية"
+  "d": "مبلغ نقدي صغير للمصروفات النثرية",
+  "de": "A small cash amount for minor expenses"
  },
  {
   "ar": "المصروف النثري",
   "en": "Petty Expense",
-  "d": "مصروف صغير متكرر يدفع من العهدة"
+  "d": "مصروف صغير متكرر يدفع من العهدة",
+  "de": "A small recurring expense paid from petty cash"
  },
  {
   "ar": "الفاتورة",
   "en": "Invoice",
-  "d": "مستند البيع موضحًا الكمية والسعر والشروط"
+  "d": "مستند البيع موضحًا الكمية والسعر والشروط",
+  "de": "The sales document showing quantity, price and terms"
  },
  {
   "ar": "سند القبض",
   "en": "Receipt Voucher",
-  "d": "مستند يثبت استلام مبلغ نقدي"
+  "d": "مستند يثبت استلام مبلغ نقدي",
+  "de": "A document proving receipt of a cash amount"
  },
  {
   "ar": "سند الصرف",
   "en": "Payment Voucher",
-  "d": "مستند يثبت صرف مبلغ نقدي"
+  "d": "مستند يثبت صرف مبلغ نقدي",
+  "de": "A document proving payment of a cash amount"
  },
  {
   "ar": "إشعار مدين",
   "en": "Debit Note",
-  "d": "إشعار بإضافة مبلغ لحساب الطرف الآخر"
+  "d": "إشعار بإضافة مبلغ لحساب الطرف الآخر",
+  "de": "A notice adding an amount to the other party's account"
  },
  {
   "ar": "إشعار دائن",
   "en": "Credit Note",
-  "d": "إشعار بخصم مبلغ من حساب الطرف الآخر"
+  "d": "إشعار بخصم مبلغ من حساب الطرف الآخر",
+  "de": "A notice deducting an amount from the other party's account"
  },
  {
   "ar": "الحسابات الختامية",
   "en": "Closing Accounts",
-  "d": "حسابات تستخدم لإقفال الفترة (ملخص الدخل)"
+  "d": "حسابات تستخدم لإقفال الفترة (ملخص الدخل)",
+  "de": "Accounts used to close the period (income summary)"
  },
  {
   "ar": "الأرباح المرحلة",
   "en": "Carried-forward Earnings",
-  "d": "أرباح تنقل لرصيد العام التالي"
+  "d": "أرباح تنقل لرصيد العام التالي",
+  "de": "Profits carried to the next year's balance"
  },
  {
   "ar": "القيد المزدوج",
   "en": "Double Entry",
-  "d": "كل عملية تسجل مدينًا ودائنًا بمبلغ متساوٍ"
+  "d": "كل عملية تسجل مدينًا ودائنًا بمبلغ متساوٍ",
+  "de": "Every transaction is recorded as equal debit and credit"
  },
  {
   "ar": "المعادلة المحاسبية",
   "en": "Accounting Equation",
-  "d": "الأصول = الالتزامات + حقوق الملكية"
+  "d": "الأصول = الالتزامات + حقوق الملكية",
+  "de": "Assets = Liabilities + Equity"
  },
  {
   "ar": "المدين",
   "en": "Debit (Dr)",
-  "d": "الطرف الأيمن (في العربية الأيسر دفتريًا) من الحساب، طبيعة الأصول والمصروفات"
+  "d": "الطرف الأيمن (في العربية الأيسر دفتريًا) من الحساب، طبيعة الأصول والمصروفات",
+  "de": "The debit side of the account; the nature of assets and expenses"
  },
  {
   "ar": "الدائن",
   "en": "Credit (Cr)",
-  "d": "طرف الحساب المقابل، طبيعة الالتزامات والإيرادات وحقوق الملكية"
+  "d": "طرف الحساب المقابل، طبيعة الالتزامات والإيرادات وحقوق الملكية",
+  "de": "The opposite side of the account; the nature of liabilities, revenues and equity"
  },
  {
   "ar": "الرصيد",
   "en": "Balance",
-  "d": "صافي حركة الحساب مدينًا أو دائنًا"
+  "d": "صافي حركة الحساب مدينًا أو دائنًا",
+  "de": "The net movement of an account, debit or credit"
  },
  {
   "ar": "الترحيل",
   "en": "Posting",
-  "d": "نقل آثار القيود من اليومية لحسابات الأستاذ"
+  "d": "نقل آثار القيود من اليومية لحسابات الأستاذ",
+  "de": "Transferring the effects of entries from the journal to the ledger accounts"
  },
  {
   "ar": "الجرد الفعلي",
   "en": "Physical Count",
-  "d": "عد ومطابقة المخزون يدويًا مع الدفاتر"
+  "d": "عد ومطابقة المخزون يدويًا مع الدفاتر",
+  "de": "Counting inventory by hand and matching it with the books"
  },
  {
   "ar": "الجرد المستمر",
   "en": "Perpetual Inventory",
-  "d": "نظام يحدث رصيد المخزون مع كل حركة"
+  "d": "نظام يحدث رصيد المخزون مع كل حركة",
+  "de": "A system that updates the inventory balance with every movement"
  },
  {
   "ar": "الجرد الدوري",
   "en": "Periodic Inventory",
-  "d": "معرفة المخزون بالجرد في نهاية الفترة"
+  "d": "معرفة المخزون بالجرد في نهاية الفترة",
+  "de": "Learning inventory by counting it at the end of the period"
  },
  {
   "ar": "التكاليف المباشرة",
   "en": "Direct Costs",
-  "d": "تكاليف تخص المنتج مباشرة (خامات، أجور إنتاج)"
+  "d": "تكاليف تخص المنتج مباشرة (خامات، أجور إنتاج)",
+  "de": "Costs that belong directly to the product (materials, production wages)"
  },
  {
   "ar": "التكاليف غير المباشرة",
   "en": "Overhead",
-  "d": "تكاليف مشتركة توزع على المنتجات"
+  "d": "تكاليف مشتركة توزع على المنتجات",
+  "de": "Shared costs allocated to products"
  },
  {
   "ar": "التكاليف الثابتة",
   "en": "Fixed Costs",
-  "d": "لا تتغير مع حجم الإنتاج في المدى المناسب"
+  "d": "لا تتغير مع حجم الإنتاج في المدى المناسب",
+  "de": "Do not change with production volume within the relevant range"
  },
  {
   "ar": "التكاليف المتغيرة",
   "en": "Variable Costs",
-  "d": "تتغير طرديًا مع حجم الإنتاج"
+  "d": "تتغير طرديًا مع حجم الإنتاج",
+  "de": "Change proportionally with production volume"
  },
  {
   "ar": "نقطة التعادل",
   "en": "Break-even Point",
-  "d": "حجم الإنتاج الذي يغطي كل التكاليف دون ربح أو خسارة"
+  "d": "حجم الإنتاج الذي يغطي كل التكاليف دون ربح أو خسارة",
+  "de": "The output volume that covers all costs with no profit or loss"
  },
  {
   "ar": "هامش المساهمة",
   "en": "Contribution Margin",
-  "d": "سعر الوحدة ناقص تكلفتها المتغيرة"
+  "d": "سعر الوحدة ناقص تكلفتها المتغيرة",
+  "de": "Unit price minus its variable cost"
  },
  {
   "ar": "تكلفة الأمر الإنتاجي",
   "en": "Job Order Costing",
-  "d": "نظام تكاليف للإنتاج المتمايز بأوامر مستقلة"
+  "d": "نظام تكاليف للإنتاج المتمايز بأوامر مستقلة",
+  "de": "A costing system for distinct production under separate orders"
  },
  {
   "ar": "تكاليف المراحل",
   "en": "Process Costing",
-  "d": "نظام تكاليف للإنتاج المستمر المتجانس"
+  "d": "نظام تكاليف للإنتاج المستمر المتجانس",
+  "de": "A costing system for continuous homogeneous production"
  },
  {
   "ar": "الموازنة التقديرية",
   "en": "Budget",
-  "d": "خطة مالية مستقبلية للإيرادات والمصروفات"
+  "d": "خطة مالية مستقبلية للإيرادات والمصروفات",
+  "de": "A future financial plan for revenues and expenses"
  },
  {
   "ar": "الانحرافات",
   "en": "Variances",
-  "d": "الفرق بين الفعلي والموازنة، تحلل لأسبابها"
+  "d": "الفرق بين الفعلي والموازنة، تحلل لأسبابها",
+  "de": "The difference between actual and budget, analyzed for causes"
  },
  {
   "ar": "النسبة الجارية",
   "en": "Current Ratio",
-  "d": "الأصول المتداولة ÷ الالتزامات المتداولة"
+  "d": "الأصول المتداولة ÷ الالتزامات المتداولة",
+  "de": "Current assets ÷ current liabilities"
  },
  {
   "ar": "النسبة السريعة",
   "en": "Quick Ratio",
-  "d": "(الأصول المتداولة − المخزون) ÷ الالتزامات المتداولة"
+  "d": "(الأصول المتداولة − المخزون) ÷ الالتزامات المتداولة",
+  "de": "(Current assets − inventory) ÷ current liabilities"
  },
  {
   "ar": "هامش صافي الربح",
   "en": "Net Profit Margin",
-  "d": "صافي الربح ÷ صافي المبيعات"
+  "d": "صافي الربح ÷ صافي المبيعات",
+  "de": "Net income ÷ net sales"
  },
  {
   "ar": "العائد على الأصول",
   "en": "Return on Assets (ROA)",
-  "d": "صافي الربح ÷ إجمالي الأصول"
+  "d": "صافي الربح ÷ إجمالي الأصول",
+  "de": "Net income ÷ total assets"
  },
  {
   "ar": "العائد على حقوق الملكية",
   "en": "Return on Equity (ROE)",
-  "d": "صافي الربح ÷ حقوق الملكية"
+  "d": "صافي الربح ÷ حقوق الملكية",
+  "de": "Net income ÷ equity"
  },
  {
   "ar": "دوران المخزون",
   "en": "Inventory Turnover",
-  "d": "تكلفة المباع ÷ متوسط المخزون"
+  "d": "تكلفة المباع ÷ متوسط المخزون",
+  "de": "Cost of goods sold ÷ average inventory"
  },
  {
   "ar": "فترة التحصيل",
   "en": "Collection Period",
-  "d": "(الذمم ÷ المبيعات الآجلة) × 365"
+  "d": "(الذمم ÷ المبيعات الآجلة) × 365",
+  "de": "(Receivables ÷ credit sales) × 365"
  },
  {
   "ar": "نسبة الدين",
   "en": "Debt Ratio",
-  "d": "إجمالي الالتزامات ÷ إجمالي الأصول"
+  "d": "إجمالي الالتزامات ÷ إجمالي الأصول",
+  "de": "Total liabilities ÷ total assets"
  },
  {
   "ar": "رأس المال العامل",
   "en": "Working Capital",
-  "d": "الأصول المتداولة − الالتزامات المتداولة"
+  "d": "الأصول المتداولة − الالتزامات المتداولة",
+  "de": "Current assets − current liabilities"
  },
  {
   "ar": "رافعة مالية",
   "en": "Leverage",
-  "d": "استخدام الدين لتمويل الأصول لزيادة العائد"
+  "d": "استخدام الدين لتمويل الأصول لزيادة العائد",
+  "de": "Using debt to finance assets to raise the return"
  },
  {
   "ar": "القيمة الحالية",
   "en": "Present Value",
-  "d": "قيمة مبلغ مستقبلي مخصومة لليوم"
+  "d": "قيمة مبلغ مستقبلي مخصومة لليوم",
+  "de": "The value of a future amount discounted to today"
  },
  {
   "ar": "القيمة المستقبلية",
   "en": "Future Value",
-  "d": "قيمة مبلغ اليوم بعد فوائد فترة معينة"
+  "d": "قيمة مبلغ اليوم بعد فوائد فترة معينة",
+  "de": "The value of today's amount after a period's interest"
  },
  {
   "ar": "الفائدة البسيطة",
   "en": "Simple Interest",
-  "d": "فائدة على أصل المبلغ فقط"
+  "d": "فائدة على أصل المبلغ فقط",
+  "de": "Interest on the principal only"
  },
  {
   "ar": "الفائدة المركبة",
   "en": "Compound Interest",
-  "d": "فائدة على الأصل والفوائد المتراكمة"
+  "d": "فائدة على الأصل والفوائد المتراكمة",
+  "de": "Interest on the principal and accumulated interest"
  },
  {
   "ar": "الخصم (القيمة الحالية)",
   "en": "Discounting",
-  "d": "تخفيض مبلغ مستقبلي لقيمته الحالية"
+  "d": "تخفيض مبلغ مستقبلي لقيمته الحالية",
+  "de": "Reducing a future amount to its present value"
  },
  {
   "ar": "الشهرة",
   "en": "Goodwill",
-  "d": "فرق سعر شراء منشأة عن صافي قيمة أصولها العادلة"
+  "d": "فرق سعر شراء منشأة عن صافي قيمة أصولها العادلة",
+  "de": "The excess of an entity's purchase price over the fair value of its net assets"
  },
  {
   "ar": "التزام محتمل",
   "en": "Contingent Liability",
-  "d": "التزام يتوقف على حدث مستقبلي، يفصح عنه في الإيضاحات"
+  "d": "التزام يتوقف على حدث مستقبلي، يفصح عنه في الإيضاحات",
+  "de": "An obligation depending on a future event, disclosed in the notes"
  },
  {
   "ar": "الإيضاحات المتممة",
   "en": "Notes to Financial Statements",
-  "d": "إفصاحات مكملة للقوائم (السياسات والتفاصيل)"
+  "d": "إفصاحات مكملة للقوائم (السياسات والتفاصيل)",
+  "de": "Disclosures complementing the statements (policies and details)"
  },
  {
   "ar": "السياسات المحاسبية",
   "en": "Accounting Policies",
-  "d": "الأسس والطرق المختارة في إعداد القوائم"
+  "d": "الأسس والطرق المختارة في إعداد القوائم",
+  "de": "The chosen bases and methods used in preparing the statements"
  },
  {
   "ar": "المعايير الدولية",
   "en": "IFRS",
-  "d": "معايير التقارير المالية الدولية المعتمدة في السعودية"
+  "d": "معايير التقارير المالية الدولية المعتمدة في السعودية",
+  "de": "International Financial Reporting Standards, adopted in Saudi Arabia"
  },
  {
   "ar": "الهيئة السعودية للمحاسبين",
   "en": "SOCPA",
-  "d": "الجهة المنظمة لمهنة المحاسبة في السعودية"
+  "d": "الجهة المنظمة لمهنة المحاسبة في السعودية",
+  "de": "The body regulating the accounting profession in Saudi Arabia"
  },
  {
   "ar": "هيئة الزكاة والضريبة والجمارك",
   "en": "ZATCA",
-  "d": "الجهة المسؤولة عن تحصيل الزكاة والضرائب والجمارك"
+  "d": "الجهة المسؤولة عن تحصيل الزكاة والضرائب والجمارك",
+  "de": "The authority responsible for collecting zakat, taxes and customs"
  },
  {
   "ar": "المراجعة الخارجية",
   "en": "External Audit",
-  "d": "فحص القوائم بواسطة مراجع مستقل لإبداء رأي مهني"
+  "d": "فحص القوائم بواسطة مراجع مستقل لإبداء رأي مهني",
+  "de": "Examination of the statements by an independent auditor to give a professional opinion"
  },
  {
   "ar": "المراجعة الداخلية",
   "en": "Internal Audit",
-  "d": "مراجعة داخل المنشأة لتقييم الضوابط والمخاطر"
+  "d": "مراجعة داخل المنشأة لتقييم الضوابط والمخاطر",
+  "de": "Review inside the entity to evaluate controls and risks"
  },
  {
   "ar": "الرقابة الداخلية",
   "en": "Internal Control",
-  "d": "إجراءات حماية الأصول وضمان صحة السجلات"
+  "d": "إجراءات حماية الأصول وضمان صحة السجلات",
+  "de": "Procedures to protect assets and ensure records are correct"
  },
  {
   "ar": "الفصل بين المهام",
   "en": "Segregation of Duties",
-  "d": "توزيع الصلاحيات لمنع الاحتيال والخطأ"
+  "d": "توزيع الصلاحيات لمنع الاحتيال والخطأ",
+  "de": "Distributing authorities to prevent fraud and error"
  },
  {
   "ar": "التكلفة التاريخية",
   "en": "Historical Cost",
-  "d": "تسجيل الأصول بتكلفة اقتنائها الأصلية"
+  "d": "تسجيل الأصول بتكلفة اقتنائها الأصلية",
+  "de": "Recording assets at their original acquisition cost"
  },
  {
   "ar": "القيمة العادلة",
   "en": "Fair Value",
-  "d": "السعر المتوقع للبيع في سوق منظم بين أطراف مطلعة"
+  "d": "السعر المتوقع للبيع في سوق منظم بين أطراف مطلعة",
+  "de": "The expected selling price in an orderly market between informed parties"
  },
  {
   "ar": "مبدأ المقابلة",
   "en": "Matching Principle",
-  "d": "تحميل كل فترة مصروفات إيراداتها"
+  "d": "تحميل كل فترة مصروفات إيراداتها",
+  "de": "Charging each period with the expenses of its revenues"
  },
  {
   "ar": "مبدأ الحيطة والحذر",
   "en": "Prudence / Conservatism",
-  "d": "عدم المبالغة في الأصول والإيرادات عند عدم التأكد"
+  "d": "عدم المبالغة في الأصول والإيرادات عند عدم التأكد",
+  "de": "Not overstating assets and revenues when uncertain"
  },
  {
   "ar": "فرض الاستمرارية",
   "en": "Going Concern",
-  "d": "افتراض استمرار المنشأة في عملها في المستقبل المنظور"
+  "d": "افتراض استمرار المنشأة في عملها في المستقبل المنظور",
+  "de": "Assuming the entity will continue operating in the foreseeable future"
  },
  {
   "ar": "فرض الوحدة المحاسبية",
   "en": "Economic Entity",
-  "d": "فصل حسابات المنشأة عن حسابات مالكها"
+  "d": "فصل حسابات المنشأة عن حسابات مالكها",
+  "de": "Separating the entity's accounts from its owner's accounts"
  },
  {
   "ar": "فرض الفترة المحاسبية",
   "en": "Accounting Period",
-  "d": "تقسيم عمر المنشأة لفترات قياس متساوية"
+  "d": "تقسيم عمر المنشأة لفترات قياس متساوية",
+  "de": "Dividing the entity's life into equal measurement periods"
  },
  {
   "ar": "فرض القياس النقدي",
   "en": "Monetary Unit",
-  "d": "قياس العمليات بوحدة نقدية ثابتة"
+  "d": "قياس العمليات بوحدة نقدية ثابتة",
+  "de": "Measuring transactions in a stable monetary unit"
  },
  {
   "ar": "الإفصاح الكامل",
   "en": "Full Disclosure",
-  "d": "عرض كل ما يؤثر على فهم القوائم وقرارات مستخدميها"
+  "d": "عرض كل ما يؤثر على فهم القوائم وقرارات مستخدميها",
+  "de": "Presenting everything that affects understanding the statements and users' decisions"
  },
  {
   "ar": "الأهمية النسبية",
   "en": "Materiality",
-  "d": "الخطأ المؤثر هو ما يغير قرار متخذ القرار"
+  "d": "الخطأ المؤثر هو ما يغير قرار متخذ القرار",
+  "de": "An error is material when it would change a decision maker's decision"
  },
  {
   "ar": "الحسابات النهائية",
   "en": "Final Accounts",
-  "d": "القوائم المعدة في نهاية الفترة المالية"
+  "d": "القوائم المعدة في نهاية الفترة المالية",
+  "de": "The statements prepared at the end of the financial period"
  },
  {
   "ar": "حساب ملخص الدخل",
   "en": "Income Summary",
-  "d": "حساب وسيط تغلق فيه الإيرادات والمصروفات"
+  "d": "حساب وسيط تغلق فيه الإيرادات والمصروفات",
+  "de": "An intermediate account into which revenues and expenses are closed"
  },
  {
   "ar": "الميزانية العمومية",
-  "en": "Balance Sheet (التسمية الشائعة)",
-  "d": "مصطلح شائع لقائمة المركز المالي"
+  "en": "Balance Sheet",
+  "d": "مصطلح شائع لقائمة المركز المالي",
+  "de": "The common term for the statement of financial position"
  },
  {
   "ar": "الربح التشغيلي",
   "en": "Operating Income",
-  "d": "الربح من النشاط الرئيسي قبل التمويل والضرائب"
+  "d": "الربح من النشاط الرئيسي قبل التمويل والضرائب",
+  "de": "Profit from the main activity before financing and taxes"
  },
  {
   "ar": "إيرادات أخرى",
   "en": "Other Income",
-  "d": "إيرادات خارج النشاط الرئيسي (بيع أصل مثلًا)"
+  "d": "إيرادات خارج النشاط الرئيسي (بيع أصل مثلًا)",
+  "de": "Revenues outside the main activity (e.g. sale of an asset)"
  },
  {
   "ar": "الحسابات المستحقة",
   "en": "Accruals",
-  "d": "بنود مستحقة القبض أو الدفع لم تسدد بعد"
+  "d": "بنود مستحقة القبض أو الدفع لم تسدد بعد",
+  "de": "Items due for collection or payment not yet settled"
  },
  {
   "ar": "الدفاتر التجارية",
   "en": "Commercial Books",
-  "d": "اليومية والأستاذ ودفاتر الجرد الملزم بها التاجر"
+  "d": "اليومية والأستاذ ودفاتر الجرد الملزم بها التاجر",
+  "de": "The journal, ledger and inventory books the merchant is bound to keep"
  }
 ]
