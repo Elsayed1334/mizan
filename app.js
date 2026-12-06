@@ -147,5 +147,130 @@ $('#resRetry').onclick=()=>{
 $('#resHome').onclick=()=>{buildHome();show('home');};
 $('#mockBtn').onclick=startMock;
 
-buildHome();
+
+/* ---------- v2: شرح وملخصات ---------- */
+const noteCache={};
+async function getNote(t){
+  if(!noteCache[t])noteCache[t]=await (await fetch('data/note'+t+'.json')).json();
+  return noteCache[t];
+}
+let noteTopic=0;
+async function buildNotes(){
+  const topics=await (await fetch('data/topics.json')).json();
+  $('#notesTopicList').innerHTML=topics.map(t=>
+    '<div class="topic-item" data-t="'+t.t+'">'+
+    '<div class="topic-num">'+arNum(t.t)+'</div>'+
+    '<div class="topic-name">'+t.name+'</div>'+
+    '<div class="topic-meta">شرح + ملخص</div></div>').join('');
+  $$('#notesTopicList .topic-item').forEach(el=>el.onclick=()=>openNote(+el.dataset.t));
+}
+async function openNote(t){
+  const n=await getNote(t);
+  noteTopic=t;
+  $('#noteTitle').textContent=n.name;
+  $('#noteLesson').innerHTML=n.lesson.map(s=>
+    '<div class="card note-sec"><div class="note-h">'+s.h+'</div>'+
+    s.body.split('\n').map(p=>'<p class="note-p">'+p+'</p>').join('')+'</div>').join('');
+  $('#noteSummary').innerHTML='<div class="note-h">ملخص سريع للمراجعة</div><ul class="note-ul">'+
+    n.summary.map(p=>'<li>'+p+'</li>').join('')+'</ul>';
+  $('#tabLesson').classList.add('active');$('#tabSummary').classList.remove('active');
+  $('#noteLesson').style.display='';$('#noteSummary').style.display='none';
+  $('#notesTopicsWrap').style.display='none';
+  $('#notesReaderWrap').style.display='';
+  window.scrollTo(0,0);
+}
+$('#tabLesson').onclick=()=>{$('#tabLesson').classList.add('active');$('#tabSummary').classList.remove('active');$('#noteLesson').style.display='';$('#noteSummary').style.display='none'};
+$('#tabSummary').onclick=()=>{$('#tabSummary').classList.add('active');$('#tabLesson').classList.remove('active');$('#noteSummary').style.display='';$('#noteLesson').style.display='none'};
+$('#noteBack').onclick=()=>{$('#notesReaderWrap').style.display='none';$('#notesTopicsWrap').style.display=''};
+$('#notesBack').onclick=()=>show('home');
+$('#noteQuizBtn').onclick=()=>openLevels(noteTopic);
+$('#goNotes').onclick=()=>{buildNotes();show('notes')};
+
+/* ---------- v2: قاموس المحاسب ---------- */
+let dictData=null;
+async function buildDict(){
+  if(!dictData)dictData=await (await fetch('data/dict.json')).json();
+  renderDict('');
+}
+function renderDict(q){
+  q=(q||'').trim().toLowerCase();
+  const items=q?dictData.filter(t=>t.ar.includes(q)||t.en.toLowerCase().includes(q)):dictData;
+  $('#dictList').innerHTML=items.length?items.map(t=>
+    '<div class="card dict-item"><div class="dict-ar">'+t.ar+'</div>'+
+    '<div class="dict-en" dir="ltr">'+t.en+'</div>'+
+    '<div class="dict-d">'+t.d+'</div></div>').join('')
+    :'<div class="muted" style="text-align:center;padding:20px">لا نتائج — جرب كلمة أخرى</div>';
+}
+let dictT=null;
+$('#dictSearch').addEventListener('input',e=>{clearTimeout(dictT);dictT=setTimeout(()=>renderDict(e.target.value),150)});
+$('#dictBack').onclick=()=>show('home');
+$('#goDict').onclick=()=>{buildDict();show('dict')};
+
+/* ---------- v2: الدخول (ضيف / إيميل + كود) ---------- */
+const EJS={service:'service_aqdnw6r',template:'template_g4q83wg',key:'q8jlIOnxKBtcpnLpb'};
+const getUser=()=>LS('mizan_user');
+function setUser(u){LS('mizan_user',u);renderUserChip()}
+function renderUserChip(){
+  const u=getUser();
+  const c=$('#userChip');
+  if(!u){c.style.display='none';return}
+  c.style.display='';
+  c.textContent=u.guest?'👤 ضيف':'👤 '+u.email;
+}
+$('#userChip').onclick=()=>{
+  if(confirm('تسجيل الخروج؟ (تقدمك محفوظ على هذا الجهاز)')){localStorage.removeItem('mizan_user');location.reload()}
+};
+function sha256(str){
+  return crypto.subtle.digest('SHA-256',new TextEncoder().encode('mizan:'+str)).then(b=>
+    [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join(''));
+}
+function newCode(){return String(Math.floor(100000+Math.random()*900000))}
+async function sendOtp(email){
+  const code=newCode();
+  const hash=await sha256(email.toLowerCase()+':'+code);
+  LS('mizan_otp',{hash,exp:Date.now()+10*60*1000,tries:0});
+  const r=await fetch('https://api.emailjs.com/api/v1.0/email/send',{
+    method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({service_id:EJS.service,template_id:EJS.template,user_id:EJS.key,
+      template_params:{to_email:email,passcode:code,name:email.split('@')[0]}})
+  });
+  if(!r.ok)throw new Error('send');
+}
+$('#authGuest').onclick=()=>{setUser({guest:true});buildHome();show('home')};
+async function doSend(){
+  const email=$('#authEmail').value.trim();
+  const err=$('#authErr1');
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){err.textContent='اكتب بريدًا إلكترونيًا صحيحًا';return}
+  err.textContent='';
+  const b=$('#authSend');b.disabled=true;b.textContent='جاري الإرسال...';
+  try{
+    await sendOtp(email);
+    $('#authEmailEcho').textContent=email;
+    $('#authStep1').style.display='none';$('#authStep2').style.display='';
+  }catch(e){err.textContent='تعذر إرسال الكود — تحقق من الاتصال وحاول مرة أخرى'}
+  b.disabled=false;b.textContent='إرسال كود التحقق';
+}
+$('#authSend').onclick=doSend;
+$('#authResend').onclick=()=>{$('#authStep2').style.display='none';$('#authStep1').style.display='';doSend()};
+$('#authVerify').onclick=async()=>{
+  const code=$('#authCode').value.trim();
+  const email=$('#authEmail').value.trim();
+  const err=$('#authErr2');err.textContent='';
+  const rec=LS('mizan_otp');
+  if(!rec||Date.now()>rec.exp){err.textContent='الكود انتهت صلاحيته — أعد الإرسال';return}
+  if(rec.tries>=5){err.textContent='محاولات كثيرة — أعد إرسال كود جديد';return}
+  if(code.length!==6){err.textContent='الكود ٦ أرقام';return}
+  const hash=await sha256(email.toLowerCase()+':'+code);
+  if(hash!==rec.hash){rec.tries++;LS('mizan_otp',rec);err.textContent='الكود غير صحيح — تحقق وحاول مجددًا';return}
+  localStorage.removeItem('mizan_otp');
+  setUser({email});
+  buildHome();show('home');
+};
+
+/* ---------- بدء ---------- */
+(function(){
+  const u=getUser();
+  if(u){renderUserChip();buildHome();show('home')}
+  else show('auth');
+})();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');

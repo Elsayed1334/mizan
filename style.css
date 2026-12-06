@@ -88,3 +88,34 @@ main{padding:14px;max-width:640px;margin:0 auto}
 .review-item .ra{font-size:14px;color:#065f46;margin-bottom:4px}
 .review-item .ry{font-size:14px;color:#8f2727;margin-bottom:8px}
 .review-item .re{font-size:13px;color:var(--muted);line-height:1.8}
+
+/* v2 */
+.home-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
+.home-tile{text-align:center;cursor:pointer;padding:14px 10px}
+.ht-ic{font-size:1.7rem;display:block;margin-bottom:6px}
+.ht-t{font-weight:800;color:var(--ink)}
+.ht-s{font-size:.75rem;color:var(--muted);margin-top:3px}
+.user-chip{background:#fff;border:1px solid #b8cbe4;color:#fff;border-radius:99px;padding:6px 12px;font-family:inherit;font-size:.78rem;cursor:pointer;max-width:170px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:rgba(255,255,255,.15);color:#fff}
+#topbar{display:flex;align-items:center;justify-content:space-between}
+.note-sec{margin-bottom:10px}
+.note-h{font-weight:800;color:var(--pri);margin-bottom:8px;font-size:1.02rem}
+.note-p{font-size:.92rem;line-height:1.9;color:var(--ink);margin:6px 0;white-space:pre-line}
+.note-ul{margin:0;padding-right:20px}
+.note-ul li{font-size:.9rem;line-height:1.9;color:var(--ink);margin-bottom:6px}
+.note-tabs{display:flex;gap:8px;margin-bottom:12px}
+.note-tab{flex:1;padding:10px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--muted);font-family:inherit;font-weight:700;cursor:pointer}
+.note-tab.active{background:var(--pri);color:#fff;border-color:var(--pri)}
+.dict-item{padding:12px 14px;margin-bottom:8px}
+.dict-ar{font-weight:800;color:var(--ink)}
+.dict-en{color:var(--pri2);font-size:.85rem;text-align:left;margin-top:2px;font-weight:700}
+.dict-d{font-size:.82rem;color:var(--muted);margin-top:5px;line-height:1.7}
+.auth-card{max-width:420px;margin:40px auto;padding:26px 20px;text-align:center}
+.auth-logo{font-size:2rem;font-weight:900;color:var(--pri)}
+.auth-sub{color:var(--muted);margin:6px 0 22px}
+.auth-or{color:var(--muted);margin:16px 0;font-size:.85rem}
+.auth-card .btn{width:100%;margin-top:10px}
+.auth-card .field{text-align:right;margin-top:6px}
+.auth-card .field span{display:block;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.auth-card input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);font-family:inherit;font-size:1rem;box-sizing:border-box}
+.auth-err{color:var(--bad);font-size:.83rem;margin-top:10px;min-height:1em}
+.auth-sent{font-size:.9rem;color:var(--ink);margin-bottom:14px;line-height:1.7}

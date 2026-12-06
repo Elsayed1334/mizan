@@ -10,7 +10,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/icon-192.png">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header id="topbar">
@@ -21,6 +21,7 @@
       <div class="brand-sub">اختبارات محاسبية</div>
     </div>
   </div>
+  <button class="user-chip" id="userChip" style="display:none"></button>
 </header>
 
 <main id="main">
@@ -32,8 +33,79 @@
       <button class="btn" id="mockBtn">ابدأ الاختبار التجريبي</button>
       <div class="mock-best" id="mockBest"></div>
     </div>
+    <div class="home-grid">
+      <div class="card home-tile" id="goNotes"><span class="ht-ic">📚</span><div class="ht-t">الشرح والملخصات</div><div class="ht-s">دروس مبسطة وملخصات لكل موضوع</div></div>
+      <div class="card home-tile" id="goDict"><span class="ht-ic">📖</span><div class="ht-t">قاموس المحاسب</div><div class="ht-s">أهم المصطلحات عربي - إنجليزي</div></div>
+    </div>
     <div class="card-title sect">المواضيع</div>
     <div id="topicList"></div>
+  </section>
+
+  <!-- الشرح والملخصات -->
+  <section class="view" id="view-notes">
+    <div id="notesTopicsWrap">
+      <div class="reader-head">
+        <button class="btn ghost" id="notesBack">‹ الرئيسية</button>
+        <div class="reader-title">الشرح والملخصات</div>
+        <span></span>
+      </div>
+      <div id="notesTopicList"></div>
+    </div>
+    <div id="notesReaderWrap" style="display:none">
+      <div class="reader-head">
+        <button class="btn ghost" id="noteBack">‹ المواضيع</button>
+        <div class="reader-title" id="noteTitle"></div>
+        <span></span>
+      </div>
+      <div class="note-tabs">
+        <button class="note-tab active" id="tabLesson">الشرح</button>
+        <button class="note-tab" id="tabSummary">الملخص</button>
+      </div>
+      <div id="noteLesson"></div>
+      <div class="card" id="noteSummary" style="display:none"></div>
+      <button class="btn" id="noteQuizBtn" style="margin-top:12px">اختبر نفسك في هذا الموضوع</button>
+    </div>
+  </section>
+
+  <!-- قاموس المحاسب -->
+  <section class="view" id="view-dict">
+    <div class="reader-head">
+      <button class="btn ghost" id="dictBack">‹ الرئيسية</button>
+      <div class="reader-title">قاموس المحاسب</div>
+      <span></span>
+    </div>
+    <div class="search-box" style="margin-bottom:10px">
+      <input type="search" id="dictSearch" placeholder="ابحث عن مصطلح (عربي أو إنجليزي)…" autocomplete="off">
+    </div>
+    <div id="dictList"></div>
+  </section>
+
+  <!-- الدخول -->
+  <section class="view" id="view-auth">
+    <div class="card auth-card">
+      <div class="auth-logo">ميزان</div>
+      <div class="auth-sub">اختبر وطوّر مهاراتك المحاسبية</div>
+      <div id="authStep1">
+        <button class="btn" id="authGuest">الدخول كضيف</button>
+        <div class="auth-or">أو</div>
+        <div class="field">
+          <span>سجّل ببريدك الإلكتروني لحفظ تقدمك بحسابك</span>
+          <input type="email" id="authEmail" placeholder="name@email.com" dir="ltr" style="text-align:left">
+        </div>
+        <button class="btn" id="authSend">إرسال كود التحقق</button>
+        <div class="auth-err" id="authErr1"></div>
+      </div>
+      <div id="authStep2" style="display:none">
+        <div class="auth-sent">أرسلنا كودًا من ٦ أرقام إلى <b id="authEmailEcho"></b></div>
+        <div class="field">
+          <span>كود التحقق</span>
+          <input type="text" id="authCode" inputmode="numeric" maxlength="6" placeholder="••••••" dir="ltr" style="text-align:center;letter-spacing:8px;font-size:1.3rem">
+        </div>
+        <button class="btn" id="authVerify">تأكيد الدخول</button>
+        <button class="btn ghost" id="authResend">إعادة إرسال الكود</button>
+        <div class="auth-err" id="authErr2"></div>
+      </div>
+    </div>
   </section>
 
   <section class="view" id="view-levels">
@@ -75,6 +147,6 @@
 
 </main>
 
-<script src="app.js?v=1"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
