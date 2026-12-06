@@ -30,5 +30,36 @@
   "صافي الربح ينتقل لقائمة التغير في حقوق الملكية، ورصيدها لقائمة المركز المالي.",
   "التدفقات النقدية: تشغيلية + استثمارية + تمويلية — الربح شيء والنقد شيء تاني.",
   "المسحوبات تظهر في قائمة التغير في حقوق الملكية، مش في قائمة الدخل."
+ ],
+ "namee": "Financial Statements",
+ "lessone": [
+  {
+   "h": "The income statement",
+   "body": "It shows the result of the entity's activity over a period of time (a year, for example): revenues minus expenses = net profit or loss. Its order: Sales − cost of goods sold = gross profit, minus operating expenses = operating income, minus financing costs and zakat/tax = net income."
+  },
+  {
+   "h": "The statement of financial position",
+   "body": "An instant snapshot at a specific date (31/12, for example), not over a period: assets on one side and liabilities and equity on the other, and it must balance per the equation. Assets are ordered from most liquid (cash first) or by the nature of the business."
+  },
+  {
+   "h": "The statement of changes in equity",
+   "body": "It shows the movement of equity during the year: opening balance + net income (from the income statement) − drawings + any capital increase = closing balance, which is what goes into the statement of financial position. The statements are linked: income-statement profit feeds equity, and its result appears in the statement of financial position."
+  },
+  {
+   "h": "The cash-flow statement",
+   "body": "It answers one question: did cash rise or fall, and why? It splits movement into three activities: operating (selling, buying, salaries), investing (buying and selling fixed assets), and financing (loans, capital and dividends). An entity can be profitable yet run out of cash if its profits are locked up in receivables and inventory — that is why this statement matters."
+  },
+  {
+   "h": "An example",
+   "body": "An entity with sales of 500,000, cost of goods sold of 300,000 and operating expenses of 120,000:\nGross profit = 500,000 − 300,000 = 200,000.\nNet income = 200,000 − 120,000 = 80,000.\nThe 80,000 moves to the statement of changes in equity and increases its balance."
+  }
+ ],
+ "summarye": [
+  "Income statement: over a period — revenues − expenses = net profit/loss.",
+  "Gross profit = sales − cost of goods sold.",
+  "Statement of financial position: at a moment — assets = liabilities + equity.",
+  "Net income flows to the statement of changes in equity, whose balance flows to the statement of financial position.",
+  "Cash flows: operating + investing + financing — profit is one thing and cash is another.",
+  "Drawings appear in the statement of changes in equity, not in the income statement."
  ]
 }

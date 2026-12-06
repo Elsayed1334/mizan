@@ -30,5 +30,36 @@
   "دوران المخزون = تكلفة المباع ÷ متوسط المخزون.",
   "فترة التحصيل = (الذمم ÷ المبيعات الآجلة) × 365.",
   "الحكم على نسبة يحتاج مقارنة زمنية وقطاعية، مش رقم منفرد."
+ ],
+ "namee": "Financial Analysis & Ratios",
+ "lessone": [
+  {
+   "h": "Liquidity ratios",
+   "body": "They measure the entity's ability to pay its short-term obligations.\nCurrent ratio = current assets ÷ current liabilities. Below 1 is a danger sign; around 2 is usually comfortable.\nQuick ratio = (current assets − inventory) ÷ current liabilities — stricter because it excludes inventory, the slowest to turn into cash."
+  },
+  {
+   "h": "An example",
+   "body": "Current assets 400,000 (of which inventory 150,000) and current liabilities 250,000:\nCurrent = 400,000 ÷ 250,000 = 1.6\nQuick = 250,000 ÷ 250,000 = 1.0\nThe position is acceptable: immediate liquidity exactly covers the obligations."
+  },
+  {
+   "h": "Profitability ratios",
+   "body": "Gross profit margin = gross profit ÷ net sales.\nNet profit margin = net income ÷ net sales.\nReturn on assets ROA = net income ÷ total assets — how many riyals of profit per riyal invested in assets.\nReturn on equity ROE = net income ÷ equity — the most important ratio to the owner."
+  },
+  {
+   "h": "Activity ratios",
+   "body": "Inventory turnover = cost of goods sold ÷ average inventory. Higher is usually better (faster movement).\nReceivables collection period = (receivables ÷ net credit sales) × 365 days — the shorter it is, the faster the collection."
+  },
+  {
+   "h": "Leverage ratios",
+   "body": "Debt ratio = total liabilities ÷ total assets — the share of assets financed by debt. Excessive height means risk.\nAnalysis is not numbers alone: compare the ratio across years and against industry peers before judging."
+  }
+ ],
+ "summarye": [
+  "Current = current assets ÷ current liabilities; the quick ratio excludes inventory.",
+  "Net profit margin = net income ÷ net sales.",
+  "ROE = net income ÷ equity — the owner's return measure.",
+  "Inventory turnover = cost of goods sold ÷ average inventory.",
+  "Collection period = (receivables ÷ credit sales) × 365.",
+  "Judging a ratio needs time-series and industry comparison, not a single number."
  ]
 }

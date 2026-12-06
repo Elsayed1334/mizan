@@ -30,5 +30,36 @@
   "وقت ارتفاع الأسعار: FIFO يعطي ربحًا أعلى من المتوسط المرجح.",
   "المخزون يقيم بالتكلفة أو صافي القيمة البيعية أيهما أقل (قاعدة التحفظ).",
   "مردودات المشتريات تخصم من المشتريات، ومصاريف النقل للداخل تضاف لها."
+ ],
+ "namee": "Inventory & Valuation",
+ "lessone": [
+  {
+   "h": "Periodic and perpetual inventory",
+   "body": "Periodic: we learn the value of inventory and cost of goods sold through the physical count at the end of the period (suits small entities). Perpetual: every purchase and sale is recorded in the inventory account instantly, so the balance is known at any time (the practice in modern systems)."
+  },
+  {
+   "h": "Inventory valuation methods",
+   "body": "When you buy the same item at different prices, what is the cost of what was sold?\nFirst-in, first-out (FIFO): the oldest goods are sold first — ending inventory carries the most recent prices.\nWeighted average: average unit cost = total cost available for sale ÷ quantity available.\nLast-in, first-out (LIFO): not permitted under the IFRS adopted in Saudi Arabia."
+  },
+  {
+   "h": "A FIFO example",
+   "body": "Opening inventory: 100 units × 10 = 1,000.\nPurchase: 100 units × 12 = 1,200. Available: 200 units at 2,200.\n120 units sold:\nFIFO cost of goods sold = (100 × 10) + (20 × 12) = 1,240.\nEnding inventory = 80 × 12 = 960."
+  },
+  {
+   "h": "A weighted-average example",
+   "body": "Same data: the average = 2,200 ÷ 200 = 11 per unit.\nCost of goods sold = 120 × 11 = 1,320.\nEnding inventory = 80 × 11 = 880.\nNotice: when prices are rising, FIFO gives a lower cost of sales and a higher profit than the average."
+  },
+  {
+   "h": "Cost of goods sold",
+   "body": "The equation: opening inventory + net purchases − closing inventory = cost of goods sold.\nNet purchases = purchases − purchase returns and allowances − discount received + inward freight."
+  }
+ ],
+ "summarye": [
+  "FIFO is allowed, weighted average is allowed, LIFO is prohibited under IFRS.",
+  "Under perpetual inventory, stock updates with every movement; under periodic, we learn it from the physical count.",
+  "Cost of goods sold = opening inventory + net purchases − closing inventory.",
+  "When prices rise: FIFO gives higher profit than weighted average.",
+  "Inventory is measured at the lower of cost or net realizable value (the prudence rule).",
+  "Purchase returns are deducted from purchases, and inward freight is added to them."
  ]
 }

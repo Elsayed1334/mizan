@@ -29,5 +29,35 @@
   "الميزان المتوازن مش معناه عدم وجود أخطاء (خطأ في الحساب أو الإغفال الكامل ما يظهرش).",
   "أخطاء تكتشف بالميزان: ترحيل طرف واحد، ترحيل مبلغ مختلف للطرفين، خطأ في جمع جانب.",
   "الأستاذ العام يجمع كل حركة كل حساب، ورصيده النهائي هو اللي يدخل القوائم."
+ ],
+ "namee": "Journal Entries & Posting",
+ "lessone": [
+  {
+   "h": "Double entry",
+   "body": "Every transaction breaks down into two sides: a debit account and a credit account for the same amount. Before writing the entry, ask yourself: what came into the entity or increased for it? (debit) And what is its source or what went out? (credit)."
+  },
+  {
+   "h": "The shape of an entry",
+   "body": "On 5/1 the entity bought goods for cash for 20,000:\n20,000 Dr. Inventory (Purchases)\n20,000 Cr. Cash\nThe debit comes first, and the credit is written slightly indented."
+  },
+  {
+   "h": "Posting to the ledger",
+   "body": "After the journal entry, each account is posted to its page in the general ledger: debit amounts on the debit side and credit amounts on the credit side. At the end of the period we balance each account (the difference between the totals of the two sides) to get the balance."
+  },
+  {
+   "h": "The trial balance",
+   "body": "A list of all accounts and their balances at a given date, in two columns: debit and credit. They must be equal. If they are not equal, there is a posting or balancing error. Beware: an equal trial balance is not proof of no errors — an entry may have been recorded in the wrong account from the start and the balance still stays equal."
+  },
+  {
+   "h": "A complete example",
+   "body": "The entity sold goods on credit to a customer for 50,000:\nThe entry: 50,000 Dr. Accounts Receivable (Customer) — 50,000 Cr. Sales.\nPosting: Accounts Receivable is debited 50,000 and Sales is credited 50,000.\nIn the trial balance, the receivables balance appears in the debit column and Sales in the credit column."
+  }
+ ],
+ "summarye": [
+  "Double entry: debit = credit in every entry, whatever the transaction.",
+  "The cycle steps: analyze the transaction → journal entry → post to the ledger → trial balance → financial statements.",
+  "A balanced trial balance does not mean there are no errors (a wrong account or a complete omission does not show).",
+  "Errors the trial balance does catch: posting only one side, posting different amounts to the two sides, an addition error on one side.",
+  "The general ledger gathers every movement of each account, and its final balance is what enters the statements."
  ]
 }

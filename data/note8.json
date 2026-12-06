@@ -30,5 +30,36 @@
   "المستحق للهيئة = ضريبة المخرجات − ضريبة المدخلات.",
   "التسجيل إجباري فوق 375,000 ريال إيرادات سنوية.",
   "الإقرار كل 3 شهور للمنشآت المتوسطة، والسداد بنهاية الشهر التالي."
+ ],
+ "namee": "VAT 15% (Saudi Arabia)",
+ "lessone": [
+  {
+   "h": "The idea",
+   "body": "VAT is an indirect tax at 15% in Saudi Arabia; the seller collects it from the buyer and hands it to the Zakat, Tax and Customs Authority (ZATCA). The entity is a collection intermediary, not a beneficiary: the tax is neither revenue to it nor an expense on it (except in non-deductible cases)."
+  },
+  {
+   "h": "Output tax and input tax",
+   "body": "Output tax: what you collect from your customers on your sales — a liability to the authority.\nInput tax: what you paid to your suppliers on your purchases — you have the right to deduct it.\nDue to the authority = output − input. If inputs are larger, the difference is refunded or carried forward."
+  },
+  {
+   "h": "The correct calculation",
+   "body": "Price excluding VAT: tax = price × 0.15. Example: an item at 10,000, tax 1,500, invoice 11,500.\nPrice including VAT: tax = the inclusive price × 15 ÷ 115 (NOT × 15%!).\nExample: an 11,500 inclusive invoice → net = 11,500 ÷ 1.15 = 10,000 and tax = 1,500.\nThe common mistake: computing 15% of the inclusive price (11,500 × 0.15 = 1,725) — that is more than the correct figure."
+  },
+  {
+   "h": "The entries",
+   "body": "A credit sale of 10,000 + 1,500 tax:\n11,500 Dr. Accounts Receivable\n10,000 Cr. Sales\n1,500 Cr. VAT (output)\nBuying goods for 5,000 + 750 tax:\n5,000 Dr. Inventory\n750 Dr. VAT (input)\n5,750 Cr. Cash\nThe settlement entry to the authority: Dr. Output VAT — Cr. Input VAT, with the difference to/from VAT Payable to the authority."
+  },
+  {
+   "h": "Filing and registration",
+   "body": "Registration is mandatory when annual revenues exceed 375,000 SAR, and voluntary from 187,500. The return is filed quarterly (or monthly for large entities) and the amount due is paid by the end of the month following the period. Late registration or payment carries penalties."
+  }
+ ],
+ "summarye": [
+  "The rate is 15%. The tax is neither revenue nor expense — the entity collects it for the authority.",
+  "From a price excluding VAT: tax = price × 0.15.",
+  "From an inclusive price: tax = price × 15/115, and net = price ÷ 1.15.",
+  "Due to the authority = output tax − input tax.",
+  "Registration is mandatory above 375,000 SAR of annual revenues.",
+  "Filing is every 3 months for medium-sized entities, with payment by the end of the following month."
  ]
 }

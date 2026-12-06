@@ -30,5 +30,36 @@
   "جدولة الأعمار أدق طريقة تقدير: النسبة تزيد مع عمر الدين.",
   "مصروف السنة = المخصص المطلوب − رصيد المخصص القائم (في طريقة نسبة الذمم).",
   "تحصيل دين معدوم سابقًا يُسجل إيرادًا (ديون معدومة محصلة)."
+ ],
+ "namee": "Receivables & Doubtful Debts",
+ "lessone": [
+  {
+   "h": "Accounts receivable",
+   "body": "When you sell on credit, the amount the customer owes you is recorded as an asset called accounts receivable (customers). Not all customers pay, so the standards require forming an allowance for doubtful debts so receivables appear at the net value expected to be collected, not at their gross total."
+  },
+  {
+   "h": "The allowance for doubtful debts",
+   "body": "The allowance is a contra-asset account: it is deducted from receivables in the statement of financial position. Creating or increasing it is an expense that reduces profit.\nThe entry: Dr. Doubtful Debts Expense — Cr. Allowance for Doubtful Debts.\nExample: receivables of 200,000 with a 5% allowance = 10,000. Net receivables on the statement = 190,000."
+  },
+  {
+   "h": "Estimation methods",
+   "body": "Percentage of net credit sales: estimate the year's expense as a percentage of credit sales (say 1%).\nPercentage of the receivables balance: estimate the required allowance balance as a percentage of receivables, and top up the difference from the existing balance.\nAging schedule: split receivables by age (under 30 days, 30-60, over 90...) with a higher percentage for the older ones — the most accurate method."
+  },
+  {
+   "h": "Writing off a debt",
+   "body": "When you are sure a customer's debt will not be collected: write it off from receivables against the allowance.\nThe entry: Dr. Allowance for Doubtful Debts — Cr. Accounts Receivable.\nWriting off the debt does not affect the income statement if the allowance was already formed, because the expense was recorded when it was created."
+  },
+  {
+   "h": "A complete example",
+   "body": "Receivables of 300,000 with a required allowance of 4% = 12,000. Existing allowance balance 5,000:\nThe required increase = 12,000 − 5,000 = 7,000.\nThe entry: 7,000 Dr. Doubtful Debts Expense — 7,000 Cr. the Allowance.\nIf a customer's debt of 3,000 is written off: 3,000 Dr. the Allowance — 3,000 Cr. Receivables, and the allowance balance becomes 9,000."
+  }
+ ],
+ "summarye": [
+  "The allowance reduces receivables to the net value expected to be collected (the prudence principle).",
+  "Creating/increasing the allowance is an income-statement expense.",
+  "A debt is written off against the allowance, not as a new expense.",
+  "The aging schedule is the most accurate estimation method: the percentage rises with the debt's age.",
+  "The year's expense = required allowance − existing allowance balance (under the receivables-percentage method).",
+  "Collecting a previously written-off debt is recorded as revenue (bad debts recovered)."
  ]
 }

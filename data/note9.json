@@ -30,5 +30,36 @@
   "وحدات الربح المستهدف = (الثابتة + الربح) ÷ هامش المساهمة.",
   "أوامر الإنتاج للمتمايز، والمراحل للمستمر المتجانس.",
   "التكاليف الثابتة لا تتغير مع الإنتاج داخل المدى المناسب."
+ ],
+ "namee": "Cost Accounting",
+ "lessone": [
+  {
+   "h": "Why cost accounting?",
+   "body": "Financial accounting answers: how much did we earn this year? Cost accounting answers: what does this product cost us? Is its price right? Where are we wasting? Its goals are pricing, performance control and decision-making (make or buy? keep a product line or drop it?)."
+  },
+  {
+   "h": "Cost classification",
+   "body": "Direct: belongs to the specific product and is easily traced (raw materials, production workers' wages).\nIndirect: belongs to the whole factory and is allocated to products (factory rent, machine depreciation, supervision).\nFixed: does not change with production volume within the relevant range (rent, fixed salaries).\nVariable: changes proportionally with production (raw materials)."
+  },
+  {
+   "h": "The break-even point",
+   "body": "The output at which revenue exactly equals costs (no profit, no loss).\nBreak-even in units = fixed costs ÷ (unit price − unit variable cost).\nExample: fixed 100,000, unit price 50, variable 30:\nContribution margin = 50 − 30 = 20.\nBreak-even = 100,000 ÷ 20 = 5,000 units.\nEvery unit above 5,000 earns 20."
+  },
+  {
+   "h": "Target profit",
+   "body": "Units needed for a target profit = (fixed costs + target profit) ÷ contribution margin.\nSame example with a target profit of 40,000:\n(100,000 + 40,000) ÷ 20 = 7,000 units."
+  },
+  {
+   "h": "Costing systems",
+   "body": "Job-order costing: for distinct, intermittent production (custom furniture, a print shop) — each order has its own cost sheet.\nProcess costing: for continuous, homogeneous production (petrochemicals, animal feed) — costs accumulate per stage and are divided by equivalent production."
+  }
+ ],
+ "summarye": [
+  "Product cost = direct materials + direct labor + allocated overhead.",
+  "Contribution margin = price − variable cost.",
+  "Break-even = fixed costs ÷ contribution margin.",
+  "Target-profit units = (fixed costs + profit) ÷ contribution margin.",
+  "Job-order for distinct products, process costing for continuous homogeneous output.",
+  "Fixed costs do not change with production within the relevant range."
  ]
 }

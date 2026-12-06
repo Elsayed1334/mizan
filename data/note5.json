@@ -30,5 +30,36 @@
   "القيد: مصروف الإهلاك (مدين) / مجمع الإهلاك (دائن) — مجمع الإهلاك حساب مقابل للأصل.",
   "القيمة الدفترية = التكلفة − مجمع الإهلاك.",
   "عند البيع: الفرق بين سعر البيع والقيمة الدفترية = ربح أو خسارة بيع."
+ ],
+ "namee": "Fixed Assets & Depreciation",
+ "lessone": [
+  {
+   "h": "The asset's cost",
+   "body": "A fixed asset is recorded at its acquisition cost: the purchase price + every expense needed to make it ready for use (shipping, installation, trial runs). Periodic repairs after operation are a revenue expense, not part of the asset's cost. Improvements that extend the life or raise productive capacity are capitalized (added to the asset)."
+  },
+  {
+   "h": "Depreciation and why",
+   "body": "A fixed asset benefits more than one year, so we spread its cost over the years of its useful life — the matching principle: each year bears its share of the cost of the asset it benefited from. Depreciation is not a market-price valuation; it is a cost allocation. Land is not depreciated."
+  },
+  {
+   "h": "The straight-line method",
+   "body": "Annual installment = (cost − salvage value) ÷ useful life.\nExample: a machine of 110,000, salvage 10,000, life 5 years:\nInstallment = (110,000 − 10,000) ÷ 5 = 20,000 per year.\nEach year's entry: 20,000 Dr. Depreciation Expense — 20,000 Cr. Accumulated Depreciation.\nAfter 3 years the book value = 110,000 − 60,000 = 50,000."
+  },
+  {
+   "h": "Declining balance",
+   "body": "A fixed percentage of the book value (not the cost) each year, so the installment shrinks over time. Suitable for assets that benefit most early in their lives (cars, devices).\nExample: an asset of 100,000 at 25%:\nYear 1: 25,000 → book value 75,000. Year 2: 18,750 → book value 56,250. Year 3: 14,062.5."
+  },
+  {
+   "h": "Selling a fixed asset",
+   "body": "On sale, compare the sale price with the book value: the difference is a gain or a loss.\nA machine costing 110,000 with accumulated depreciation of 60,000 (book value 50,000) was sold for 55,000 cash:\n55,000 Dr. Cash\n60,000 Dr. Accumulated Depreciation\n110,000 Cr. Machine\n5,000 Cr. Gain on Sale of Fixed Asset\nHad it been sold for 45,000, the 5,000 difference would be a loss (debit)."
+  }
+ ],
+ "summarye": [
+  "Asset cost = purchase price + preparation-for-use expenses (shipping, installation).",
+  "Depreciation spreads cost over the useful life; it is not a market valuation. Land is not depreciated.",
+  "Straight line = (cost − salvage) ÷ life.",
+  "The entry: Depreciation Expense (debit) / Accumulated Depreciation (credit) — accumulated depreciation is a contra account to the asset.",
+  "Book value = cost − accumulated depreciation.",
+  "On sale: the difference between sale price and book value = gain or loss on sale."
  ]
 }

@@ -26,5 +26,32 @@
   "حقوق الملكية = رأس المال + الأرباح المحتجزة − المسحوبات الشخصية.",
   "المسحوبات تقلل حقوق الملكية ومش مصروف، فما تظهرش في قائمة الدخل.",
   "كل عملية مالية لازم يكون ليها طرفين على الأقل: مدين ودائن متساويين (القيد المزدوج)."
+ ],
+ "namee": "Accounting Basics & the Equation",
+ "lessone": [
+  {
+   "h": "Why accounting?",
+   "body": "Accounting is the language of business: it records every financial transaction that happens in the entity and turns it into reports that help the decision maker. Any event with a financial effect must be recorded: a purchase, a sale, paying salaries, borrowing. What has no financial effect (like signing an employment contract with a new employee before they start) is not recorded as an entry."
+  },
+  {
+   "h": "The accounting equation",
+   "body": "Assets = Liabilities + Equity.\nAssets: everything the entity owns (cash, inventory, cars, buildings, receivables).\nLiabilities: what it owes to others (loans, payables to suppliers, accrued expenses).\nEquity: what belongs to the owner (capital + retained earnings − drawings).\nThis equation always holds: every entry affects two sides so the balance is preserved."
+  },
+  {
+   "h": "A worked example",
+   "body": "An entity started with cash capital of 100,000:\nAssets (cash) 100,000 = Liabilities 0 + Equity 100,000.\nIt bought goods on credit for 30,000:\nAssets 130,000 (cash 100,000 + inventory 30,000) = Liabilities 30,000 + Equity 100,000.\nIt paid the supplier 10,000:\nAssets 120,000 = Liabilities 20,000 + Equity 100,000."
+  },
+  {
+   "h": "Debit and credit",
+   "body": "Every account has a nature:\nAssets and expenses are debit in nature: they increase on the debit side and decrease on the credit side.\nLiabilities, equity and revenues are credit in nature: they increase on the credit side and decrease on the debit side.\nRemember it this way: what comes into the entity or what it pays out = debit, and the source of funding = credit."
+  }
+ ],
+ "summarye": [
+  "The equation: Assets = Liabilities + Equity; it stays balanced after every entry.",
+  "Assets and expenses are debit in nature (increase as debits).",
+  "Liabilities, equity and revenues are credit in nature (increase as credits).",
+  "Equity = capital + retained earnings − personal drawings.",
+  "Drawings reduce equity and are not an expense, so they never appear in the income statement.",
+  "Every financial transaction must have at least two sides: equal debit and credit (double entry)."
  ]
 }

@@ -30,5 +30,36 @@
   "قيود التسوية هدفها: كل فترة تتحمل إيراداتها ومصروفاتها بس.",
   "لو نسيت تسوية مصروف مستحق: المصروفات ناقصة والربح مبالغ فيه.",
   "لو نسيت تسوية إيراد مستحق: الإيرادات ناقصة والربح أقل من الحقيقي."
+ ],
+ "namee": "Revenues, Expenses & Adjustments",
+ "lessone": [
+  {
+   "h": "The accrual basis",
+   "body": "Revenue is recorded when it is earned (delivery of the goods or performance of the service), not when we receive the money, and an expense is recorded when we benefit from it, not when we pay it. That is the core difference from the cash basis, which records only on collection and payment. IFRS and the presentation standard in Saudi Arabia adopt the accrual basis."
+  },
+  {
+   "h": "Prepaid and accrued expenses",
+   "body": "Prepaid expense: we paid now for a coming period (a year's rent paid in advance) — an asset; the part belonging to the coming period is not the current year's expense.\nAccrued expense: we benefited from it but have not paid yet (December salaries paid in January) — a liability, and it must be recorded as an expense in the year of benefit."
+  },
+  {
+   "h": "Unearned and accrued revenues",
+   "body": "Unearned revenue: we collected money for a service we have yet to deliver (an annual subscription) — a liability on us until we deliver the service.\nAccrued revenue: we delivered the service but have not collected yet (an invoice not yet issued) — an asset (accrued revenue/receivable)."
+  },
+  {
+   "h": "Adjusting entries",
+   "body": "At year end we make adjusting entries so each period is charged only with what belongs to it:\nAnnual rent of 24,000 paid at the start of October, and the fiscal year ends 31 December:\nActual expense = 3 months × 2,000 = 6,000, and the remaining 18,000 is a prepaid expense (asset).\nThe adjusting entry, if the whole amount had been recorded as expense: 18,000 Dr. Prepaid Expense — 18,000 Cr. Rent Expense."
+  },
+  {
+   "h": "An unearned-revenue example",
+   "body": "A company collected 12,000 for a full-year subscription starting 1/11, and closed its books on 31/12:\nWhat belongs to the year = 2 months × 1,000 = 2,000 revenue.\nThe remaining 10,000 is unearned revenue (a liability).\nThe adjusting entry: 10,000 Dr. Subscription Revenue — 10,000 Cr. Unearned Revenue."
+  }
+ ],
+ "summarye": [
+  "Accrual: revenue when earned and expense when the benefit is consumed, regardless of collection and payment.",
+  "A prepaid expense is an asset; an accrued expense is a liability.",
+  "Unearned revenue is a liability; accrued revenue is an asset.",
+  "The goal of adjusting entries: each period bears only its own revenues and expenses.",
+  "If you forget an accrued-expense adjustment: expenses are understated and profit is overstated.",
+  "If you forget an accrued-revenue adjustment: revenues are understated and profit is below the truth."
  ]
 }
