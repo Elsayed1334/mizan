@@ -12,7 +12,15 @@
     "الضرائب فقط"
    ],
    "a": 0,
-   "exp": "تكلفة المنتج = مواد مباشرة + عمل مباشر + تكاليف صناعية غير مباشرة."
+   "exp": "تكلفة المنتج = مواد مباشرة + عمل مباشر + تكاليف صناعية غير مباشرة.",
+   "qe": "The main cost elements of a product:",
+   "oe": [
+    "Direct materials, direct labor and manufacturing overhead",
+    "Sales and revenues",
+    "Assets and liabilities",
+    "Taxes only"
+   ],
+   "expe": "Product cost = direct materials + direct labor + manufacturing overhead."
   },
   {
    "lvl": 1,
@@ -24,7 +32,15 @@
     "تخص الإدارة"
    ],
    "a": 1,
-   "exp": "المباشرة ترتبط بالوحدة ارتباطًا واضحًا كالمواد الداخلة في المنتج وأجور من يصنعونه."
+   "exp": "المباشرة ترتبط بالوحدة ارتباطًا واضحًا كالمواد الداخلة في المنتج وأجور من يصنعونه.",
+   "qe": "Direct costs are those that:",
+   "oe": [
+    "Do not change with production",
+    "Belong to units of production and are easily traced to them",
+    "Are allocated on estimated bases",
+    "Belong to administration"
+   ],
+   "expe": "Direct costs are clearly linked to the unit, like materials entering the product and the wages of those who make it."
   },
   {
    "lvl": 1,
@@ -36,7 +52,15 @@
     "عمولات البيع"
    ],
    "a": 2,
-   "exp": "تكاليف المصنع التي لا تتبع مباشرة للوحدة كإهلاك الآلات وأجور المشرفين والوقود."
+   "exp": "تكاليف المصنع التي لا تتبع مباشرة للوحدة كإهلاك الآلات وأجور المشرفين والوقود.",
+   "qe": "Manufacturing overhead includes:",
+   "oe": [
+    "Direct materials",
+    "Direct labor",
+    "Factory depreciation, supervision and indirect materials",
+    "Selling commissions"
+   ],
+   "expe": "Factory costs not directly traceable to the unit, such as machine depreciation, supervisors' wages and fuel."
   },
   {
    "lvl": 1,
@@ -48,7 +72,15 @@
     "مواد + غير مباشرة"
    ],
    "a": 0,
-   "exp": "التكلفة الأولية = المواد المباشرة + الأجور المباشرة (prime cost)."
+   "exp": "التكلفة الأولية = المواد المباشرة + الأجور المباشرة (prime cost).",
+   "qe": "Prime cost =",
+   "oe": [
+    "Direct materials + direct labor",
+    "Direct labor + overhead",
+    "All costs",
+    "Materials + overhead"
+   ],
+   "expe": "Prime cost = direct materials + direct labor."
   },
   {
    "lvl": 1,
@@ -60,7 +92,15 @@
     "البيعية + الإدارية"
    ],
    "a": 1,
-   "exp": "تكاليف التحويل ما يلزم لتحويل المواد إلى منتج تام: عمل مباشر + غير مباشرة."
+   "exp": "تكاليف التحويل ما يلزم لتحويل المواد إلى منتج تام: عمل مباشر + غير مباشرة.",
+   "qe": "Conversion costs =",
+   "oe": [
+    "Direct materials + direct labor",
+    "Direct labor + manufacturing overhead",
+    "Materials + overhead",
+    "Selling + administrative"
+   ],
+   "expe": "Conversion costs are what is needed to turn materials into finished product: direct labor + overhead."
   },
   {
    "lvl": 1,
@@ -72,7 +112,15 @@
     "تخص الفترة فقط"
    ],
    "a": 1,
-   "exp": "المتغيرة تزيد بزيادة الوحدات وتبقى للوحدة ثابتة تقريبًا كالمواد المباشرة."
+   "exp": "المتغيرة تزيد بزيادة الوحدات وتبقى للوحدة ثابتة تقريبًا كالمواد المباشرة.",
+   "qe": "A variable cost:",
+   "oe": [
+    "Is fixed in total however much production rises",
+    "Changes in total with activity volume and is constant per unit",
+    "Has no relation to production",
+    "Belongs only to the period"
+   ],
+   "expe": "Variable costs rise with units while staying roughly constant per unit, like direct materials."
   },
   {
    "lvl": 1,
@@ -84,7 +132,15 @@
     "صفر"
    ],
    "a": 1,
-   "exp": "كالإيجار: مجموعها ثابت في المدى الملائم، ونصيب الوحدة منها ينخفض بزيادة الوحدات."
+   "exp": "كالإيجار: مجموعها ثابت في المدى الملائم، ونصيب الوحدة منها ينخفض بزيادة الوحدات.",
+   "qe": "A fixed cost:",
+   "oe": [
+    "Changes per unit by the same amount",
+    "Is fixed in total within the relevant range and decreases per unit as production rises",
+    "Is always variable",
+    "Zero"
+   ],
+   "expe": "Like rent: its total is fixed within the relevant range, and its per-unit share falls as units increase."
   },
   {
    "lvl": 1,
@@ -96,7 +152,15 @@
     "أعلى مبيعات"
    ],
    "a": 1,
-   "exp": "عندها لا ربح ولا خسارة؛ ما بعدها ربح وما قبلها خسارة."
+   "exp": "عندها لا ربح ولا خسارة؛ ما بعدها ربح وما قبلها خسارة.",
+   "qe": "The break-even point is the volume of:",
+   "oe": [
+    "Maximum profit",
+    "Activity at which revenues equal total costs",
+    "Minimum production",
+    "Highest sales"
+   ],
+   "expe": "At it there is no profit and no loss; beyond it is profit, before it is loss."
   },
   {
    "lvl": 2,
@@ -108,7 +172,15 @@
     "10,000"
    ],
    "a": 1,
-   "exp": "هامش المساهمة = 20؛ 100,000 ÷ 20 = 5,000 وحدة."
+   "exp": "هامش المساهمة = 20؛ 100,000 ÷ 20 = 5,000 وحدة.",
+   "qe": "Unit price 50 SAR, variable 30, fixed costs 100,000. Break-even in units:",
+   "oe": [
+    "2,000",
+    "5,000",
+    "3,333",
+    "10,000"
+   ],
+   "expe": "Contribution margin = 20; 100,000 ÷ 20 = 5,000 units."
   },
   {
    "lvl": 2,
@@ -120,7 +192,15 @@
     "500,000"
    ],
    "a": 0,
-   "exp": "5,000 وحدة × 50 = 250,000 ريال، أو 100,000 ÷ نسبة هامش المساهمة 40%."
+   "exp": "5,000 وحدة × 50 = 250,000 ريال، أو 100,000 ÷ نسبة هامش المساهمة 40%.",
+   "qe": "With the same data, break-even in SAR:",
+   "oe": [
+    "250,000",
+    "100,000",
+    "200,000",
+    "500,000"
+   ],
+   "expe": "5,000 units × 50 = 250,000 SAR, or 100,000 ÷ 40% contribution-margin ratio."
   },
   {
    "lvl": 2,
@@ -132,7 +212,15 @@
     "الإيرادات ÷ الوحدات"
    ],
    "a": 1,
-   "exp": "هو ما تساهم به كل وحدة في تغطية الثابتة ثم تحقيق الربح."
+   "exp": "هو ما تساهم به كل وحدة في تغطية الثابتة ثم تحقيق الربح.",
+   "qe": "Contribution margin per unit =",
+   "oe": [
+    "Selling price − total cost",
+    "Selling price − variable cost",
+    "Fixed costs ÷ units",
+    "Revenues ÷ units"
+   ],
+   "expe": "It is what each unit contributes toward covering fixed costs and then generating profit."
   },
   {
    "lvl": 2,
@@ -144,7 +232,15 @@
     "800,000"
    ],
    "a": 1,
-   "exp": "200,000 ÷ 0.40 = 500,000 ريال."
+   "exp": "200,000 ÷ 0.40 = 500,000 ريال.",
+   "qe": "Contribution-margin ratio 40% and fixed costs 200,000 SAR. Break-even sales:",
+   "oe": [
+    "80,000",
+    "500,000",
+    "200,000",
+    "800,000"
+   ],
+   "expe": "200,000 ÷ 0.40 = 500,000 SAR."
   },
   {
    "lvl": 2,
@@ -156,7 +252,15 @@
     "6,500"
    ],
    "a": 1,
-   "exp": "(100,000 + 60,000) ÷ 20 = 8,000 وحدة."
+   "exp": "(100,000 + 60,000) ÷ 20 = 8,000 وحدة.",
+   "qe": "To achieve a target profit of 60,000 SAR with fixed costs of 100,000 and a contribution margin of 20 per unit, the required units:",
+   "oe": [
+    "5,000",
+    "8,000",
+    "3,000",
+    "6,500"
+   ],
+   "expe": "(100,000 + 60,000) ÷ 20 = 8,000 units."
   },
   {
    "lvl": 2,
@@ -168,7 +272,15 @@
     "المتغيرة − الثابتة"
    ],
    "a": 0,
-   "exp": "يقيس مقدار ما يمكن أن تنخفض به المبيعات قبل الوصول للتعادل (الخسارة)."
+   "exp": "يقيس مقدار ما يمكن أن تنخفض به المبيعات قبل الوصول للتعادل (الخسارة).",
+   "qe": "Margin of safety =",
+   "oe": [
+    "Actual sales − break-even sales",
+    "Sales + fixed costs",
+    "Break-even − actual",
+    "Variable − fixed"
+   ],
+   "expe": "It measures how far sales can fall before reaching break-even (a loss)."
   },
   {
    "lvl": 2,
@@ -180,7 +292,15 @@
     "المبيعات − الربح"
    ],
    "a": 0,
-   "exp": "تكلفة البضاعة المباعة = تكلفة الإنتاج معدلة بمخزون الإنتاج التام أولًا وآخرًا."
+   "exp": "تكلفة البضاعة المباعة = تكلفة الإنتاج معدلة بمخزون الإنتاج التام أولًا وآخرًا.",
+   "qe": "Cost of finished goods =",
+   "oe": [
+    "Cost of production + opening finished inventory − closing finished inventory",
+    "Materials + wages only",
+    "Cost of goods sold",
+    "Sales − profit"
+   ],
+   "expe": "Cost of goods sold = production cost adjusted for opening and closing finished-goods inventory."
   },
   {
    "lvl": 3,
@@ -192,7 +312,15 @@
     "600,000"
    ],
    "a": 0,
-   "exp": "هامش الأمان = 200,000 ريال؛ نسبته = 200,000 ÷ 600,000 = 33.3% تقريبًا."
+   "exp": "هامش الأمان = 200,000 ريال؛ نسبته = 200,000 ÷ 600,000 = 33.3% تقريبًا.",
+   "qe": "Actual sales 600,000 SAR and break-even sales 400,000. Margin of safety and its ratio:",
+   "oe": [
+    "200,000 and 33.3%",
+    "200,000 and 50%",
+    "400,000 and 66%",
+    "600,000"
+   ],
+   "expe": "Margin of safety = 200,000 SAR; its ratio = 200,000 ÷ 600,000 ≈ 33.3%."
   },
   {
    "lvl": 3,
@@ -204,7 +332,15 @@
     "توزع على المخزون"
    ],
    "a": 1,
-   "exp": "التكلفة المتغيرة تحمل الثابتة الصناعية على الفترة، فتختلف تقييمات المخزون والربح عن الكلية."
+   "exp": "التكلفة المتغيرة تحمل الثابتة الصناعية على الفترة، فتختلف تقييمات المخزون والربح عن الكلية.",
+   "qe": "Under variable (direct) costing, fixed manufacturing overhead:",
+   "oe": [
+    "Is charged to the product",
+    "Is fully charged as a period expense",
+    "Is carried to next year",
+    "Is allocated to inventory"
+   ],
+   "expe": "Variable costing treats fixed manufacturing overhead as a period cost, so inventory values and profit differ from absorption costing."
   },
   {
    "lvl": 3,
@@ -216,7 +352,15 @@
     "صفر"
    ],
    "a": 1,
-   "exp": "في الكلية ترحل الثابتة المحبوسة في المخزون للفترة التالية فيرتفع ربح الفترة الحالية."
+   "exp": "في الكلية ترحل الثابتة المحبوسة في المخزون للفترة التالية فيرتفع ربح الفترة الحالية.",
+   "qe": "When production exceeds sales, absorption-costing profit compared with variable costing is:",
+   "oe": [
+    "Lower",
+    "Higher because part of the fixed cost is trapped in ending inventory",
+    "Always equal",
+    "Zero"
+   ],
+   "expe": "Under absorption costing, the fixed cost trapped in inventory carries to the next period, raising the current period's profit."
   },
   {
    "lvl": 3,
@@ -228,7 +372,15 @@
     "4"
    ],
    "a": 1,
-   "exp": "12,000 × 4 = 48,000 ريال تكاليف غير مباشرة محملة على الإنتاج."
+   "exp": "12,000 × 4 = 48,000 ريال تكاليف غير مباشرة محملة على الإنتاج.",
+   "qe": "A predetermined overhead rate of 4 SAR per direct-labor hour and 12,000 actual hours. Applied overhead:",
+   "oe": [
+    "3,000",
+    "48,000",
+    "12,000",
+    "4"
+   ],
+   "expe": "12,000 × 4 = 48,000 SAR of overhead applied to production."
   },
   {
    "lvl": 3,
@@ -240,7 +392,15 @@
     "يلغى"
    ],
    "a": 1,
-   "exp": "نقص التحميل (الفعلية أكبر) يحمل على تكلفة البضاعة المباعة أو يوزع، والشائع تحميله عليها."
+   "exp": "نقص التحميل (الفعلية أكبر) يحمل على تكلفة البضاعة المباعة أو يوزع، والشائع تحميله عليها.",
+   "qe": "If applied overhead is 48,000 SAR and actual is 52,000, the 4,000 difference is usually:",
+   "oe": [
+    "Added to inventory",
+    "Charged to the period's cost of goods sold (under-applied)",
+    "Added to revenue",
+    "Cancelled"
+   ],
+   "expe": "Under-applied overhead (actual higher) is charged to cost of goods sold or allocated; charging it to COGS is the common practice."
   },
   {
    "lvl": 2,
@@ -252,7 +412,15 @@
     "4,500 وحدة"
    ],
    "a": 0,
-   "exp": "هامش مساهمة الوحدة = 80 − 50 = 30؛ التعادل = 90,000 ÷ 30 = 3,000 وحدة."
+   "exp": "هامش مساهمة الوحدة = 80 − 50 = 30؛ التعادل = 90,000 ÷ 30 = 3,000 وحدة.",
+   "qe": "Unit selling price 80 SAR, variable cost 50, fixed costs 90,000 SAR. Break-even in units:",
+   "oe": [
+    "3,000 units",
+    "1,800 units",
+    "1,125 units",
+    "4,500 units"
+   ],
+   "expe": "Contribution margin per unit = 80 − 50 = 30; break-even = 90,000 ÷ 30 = 3,000 units."
   },
   {
    "lvl": 2,
@@ -264,7 +432,15 @@
     "360,000 ريال"
    ],
    "a": 0,
-   "exp": "نسبة هامش المساهمة = 30/80 = 37.5%؛ التعادل = 90,000 ÷ 37.5% = 240,000 ريال."
+   "exp": "نسبة هامش المساهمة = 30/80 = 37.5%؛ التعادل = 90,000 ÷ 37.5% = 240,000 ريال.",
+   "qe": "With the same data, break-even in SAR:",
+   "oe": [
+    "240,000 SAR",
+    "144,000 SAR",
+    "90,000 SAR",
+    "360,000 SAR"
+   ],
+   "expe": "Contribution-margin ratio = 30/80 = 37.5%; break-even = 90,000 ÷ 37.5% = 240,000 SAR."
   },
   {
    "lvl": 2,
@@ -276,7 +452,15 @@
     "5,000 وحدة"
    ],
    "a": 0,
-   "exp": "(ثابتة + ربح مستهدف) ÷ هامش المساهمة = 120,000 ÷ 30 = 4,000 وحدة."
+   "exp": "(ثابتة + ربح مستهدف) ÷ هامش المساهمة = 120,000 ÷ 30 = 4,000 وحدة.",
+   "qe": "To achieve a target profit of 30,000 SAR with the same data, the required units:",
+   "oe": [
+    "4,000 units",
+    "3,000 units",
+    "3,750 units",
+    "5,000 units"
+   ],
+   "expe": "(Fixed costs + target profit) ÷ contribution margin = 120,000 ÷ 30 = 4,000 units."
   },
   {
    "lvl": 2,
@@ -288,7 +472,15 @@
     "52,000 محملة ولا فرق"
    ],
    "a": 0,
-   "exp": "المحملة = 5 × 10,000 = 50,000 > الفعلية 47,000، فيوجد زيادة تحميل (دائنة) بـ3,000."
+   "exp": "المحملة = 5 × 10,000 = 50,000 > الفعلية 47,000، فيوجد زيادة تحميل (دائنة) بـ3,000.",
+   "qe": "Predetermined overhead rate 5 SAR per direct-labor hour, actual hours 10,000, actual overhead 47,000 SAR. Applied and the difference:",
+   "oe": [
+    "50,000 applied and 3,000 over-applied",
+    "47,000 applied and 3,000 under-applied",
+    "50,000 applied and 3,000 under-applied",
+    "52,000 applied with no difference"
+   ],
+   "expe": "Applied = 5 × 10,000 = 50,000 > actual 47,000, so there is over-applied overhead (credit) of 3,000."
   },
   {
    "lvl": 2,
@@ -300,7 +492,15 @@
     "65,000 و15,000"
    ],
    "a": 0,
-   "exp": "الأولية = مواد + أجور مباشرة = 65,000؛ التحويل = أجور مباشرة + غير مباشرة = 40,000."
+   "exp": "الأولية = مواد + أجور مباشرة = 65,000؛ التحويل = أجور مباشرة + غير مباشرة = 40,000.",
+   "qe": "Direct materials 40,000 SAR, direct labor 25,000, manufacturing overhead 15,000. Prime cost and conversion cost:",
+   "oe": [
+    "65,000 and 40,000",
+    "55,000 and 65,000",
+    "80,000 and 40,000",
+    "65,000 and 15,000"
+   ],
+   "expe": "Prime = materials + direct labor = 65,000; conversion = direct labor + overhead = 40,000."
   },
   {
    "lvl": 2,
@@ -312,7 +512,15 @@
     "تصبح صفرًا"
    ],
    "a": 0,
-   "exp": "طبيعة المتغيرة: ثابتة على مستوى الوحدة ومتغيرة في إجمالها مع حجم النشاط."
+   "exp": "طبيعة المتغيرة: ثابتة على مستوى الوحدة ومتغيرة في إجمالها مع حجم النشاط.",
+   "qe": "Variable cost per unit when production volume rises:",
+   "oe": [
+    "Stays constant per unit while its total rises",
+    "Decreases per unit",
+    "Increases per unit",
+    "Becomes zero"
+   ],
+   "expe": "The nature of variable costs: constant per unit, changing in total with activity volume."
   },
   {
    "lvl": 2,
@@ -324,7 +532,15 @@
     "200,000 ريال"
    ],
    "a": 0,
-   "exp": "20,000 + 180,000 − 25,000 = 175,000 ريال."
+   "exp": "20,000 + 180,000 − 25,000 = 175,000 ريال.",
+   "qe": "Opening work in process 20,000 SAR, period costs 180,000, closing work in process 25,000. Cost of finished production:",
+   "oe": [
+    "175,000 SAR",
+    "185,000 SAR",
+    "225,000 SAR",
+    "200,000 SAR"
+   ],
+   "expe": "20,000 + 180,000 − 25,000 = 175,000 SAR."
   },
   {
    "lvl": 2,
@@ -336,7 +552,15 @@
     "100,000 ريال و20%"
    ],
    "a": 0,
-   "exp": "هامش الأمان = 500,000 − 350,000 = 150,000؛ نسبته = 150,000 ÷ 500,000 = 30%."
+   "exp": "هامش الأمان = 500,000 − 350,000 = 150,000؛ نسبته = 150,000 ÷ 500,000 = 30%.",
+   "qe": "Actual sales 500,000 SAR and break-even sales 350,000. Margin of safety and its ratio:",
+   "oe": [
+    "150,000 SAR and 30%",
+    "150,000 SAR and 43%",
+    "350,000 SAR and 70%",
+    "100,000 SAR and 20%"
+   ],
+   "expe": "Margin of safety = 500,000 − 350,000 = 150,000; its ratio = 150,000 ÷ 500,000 = 30%."
   },
   {
    "lvl": 3,
@@ -348,7 +572,15 @@
     "لا يمكن تحديده"
    ],
    "a": 0,
-   "exp": "بعد التعادل تتحقق الثابتة كاملًا، فيسقط هامش مساهمة كل وحدة إضافية كاملًا على الربح: 1,000 × 30 = 30,000."
+   "exp": "بعد التعادل تتحقق الثابتة كاملًا، فيسقط هامش مساهمة كل وحدة إضافية كاملًا على الربح: 1,000 × 30 = 30,000.",
+   "qe": "If sales exceed break-even by 1,000 units and the contribution margin per unit is 30 SAR, net profit is:",
+   "oe": [
+    "30,000 SAR",
+    "80,000 SAR",
+    "50,000 SAR",
+    "Cannot be determined"
+   ],
+   "expe": "Beyond break-even, fixed costs are fully covered, so each extra unit's contribution margin falls entirely to profit: 1,000 × 30 = 30,000."
   },
   {
    "lvl": 2,
@@ -360,7 +592,15 @@
     "تخصم من المبيعات مباشرة"
    ],
    "a": 0,
-   "exp": "التحميل الكلي يوزع الثابتة على الوحدات فتبقى في المخزون حتى البيع، بخلاف التحميل المتغير الذي يعالجها مصروف فترة."
+   "exp": "التحميل الكلي يوزع الثابتة على الوحدات فتبقى في المخزون حتى البيع، بخلاف التحميل المتغير الذي يعالجها مصروف فترة.",
+   "qe": "Under full (absorption) costing, fixed manufacturing overhead:",
+   "oe": [
+    "Enters the cost of each unit produced",
+    "Is treated as a period expense",
+    "Is closed to capital",
+    "Is deducted from sales directly"
+   ],
+   "expe": "Absorption costing spreads fixed costs over units so they remain in inventory until sold, unlike variable costing which treats them as a period expense."
   }
  ]
 }

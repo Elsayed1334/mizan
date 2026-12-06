@@ -2,51 +2,61 @@
  {
   "t": 1,
   "name": "أساسيات المحاسبة والمعادلة",
-  "count": 30
+  "count": 30,
+  "namee": "Accounting Basics & the Equation"
  },
  {
   "t": 2,
   "name": "قيود اليومية والترحيل",
-  "count": 30
+  "count": 30,
+  "namee": "Journal Entries & Posting"
  },
  {
   "t": 3,
   "name": "القوائم المالية",
-  "count": 30
+  "count": 30,
+  "namee": "Financial Statements"
  },
  {
   "t": 4,
   "name": "الإيرادات والمصروفات والتسويات",
-  "count": 30
+  "count": 30,
+  "namee": "Revenues, Expenses & Adjustments"
  },
  {
   "t": 5,
   "name": "الأصول الثابتة والإهلاك",
-  "count": 30
+  "count": 30,
+  "namee": "Fixed Assets & Depreciation"
  },
  {
   "t": 6,
   "name": "المخزون وتقييمه",
-  "count": 30
+  "count": 30,
+  "namee": "Inventory & Valuation"
  },
  {
   "t": 7,
   "name": "الذمم المدينة والديون المشكوك فيها",
-  "count": 30
+  "count": 30,
+  "namee": "Receivables & Doubtful Debts"
  },
  {
   "t": 8,
   "name": "ضريبة القيمة المضافة 15% (السعودية)",
-  "count": 30
+  "count": 30,
+  "namee": "VAT 15% (Saudi Arabia)"
  },
  {
   "t": 9,
   "name": "محاسبة التكاليف",
-  "count": 30
+  "count": 30,
+  "namee": "Cost Accounting"
  },
  {
   "t": 10,
   "name": "التحليل المالي والنسب",
-  "count": 30
+  "count": 30,
+  "namee": "Financial Analysis & Ratios"
  }
 ]

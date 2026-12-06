@@ -12,7 +12,15 @@
     "مدينًا ودائنًا معًا"
    ],
    "a": 1,
-   "exp": "المشتريات مصروف/أصل يزيد، والزيادة في هذه الحسابات تسجل في الجانب المدين."
+   "exp": "المشتريات مصروف/أصل يزيد، والزيادة في هذه الحسابات تسجل في الجانب المدين.",
+   "qe": "When buying goods for cash, the Purchases (Inventory) account is:",
+   "oe": [
+    "Credited",
+    "Debited",
+    "Not recorded",
+    "Both debited and credited"
+   ],
+   "expe": "Purchases is an expense/asset that increases, and increases in these accounts are recorded on the debit side."
   },
   {
    "lvl": 1,
@@ -24,7 +32,15 @@
     "لا يتأثر"
    ],
    "a": 1,
-   "exp": "النقدية أصل نقص، ونقص الأصول يسجل في الجانب الدائن."
+   "exp": "النقدية أصل نقص، ونقص الأصول يسجل في الجانب الدائن.",
+   "qe": "In a cash purchase of goods, the Cash account is:",
+   "oe": [
+    "Debited",
+    "Credited",
+    "Both debited and credited",
+    "Not affected"
+   ],
+   "expe": "Cash is an asset that decreased, and decreases in assets are recorded on the credit side."
   },
   {
    "lvl": 1,
@@ -36,7 +52,15 @@
     "يرحل إلى حسابين فقط"
    ],
    "a": 0,
-   "exp": "القيد المركب يجمع عدة أطراف مدينة أو دائنة في قيد واحد، مع بقاء توازن الجانبين."
+   "exp": "القيد المركب يجمع عدة أطراف مدينة أو دائنة في قيد واحد، مع بقاء توازن الجانبين.",
+   "qe": "A compound entry is an entry that:",
+   "oe": [
+    "Contains more than one debit party or more than one credit party",
+    "Contains only two parties",
+    "Is recorded twice in the journal",
+    "Is posted to only two accounts"
+   ],
+   "expe": "A compound entry combines several debit or credit parties in one entry, while the two sides remain balanced."
   },
   {
    "lvl": 1,
@@ -48,7 +72,15 @@
     "كشف البنك"
    ],
    "a": 1,
-   "exp": "الترحيل نقل أثر القيود من اليومية إلى حساباتها في دفتر الأستاذ."
+   "exp": "الترحيل نقل أثر القيود من اليومية إلى حساباتها في دفتر الأستاذ.",
+   "qe": "An entry is posted from the journal to:",
+   "oe": [
+    "The trial balance directly",
+    "The ledger",
+    "The income statement",
+    "The bank statement"
+   ],
+   "expe": "Posting transfers the effect of entries from the journal to their accounts in the ledger."
   },
   {
    "lvl": 1,
@@ -60,7 +92,15 @@
     "صحة الأسعار"
    ],
    "a": 1,
-   "exp": "ميزان المراجعة يثبت التوازن الحسابي فقط، ولا يكشف أخطاء التوجيه أو السقوط المتوازنة."
+   "exp": "ميزان المراجعة يثبت التوازن الحسابي فقط، ولا يكشف أخطاء التوجيه أو السقوط المتوازنة.",
+   "qe": "The trial balance verifies:",
+   "oe": [
+    "Correct valuation",
+    "That total debit balances equal total credit balances",
+    "Detection of every kind of error",
+    "Correct pricing"
+   ],
+   "expe": "The trial balance only proves arithmetic balance; it does not reveal misclassification or offsetting omission errors."
   },
   {
    "lvl": 1,
@@ -72,7 +112,15 @@
     "مدينًا بالتكلفة فقط"
    ],
    "a": 1,
-   "exp": "النقدية أصل زاد بمبلغ البيع، وزيادة الأصول تسجل مدينة."
+   "exp": "النقدية أصل زاد بمبلغ البيع، وزيادة الأصول تسجل مدينة.",
+   "qe": "When goods are sold for cash, the Cash account is:",
+   "oe": [
+    "Credited",
+    "Debited",
+    "Not affected",
+    "Debited at cost only"
+   ],
+   "expe": "Cash is an asset that increased by the sale amount, and increases in assets are recorded as debits."
   },
   {
    "lvl": 1,
@@ -84,7 +132,15 @@
     "حسب طبيعة العملية"
    ],
    "a": 1,
-   "exp": "النقدية أصل، والأصول تزيد مدينة وتنقص دائنة."
+   "exp": "النقدية أصل، والأصول تزيد مدينة وتنقص دائنة.",
+   "qe": "The Cash account increases on the:",
+   "oe": [
+    "Credit side",
+    "Debit side",
+    "Either side",
+    "Depends on the transaction"
+   ],
+   "expe": "Cash is an asset; assets increase on the debit side and decrease on the credit side."
   },
   {
    "lvl": 1,
@@ -96,7 +152,15 @@
     "مدين مصروف الرواتب / دائن رأس المال"
    ],
    "a": 0,
-   "exp": "المصروف يزيد مدينًا والنقدية تنقص دائنة."
+   "exp": "المصروف يزيد مدينًا والنقدية تنقص دائنة.",
+   "qe": "The entry for paying employees' salaries in cash:",
+   "oe": [
+    "Debit Salaries Expense / Credit Cash",
+    "Debit Cash / Credit Salaries Expense",
+    "Debit Accrued Salaries / Credit Cash",
+    "Debit Salaries Expense / Credit Capital"
+   ],
+   "expe": "The expense increases (debit) and cash decreases (credit)."
   },
   {
    "lvl": 2,
@@ -108,7 +172,15 @@
     "مدين مصروف معدات / دائن نقدية 10,000"
    ],
    "a": 1,
-   "exp": "المعدات أصل زاد مدينًا، والالتزام تجاه المورد (ذمم دائنة) زاد دائنًا."
+   "exp": "المعدات أصل زاد مدينًا، والالتزام تجاه المورد (ذمم دائنة) زاد دائنًا.",
+   "qe": "Equipment bought for 10,000 SAR on credit. The entry:",
+   "oe": [
+    "Debit Equipment 10,000 / Credit Cash 10,000",
+    "Debit Equipment 10,000 / Credit Accounts Payable 10,000",
+    "Debit Accounts Payable 10,000 / Credit Equipment 10,000",
+    "Debit Equipment Expense / Credit Cash 10,000"
+   ],
+   "expe": "Equipment is an asset that increased (debit), and the liability to the supplier (accounts payable) increased (credit)."
   },
   {
    "lvl": 2,
@@ -120,7 +192,15 @@
     "مدين ذمم مدينة / دائن مخزون"
    ],
    "a": 1,
-   "exp": "الذمم المدينة (أصل) تزيد مدينة، والمبيعات (إيراد) تزيد دائنة."
+   "exp": "الذمم المدينة (أصل) تزيد مدينة، والمبيعات (إيراد) تزيد دائنة.",
+   "qe": "Goods sold on credit for 5,000 SAR. The entry:",
+   "oe": [
+    "Debit Sales / Credit Accounts Receivable",
+    "Debit Accounts Receivable / Credit Sales",
+    "Debit Cash / Credit Sales",
+    "Debit Accounts Receivable / Credit Inventory"
+   ],
+   "expe": "Accounts receivable (asset) increases (debit), and sales (revenue) increases (credit)."
   },
   {
    "lvl": 2,
@@ -132,7 +212,15 @@
     "مدين مبيعات / دائن نقدية"
    ],
    "a": 0,
-   "exp": "النقدية تزيد مدينة والذمم المدينة تنقص دائنة؛ لا إيراد جديد لأنه سُجل عند البيع."
+   "exp": "النقدية تزيد مدينة والذمم المدينة تنقص دائنة؛ لا إيراد جديد لأنه سُجل عند البيع.",
+   "qe": "Collecting an amount from a customer who had bought on credit:",
+   "oe": [
+    "Debit Cash / Credit Accounts Receivable",
+    "Debit Accounts Receivable / Credit Cash",
+    "Debit Cash / Credit Sales",
+    "Debit Sales / Credit Cash"
+   ],
+   "expe": "Cash increases (debit) and accounts receivable decreases (credit); there is no new revenue because it was recorded at the sale."
   },
   {
    "lvl": 2,
@@ -144,7 +232,15 @@
     "مدين ذمم دائنة / دائن مشتريات"
    ],
    "a": 1,
-   "exp": "الذمم الدائنة (التزام) تنقص مدينة، والنقدية تنقص دائنة."
+   "exp": "الذمم الدائنة (التزام) تنقص مدينة، والنقدية تنقص دائنة.",
+   "qe": "Paying an amount to a supplier:",
+   "oe": [
+    "Debit Cash / Credit Accounts Payable",
+    "Debit Accounts Payable / Credit Cash",
+    "Debit Purchases / Credit Cash",
+    "Debit Accounts Payable / Credit Purchases"
+   ],
+   "expe": "Accounts payable (liability) decreases (debit), and cash decreases (credit)."
   },
   {
    "lvl": 2,
@@ -156,7 +252,15 @@
     "مدين مصروف مقدم / دائن نقدية"
    ],
    "a": 0,
-   "exp": "تحميل الفترة بمصروفها مدينًا، مع إثبات التزام (مصروف مستحق) دائنًا لعدم السداد."
+   "exp": "تحميل الفترة بمصروفها مدينًا، مع إثبات التزام (مصروف مستحق) دائنًا لعدم السداد.",
+   "qe": "The entry to record accrued, unpaid electricity expense at period end:",
+   "oe": [
+    "Debit Electricity Expense / Credit Accrued Expense",
+    "Debit Accrued Expense / Credit Electricity Expense",
+    "Debit Electricity Expense / Credit Cash",
+    "Debit Prepaid Expense / Credit Cash"
+   ],
+   "expe": "Charge the period with its expense (debit) and record a liability (accrued expense, credit) since it was not paid."
   },
   {
    "lvl": 2,
@@ -168,7 +272,15 @@
     "مدين نقدية / دائن ذمم مدينة"
    ],
    "a": 1,
-   "exp": "الإيراد المقبوض مقدمًا التزام لحين تحققه، فيثبت دائنًا بحساب إيراد مقدم."
+   "exp": "الإيراد المقبوض مقدمًا التزام لحين تحققه، فيثبت دائنًا بحساب إيراد مقدم.",
+   "qe": "Rent collected in advance for a coming period. The collection entry:",
+   "oe": [
+    "Debit Cash / Credit Rent Revenue",
+    "Debit Cash / Credit Unearned Revenue",
+    "Debit Unearned Revenue / Credit Cash",
+    "Debit Cash / Credit Accounts Receivable"
+   ],
+   "expe": "Revenue collected in advance is a liability until earned, so it is recorded as a credit to Unearned Revenue."
   },
   {
    "lvl": 2,
@@ -180,7 +292,15 @@
     "حذف الحركات القديمة"
    ],
    "a": 1,
-   "exp": "الرصيد هو صافي الفرق بين جانبي الحساب، ويكتب في الجانب الأقل ليتعادلا."
+   "exp": "الرصيد هو صافي الفرق بين جانبي الحساب، ويكتب في الجانب الأقل ليتعادلا.",
+   "qe": "Balancing an account in the ledger means:",
+   "oe": [
+    "Closing the account permanently",
+    "Finding the difference between the totals of the debit and credit sides",
+    "Moving the account to the journal",
+    "Deleting old transactions"
+   ],
+   "expe": "The balance is the net difference between the account's two sides, written on the smaller side so they equalize."
   },
   {
    "lvl": 3,
@@ -192,7 +312,15 @@
     "يظهر فرقًا يساوي المبلغ"
    ],
    "a": 1,
-   "exp": "أخطاء التوجيه لا تخل بالتوازن الحسابي لأن المبلغ والجانب صحيحان."
+   "exp": "أخطاء التوجيه لا تخل بالتوازن الحسابي لأن المبلغ والجانب صحيحان.",
+   "qe": "A correct amount was posted to a wrong account of the same type and same side. The trial balance:",
+   "oe": [
+    "Detects the error immediately",
+    "Remains balanced and does not reveal the error",
+    "Shows a difference equal to twice the amount",
+    "Shows a difference equal to the amount"
+   ],
+   "expe": "Misclassification errors do not disturb arithmetic balance because the amount and side are correct."
   },
   {
    "lvl": 3,
@@ -204,7 +332,15 @@
     "مدين النقدية 900 / دائن مصروف الصيانة 900"
    ],
    "a": 1,
-   "exp": "المصروف زيد 810 عن الصحيح والنقدية نقصت بقدرها، فيُعاد الفرق بجعل النقدية مدينة والمصروف دائنًا."
+   "exp": "المصروف زيد 810 عن الصحيح والنقدية نقصت بقدرها، فيُعاد الفرق بجعل النقدية مدينة والمصروف دائنًا.",
+   "qe": "Maintenance expense was recorded at 900 SAR while the correct amount was 90 SAR (paid in cash). The correcting entry:",
+   "oe": [
+    "Debit Maintenance Expense 810 / Credit Cash 810",
+    "Debit Cash 810 / Credit Maintenance Expense 810",
+    "Debit Maintenance Expense 90 / Credit Cash 90",
+    "Debit Cash 900 / Credit Maintenance Expense 900"
+   ],
+   "expe": "The expense was overstated by 810 and cash understated by the same amount, so the difference is reversed: debit Cash and credit the expense."
   },
   {
    "lvl": 3,
@@ -216,7 +352,15 @@
     "الاستثمارات طويلة الأجل"
    ],
    "a": 1,
-   "exp": "القيد العكسي يبسّط تسجيل العملية عند سدادها فعليًا في الفترة الجديدة، وهو اختياري."
+   "exp": "القيد العكسي يبسّط تسجيل العملية عند سدادها فعليًا في الفترة الجديدة، وهو اختياري.",
+   "qe": "Reversing entries are usually made at the start of the new period for:",
+   "oe": [
+    "Cash purchases",
+    "Adjusting entries such as accrued expenses recorded at the end of the prior period",
+    "Personal drawings",
+    "Long-term investments"
+   ],
+   "expe": "A reversing entry simplifies recording the transaction when it is actually settled in the new period; it is optional."
   },
   {
    "lvl": 3,
@@ -228,7 +372,15 @@
     "يرفض الترحيل"
    ],
    "a": 1,
-   "exp": "ما دام النقص في الجانبين بالقيمة نفسها يبقى الميزان متوازنًا، وهذا من حدود ميزان المراجعة."
+   "exp": "ما دام النقص في الجانبين بالقيمة نفسها يبقى الميزان متوازنًا، وهذا من حدود ميزان المراجعة.",
+   "qe": "An entry was posted to the ledger at less than the correct amount on both sides. The trial balance:",
+   "oe": [
+    "Shows a difference for the missing amount",
+    "Remains balanced",
+    "Shows a difference of twice the amount",
+    "Rejects the posting"
+   ],
+   "expe": "As long as both sides are short by the same amount, the balance stays equal; this is one of the trial balance's limitations."
   },
   {
    "lvl": 3,
@@ -240,7 +392,15 @@
     "احتساب الفوائد"
    ],
    "a": 1,
-   "exp": "التسوية تفسر فروق التوقيت والأخطاء بين دفاتر المنشأة وكشف البنك للوصول للرصيد الصحيح."
+   "exp": "التسوية تفسر فروق التوقيت والأخطاء بين دفاتر المنشأة وكشف البنك للوصول للرصيد الصحيح.",
+   "qe": "The purpose of preparing a bank reconciliation statement is:",
+   "oe": [
+    "To prove the bank's errors only",
+    "To match the cash balance per books with the bank statement balance and explain the difference",
+    "To close the bank account",
+    "To compute interest"
+   ],
+   "expe": "The reconciliation explains timing differences and errors between the entity's books and the bank statement to reach the correct balance."
   },
   {
    "lvl": 2,
@@ -252,7 +412,15 @@
     "8,000 من ح/ رأس المال إلى 8,000 ح/ النقدية"
    ],
    "a": 0,
-   "exp": "السحوبات حساب مدين الطبيعة يخفض حقوق الملكية، والنقدية تقل فتكون دائنة."
+   "exp": "السحوبات حساب مدين الطبيعة يخفض حقوق الملكية، والنقدية تقل فتكون دائنة.",
+   "qe": "The owner withdrew 8,000 SAR in cash for personal use. The entry:",
+   "oe": [
+    "8,000 Dr. Drawings / 8,000 Cr. Cash",
+    "8,000 Dr. Cash / 8,000 Cr. Drawings",
+    "8,000 Dr. Expenses / 8,000 Cr. Cash",
+    "8,000 Dr. Capital / 8,000 Cr. Cash"
+   ],
+   "expe": "Drawings is a debit-nature account that reduces equity, and cash decreases so it is credited."
   },
   {
    "lvl": 2,
@@ -264,7 +432,15 @@
     "90,000 من ح/ السيارات إلى 90,000 ح/ الموردين"
    ],
    "a": 0,
-   "exp": "قيد مركب: الأصل يثبت بكامل تكلفته مدينًا، والمقابل نقدية مدفوعة وأوراق دفع بالباقي."
+   "exp": "قيد مركب: الأصل يثبت بكامل تكلفته مدينًا، والمقابل نقدية مدفوعة وأوراق دفع بالباقي.",
+   "qe": "An entity bought a car for 90,000 SAR, paying 40,000 in cash and the rest by a post-dated check. The entry:",
+   "oe": [
+    "90,000 Dr. Cars / 40,000 Cr. Cash and 50,000 Cr. Notes Payable",
+    "50,000 Dr. Cars / 50,000 Cr. Cash",
+    "90,000 Dr. Cash / 90,000 Cr. Cars",
+    "90,000 Dr. Cars / 90,000 Cr. Suppliers"
+   ],
+   "expe": "A compound entry: the asset is recorded at its full cost (debit), against cash paid and notes payable for the remainder."
   },
   {
    "lvl": 2,
@@ -276,7 +452,15 @@
     "لا قيد حتى التحصيل"
    ],
    "a": 0,
-   "exp": "على أساس الاستحقاق يثبت الإيراد عند تقديم الخدمة، والعميل يصبح مدينًا بالمبلغ."
+   "exp": "على أساس الاستحقاق يثبت الإيراد عند تقديم الخدمة، والعميل يصبح مدينًا بالمبلغ.",
+   "qe": "The entity provided services to a customer for 15,000 SAR, not yet collected. The entry:",
+   "oe": [
+    "15,000 Dr. Customers (Accounts Receivable) / 15,000 Cr. Service Revenue",
+    "15,000 Dr. Service Revenue / 15,000 Cr. Customers",
+    "15,000 Dr. Cash / 15,000 Cr. Service Revenue",
+    "No entry until collection"
+   ],
+   "expe": "Under the accrual basis, revenue is recognized when the service is rendered, and the customer becomes a debtor for the amount."
   },
   {
    "lvl": 2,
@@ -288,7 +472,15 @@
     "يسجل العمليات النقدية فقط"
    ],
    "a": 0,
-   "exp": "اليومية سجل زمني للقيود، والأستاذ تجميع لأثر القيود على كل حساب على حدة."
+   "exp": "اليومية سجل زمني للقيود، والأستاذ تجميع لأثر القيود على كل حساب على حدة.",
+   "qe": "The general ledger differs from the journal in that it:",
+   "oe": [
+    "Groups transactions by account after posting",
+    "Records transactions in chronological order",
+    "Is a substitute for the trial balance",
+    "Records cash transactions only"
+   ],
+   "expe": "The journal is a chronological record of entries, while the ledger accumulates the effect of entries on each account separately."
   },
   {
    "lvl": 2,
@@ -300,7 +492,15 @@
     "غير متوازن بفرق 7,700"
    ],
    "a": 0,
-   "exp": "الخطأ في الجانبين بنفس المبلغ يبقي الميزان متوازنًا، ويسمى خطأ إثبات بمبلغ خاطئ."
+   "exp": "الخطأ في الجانبين بنفس المبلغ يبقي الميزان متوازنًا، ويسمى خطأ إثبات بمبلغ خاطئ.",
+   "qe": "The accountant found that a 7,000 SAR cash purchase was recorded as 700 on both sides. The trial balance:",
+   "oe": [
+    "Balanced despite the error",
+    "Out of balance by 6,300",
+    "Out of balance by 700",
+    "Out of balance by 7,700"
+   ],
+   "expe": "An error of the same amount on both sides keeps the balance equal; this is called an error of original entry at a wrong amount."
   },
   {
    "lvl": 2,
@@ -312,7 +512,15 @@
     "500 من ح/ العملاء إلى 500 ح/ خصم مكتسب"
    ],
    "a": 0,
-   "exp": "النقدية تثبت بالمقبوض فعليًا، والخصم المسموح مصروف مدين، ويقفل حساب العميل بكامل الدين."
+   "exp": "النقدية تثبت بالمقبوض فعليًا، والخصم المسموح مصروف مدين، ويقفل حساب العميل بكامل الدين.",
+   "qe": "The entry for collecting 12,000 SAR from a customer, granting him a 500 SAR early-payment discount (his debt was 12,500):",
+   "oe": [
+    "12,000 Dr. Cash and 500 Dr. Discount Allowed / 12,500 Cr. Customers",
+    "12,500 Dr. Cash / 12,500 Cr. Customers",
+    "12,000 Dr. Customers / 12,000 Cr. Cash",
+    "500 Dr. Customers / 500 Cr. Discount Received"
+   ],
+   "expe": "Cash is recorded at what was actually collected, Discount Allowed is a debit expense, and the customer's account is closed for the full debt."
   },
   {
    "lvl": 3,
@@ -324,7 +532,15 @@
     "زيادة الأصول بـ30,000"
    ],
    "a": 0,
-   "exp": "المصروفات زادت خطأ والتزام الموردين لم ينخفض، فينخفض صافي الربح وتبقى الالتزامات مبالغًا فيها."
+   "exp": "المصروفات زادت خطأ والتزام الموردين لم ينخفض، فينخفض صافي الربح وتبقى الالتزامات مبالغًا فيها.",
+   "qe": "A 30,000 SAR payment to a supplier was wrongly debited to Maintenance Expense instead of Suppliers. The effect on the statements before discovery:",
+   "oe": [
+    "Expenses overstated and liabilities still high by 30,000",
+    "Liabilities understated with no effect on expenses",
+    "No effect because the credit side is correct",
+    "Assets overstated by 30,000"
+   ],
+   "expe": "Expenses were wrongly increased and the supplier liability was not reduced, so net income falls and liabilities remain overstated."
   },
   {
    "lvl": 2,
@@ -336,7 +552,15 @@
     "مدينة ويصنف التزامًا"
    ],
    "a": 0,
-   "exp": "المردودات والمسموحات حسابات مقابلة للإيراد، مدينة الطبيعة، تخصم من المبيعات للوصول لصافي المبيعات."
+   "exp": "المردودات والمسموحات حسابات مقابلة للإيراد، مدينة الطبيعة، تخصم من المبيعات للوصول لصافي المبيعات.",
+   "qe": "The Sales Returns account has a:",
+   "oe": [
+    "Debit nature and reduces revenues",
+    "Credit nature and increases revenues",
+    "Credit nature and reduces expenses",
+    "Debit nature and is classified as a liability"
+   ],
+   "expe": "Returns and allowances are contra-revenue accounts, debit in nature, deducted from sales to reach net sales."
   },
   {
    "lvl": 2,
@@ -348,7 +572,15 @@
     "لا يقفل مطلقًا"
    ],
    "a": 0,
-   "exp": "في الجرد الدوري تقفل المشتريات ضمن تكلفة البضاعة المتاحة للبيع عند إثبات تكلفة المباع."
+   "exp": "في الجرد الدوري تقفل المشتريات ضمن تكلفة البضاعة المتاحة للبيع عند إثبات تكلفة المباع.",
+   "qe": "When closing the Purchases account (periodic inventory), it is closed into:",
+   "oe": [
+    "The Income Summary account (cost of goods available)",
+    "The Capital account directly",
+    "The Inventory account only",
+    "It is never closed"
+   ],
+   "expe": "Under periodic inventory, purchases are closed into cost of goods available for sale when recording cost of goods sold."
   },
   {
    "lvl": 3,
@@ -360,7 +592,15 @@
     "41,400 ريال"
    ],
    "a": 0,
-   "exp": "شيكات تحت التحصيل/الصرف لا تغير رصيد الدفاتر؛ تسوية البنك تثبت أن الرصيد الدفتري 45,000 صحيح بعد مطابقة الفروق."
+   "exp": "شيكات تحت التحصيل/الصرف لا تغير رصيد الدفاتر؛ تسوية البنك تثبت أن الرصيد الدفتري 45,000 صحيح بعد مطابقة الفروق.",
+   "qe": "Cash balance per the ledger is 45,000 SAR and the bank statement shows 43,200 SAR; the difference is outstanding checks of 1,800 not yet cashed. The correct adjusted balance is:",
+   "oe": [
+    "45,000 SAR",
+    "43,200 SAR",
+    "46,800 SAR",
+    "41,400 SAR"
+   ],
+   "expe": "Outstanding checks do not change the book balance; the bank reconciliation proves the book balance of 45,000 is correct after matching the differences."
   }
  ]
 }

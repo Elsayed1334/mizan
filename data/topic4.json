@@ -12,7 +12,15 @@
     "الإيراد نهاية العام"
    ],
    "a": 1,
-   "exp": "الاستحقاق يربط الإيرادات والمصروفات بالفترة التي تخصها لا بتوقيت النقد."
+   "exp": "الاستحقاق يربط الإيرادات والمصروفات بالفترة التي تخصها لا بتوقيت النقد.",
+   "qe": "The accrual basis requires recording:",
+   "oe": [
+    "Revenue when collected",
+    "Revenue when earned and expense when incurred, regardless of collection and payment",
+    "Cash transactions only",
+    "Revenue at year end"
+   ],
+   "expe": "Accrual ties revenues and expenses to the period they belong to, not to the timing of cash."
   },
   {
    "lvl": 1,
@@ -24,7 +32,15 @@
     "حقوق ملكية"
    ],
    "a": 1,
-   "exp": "قُبض نقدًا مقابل التزام بتقديم الخدمة لاحقًا، فهو التزام حتى يتحقق."
+   "exp": "قُبض نقدًا مقابل التزام بتقديم الخدمة لاحقًا، فهو التزام حتى يتحقق.",
+   "qe": "Unearned (deferred) revenue is classified as:",
+   "oe": [
+    "An asset",
+    "A liability",
+    "Revenue",
+    "Equity"
+   ],
+   "expe": "Cash was collected against an obligation to deliver the service later, so it is a liability until earned."
   },
   {
    "lvl": 1,
@@ -36,7 +52,15 @@
     "حقوق ملكية"
    ],
    "a": 1,
-   "exp": "مدفوع مقدمًا عن منفعة لفترات مقبلة، فيعامل أصلًا ثم يوزع مصروفًا على الفترات."
+   "exp": "مدفوع مقدمًا عن منفعة لفترات مقبلة، فيعامل أصلًا ثم يوزع مصروفًا على الفترات.",
+   "qe": "A prepaid expense is classified as:",
+   "oe": [
+    "A liability",
+    "An asset",
+    "A full expense immediately upon payment",
+    "Equity"
+   ],
+   "expe": "Paid in advance for a benefit of coming periods, so it is treated as an asset and then allocated as expense over the periods."
   },
   {
    "lvl": 1,
@@ -48,7 +72,15 @@
     "لا يسجل"
    ],
    "a": 1,
-   "exp": "استحق على المنشأة ولم يدفع، فهو التزام قائم بنهاية الفترة."
+   "exp": "استحق على المنشأة ولم يدفع، فهو التزام قائم بنهاية الفترة.",
+   "qe": "An accrued expense is classified as:",
+   "oe": [
+    "An asset",
+    "A liability",
+    "Revenue",
+    "Not recorded"
+   ],
+   "expe": "It has been incurred by the entity and not yet paid, so it is an existing liability at period end."
   },
   {
    "lvl": 1,
@@ -60,7 +92,15 @@
     "حقوق ملكية"
    ],
    "a": 1,
-   "exp": "تحقق ولم يُقبض بعد، فيمثل حقًا (أصلًا) للمنشأة لدى الغير."
+   "exp": "تحقق ولم يُقبض بعد، فيمثل حقًا (أصلًا) للمنشأة لدى الغير.",
+   "qe": "Accrued revenue is classified as:",
+   "oe": [
+    "A liability",
+    "An asset",
+    "An expense",
+    "Equity"
+   ],
+   "expe": "It has been earned but not yet collected, so it represents a right (asset) of the entity against others."
   },
   {
    "lvl": 1,
@@ -72,7 +112,15 @@
     "مدين مصروف مقدم / دائن مصروف"
    ],
    "a": 0,
-   "exp": "عند الدفع يثبت الأصل (مصروف مقدم) مدينًا وتنقص النقدية دائنة."
+   "exp": "عند الدفع يثبت الأصل (مصروف مقدم) مدينًا وتنقص النقدية دائنة.",
+   "qe": "The entry to record a prepaid expense when paid:",
+   "oe": [
+    "Debit Prepaid Expense / Credit Cash",
+    "Debit Expense / Credit Cash",
+    "Debit Cash / Credit Prepaid Expense",
+    "Debit Prepaid Expense / Credit Expense"
+   ],
+   "expe": "On payment, the asset (prepaid expense) is debited and cash decreases (credit)."
   },
   {
    "lvl": 1,
@@ -84,7 +132,15 @@
     "إقفال الحسابات"
    ],
    "a": 1,
-   "exp": "المقابلة تربط مصروفات الفترة بإيراداتها لقياس صافي ربح الفترة بعدل."
+   "exp": "المقابلة تربط مصروفات الفترة بإيراداتها لقياس صافي ربح الفترة بعدل.",
+   "qe": "The matching principle requires:",
+   "oe": [
+    "Recording revenues first",
+    "Charging the period with the expenses that helped generate its revenues",
+    "Matching assets with cash",
+    "Closing the accounts"
+   ],
+   "expe": "Matching links the period's expenses to its revenues to measure the period's net income fairly."
   },
   {
    "lvl": 1,
@@ -96,7 +152,15 @@
     "إرسال الفاتورة فقط"
    ],
    "a": 1,
-   "exp": "التحقق بأداء الالتزام التعاقدي (تقديم الخدمة) لا بمجرد التعاقد أو القبض."
+   "exp": "التحقق بأداء الالتزام التعاقدي (تقديم الخدمة) لا بمجرد التعاقد أو القبض.",
+   "qe": "Service revenue is earned in accounting when:",
+   "oe": [
+    "The contract is signed",
+    "The service is performed",
+    "The advance is collected",
+    "The invoice is merely sent"
+   ],
+   "expe": "Revenue is earned by performing the contractual obligation (delivering the service), not by mere contracting or collection."
   },
   {
    "lvl": 2,
@@ -108,7 +172,15 @@
     "3,000"
    ],
    "a": 1,
-   "exp": "تحقق 6 أشهر (6,000) ويبقى 6 أشهر (6,000) إيرادًا مقدمًا (التزامًا) عن العام التالي."
+   "exp": "تحقق 6 أشهر (6,000) ويبقى 6 أشهر (6,000) إيرادًا مقدمًا (التزامًا) عن العام التالي.",
+   "qe": "On 1/7, 12,000 SAR was collected as a full year's rent in advance. The unearned revenue at 31/12 is:",
+   "oe": [
+    "12,000",
+    "6,000",
+    "Zero",
+    "3,000"
+   ],
+   "expe": "Six months (6,000) have been earned and six months (6,000) remain unearned revenue (a liability) for next year."
   },
   {
    "lvl": 2,
@@ -120,7 +192,15 @@
     "مدين مصروف مقدم / دائن نقدية"
    ],
    "a": 0,
-   "exp": "تحميل العام بمصروفه مع إثبات التزام الإيجار المستحق لحين السداد."
+   "exp": "تحميل العام بمصروفه مع إثبات التزام الإيجار المستحق لحين السداد.",
+   "qe": "December's rent of 3,000 SAR was unpaid at year end. The adjusting entry:",
+   "oe": [
+    "Debit Rent Expense / Credit Accrued Rent",
+    "Debit Accrued Rent / Credit Rent Expense",
+    "Debit Rent Expense / Credit Cash",
+    "Debit Prepaid Expense / Credit Cash"
+   ],
+   "expe": "Charge the year with its expense and record the accrued-rent liability until payment."
   },
   {
    "lvl": 2,
@@ -132,7 +212,15 @@
     "مدين إيراد مقدم / دائن نقدية"
    ],
    "a": 0,
-   "exp": "تخفيض الالتزام (إيراد مقدم مدينًا) وإثبات الجزء المحقق إيرادًا دائنًا."
+   "exp": "تخفيض الالتزام (إيراد مقدم مدينًا) وإثبات الجزء المحقق إيرادًا دائنًا.",
+   "qe": "The adjusting entry for unearned revenue when part of it is earned:",
+   "oe": [
+    "Debit Unearned Revenue / Credit Revenue",
+    "Debit Revenue / Credit Unearned Revenue",
+    "Debit Cash / Credit Revenue",
+    "Debit Unearned Revenue / Credit Cash"
+   ],
+   "expe": "Reduce the liability (unearned revenue, debit) and recognize the earned portion as revenue (credit)."
   },
   {
    "lvl": 2,
@@ -144,7 +232,15 @@
     "لا تسجل"
    ],
    "a": 1,
-   "exp": "الاستحقاق يتبع الفترة التي استُهلكت فيها الخدمة، وهي ديسمبر."
+   "exp": "الاستحقاق يتبع الفترة التي استُهلكت فيها الخدمة، وهي ديسمبر.",
+   "qe": "December salaries will be paid in January. Under the accrual basis they are recorded as an expense in:",
+   "oe": [
+    "January (the month of payment)",
+    "December (the month incurred)",
+    "Spread over both months",
+    "Not recorded"
+   ],
+   "expe": "Accrual follows the period in which the service was consumed, which is December."
   },
   {
    "lvl": 2,
@@ -156,7 +252,15 @@
     "لا أثر"
    ],
    "a": 1,
-   "exp": "بدون التسوية تنقص المصروفات فيتضخم الربح، ولا يثبت الالتزام فيظهر منخفضًا."
+   "exp": "بدون التسوية تنقص المصروفات فيتضخم الربح، ولا يثبت الالتزام فيظهر منخفضًا.",
+   "qe": "Omitting the adjustment for an accrued expense at period end leads to:",
+   "oe": [
+    "Overstated net income and liabilities",
+    "Overstated net income and understated liabilities",
+    "Understated net income",
+    "No effect"
+   ],
+   "expe": "Without the adjustment, expenses are understated so profit is overstated, and the liability is not recorded so it appears low."
   },
   {
    "lvl": 2,
@@ -168,7 +272,15 @@
     "لا أثر"
    ],
    "a": 1,
-   "exp": "عدم إثبات الإيراد المستحق يخفض إيراد الفترة ويخفض الأصول (المستحق على العميل)."
+   "exp": "عدم إثبات الإيراد المستحق يخفض إيراد الفترة ويخفض الأصول (المستحق على العميل).",
+   "qe": "Omitting the adjustment for accrued revenue leads to:",
+   "oe": [
+    "Overstated revenues",
+    "Understated revenues and assets",
+    "Understated liabilities",
+    "No effect"
+   ],
+   "expe": "Not recording accrued revenue lowers the period's revenue and lowers assets (the receivable from the customer)."
   },
   {
    "lvl": 2,
@@ -180,7 +292,15 @@
     "600"
    ],
    "a": 2,
-   "exp": "2,400 ÷ 12 شهرًا = 200 ريال شهريًا."
+   "exp": "2,400 ÷ 12 شهرًا = 200 ريال شهريًا.",
+   "qe": "An annual insurance premium of 2,400 SAR was paid on 1/4. The monthly expense is:",
+   "oe": [
+    "2,400",
+    "1,200",
+    "200",
+    "600"
+   ],
+   "expe": "2,400 ÷ 12 months = 200 SAR per month."
   },
   {
    "lvl": 3,
@@ -192,7 +312,15 @@
     "8,000"
    ],
    "a": 1,
-   "exp": "8,000 − 6,000 = 2,000 ريال تبقى التزامًا لحين تحققها."
+   "exp": "8,000 − 6,000 = 2,000 ريال تبقى التزامًا لحين تحققها.",
+   "qe": "Opening unearned revenue was 8,000 SAR, of which 6,000 was earned during the period. The closing balance is:",
+   "oe": [
+    "14,000",
+    "2,000",
+    "6,000",
+    "8,000"
+   ],
+   "expe": "8,000 − 6,000 = 2,000 SAR remaining as a liability until earned."
   },
   {
    "lvl": 3,
@@ -204,7 +332,15 @@
     "لا أثر"
    ],
    "a": 0,
-   "exp": "يبقى الجزء المستهلك ضمن الأصول (مصروف مقدم) فتتضخم الأصول، ولا يحمل المصروف فيتضخم الربح."
+   "exp": "يبقى الجزء المستهلك ضمن الأصول (مصروف مقدم) فتتضخم الأصول، ولا يحمل المصروف فيتضخم الربح.",
+   "qe": "Omitting the adjustment for the consumed portion of a prepaid expense leads to:",
+   "oe": [
+    "Overstated assets and overstated net income",
+    "Understated assets",
+    "Overstated expenses",
+    "No effect"
+   ],
+   "expe": "The consumed portion stays within assets (prepaid), so assets are overstated, and the expense is not charged so profit is overstated."
   },
   {
    "lvl": 3,
@@ -216,7 +352,15 @@
     "فرق بمقدار 10,000"
    ],
    "a": 1,
-   "exp": "سقوط القيد كاملًا (مدين ودائن) لا يخل بالتوازن الحسابي للميزان."
+   "exp": "سقوط القيد كاملًا (مدين ودائن) لا يخل بالتوازن الحسابي للميزان.",
+   "qe": "Accrued revenue of 5,000 SAR was not recorded at period end. The effect on the trial balance:",
+   "oe": [
+    "It becomes unbalanced",
+    "It stays balanced because the whole entry was omitted",
+    "A difference of 5,000",
+    "A difference of 10,000"
+   ],
+   "expe": "Omitting the entire entry (both debit and credit) does not disturb the balance's arithmetic equality."
   },
   {
    "lvl": 3,
@@ -228,7 +372,15 @@
     "مدين النقدية / دائن الإيرادات"
    ],
    "a": 0,
-   "exp": "الإيرادات دائنة الطبيعة، فتقفل بجعلها مدينة في مقابل ملخص الدخل."
+   "exp": "الإيرادات دائنة الطبيعة، فتقفل بجعلها مدينة في مقابل ملخص الدخل.",
+   "qe": "The entry to close revenues at period end:",
+   "oe": [
+    "Debit Revenues / Credit Income Summary",
+    "Debit Income Summary / Credit Revenues",
+    "Debit Revenues / Credit Retained Earnings directly, always",
+    "Debit Cash / Credit Revenues"
+   ],
+   "expe": "Revenues are credit in nature, so they are closed by debiting them against Income Summary."
   },
   {
    "lvl": 3,
@@ -240,7 +392,15 @@
     "حساب المشتريات"
    ],
    "a": 1,
-   "exp": "ينقل صافي الربح من ملخص الدخل إلى رأس المال (حقوق الملكية) في المنشأة الفردية."
+   "exp": "ينقل صافي الربح من ملخص الدخل إلى رأس المال (حقوق الملكية) في المنشأة الفردية.",
+   "qe": "In a sole proprietorship, Income Summary (profit) is closed into:",
+   "oe": [
+    "The Cash account",
+    "The Capital account",
+    "The Drawings account",
+    "The Purchases account"
+   ],
+   "expe": "Net income is transferred from Income Summary to Capital (equity) in a sole proprietorship."
   },
   {
    "lvl": 2,
@@ -252,7 +412,15 @@
     "6,000 ريال"
    ],
    "a": 0,
-   "exp": "4 أشهر مستهلكة (سبتمبر–ديسمبر): 12,000 × 4/12 = 4,000، والباقي 8,000 مصروف مقدم."
+   "exp": "4 أشهر مستهلكة (سبتمبر–ديسمبر): 12,000 × 4/12 = 4,000، والباقي 8,000 مصروف مقدم.",
+   "qe": "An annual insurance premium of 12,000 SAR was paid on 1/9. Insurance expense for the year ended 31/12:",
+   "oe": [
+    "4,000 SAR",
+    "12,000 SAR",
+    "8,000 SAR",
+    "6,000 SAR"
+   ],
+   "expe": "Four months are consumed (September-December): 12,000 × 4/12 = 4,000, and the remaining 8,000 is a prepaid expense."
   },
   {
    "lvl": 2,
@@ -264,7 +432,15 @@
     "6,000 ريال"
    ],
    "a": 0,
-   "exp": "تحقق نصف المدة (6 أشهر) = 12,000 إيراد، والنصف الآخر 12,000 يبقى إيرادًا مقدمًا (التزامًا)."
+   "exp": "تحقق نصف المدة (6 أشهر) = 12,000 إيراد، والنصف الآخر 12,000 يبقى إيرادًا مقدمًا (التزامًا).",
+   "qe": "On 1/7, 24,000 SAR was collected as a full year's rent in advance. The unearned revenue balance at 31/12:",
+   "oe": [
+    "12,000 SAR",
+    "24,000 SAR",
+    "Zero",
+    "6,000 SAR"
+   ],
+   "expe": "Half the term (6 months) has been earned = 12,000 revenue; the other half, 12,000, remains unearned (a liability)."
   },
   {
    "lvl": 2,
@@ -276,7 +452,15 @@
     "3,000 من ح/ إيجار مقدم إلى 3,000 ح/ مصروف الإيجار"
    ],
    "a": 0,
-   "exp": "إثبات المصروف مدينًا وإثبات الالتزام المستحق دائنًا لعدم دفعه بعد."
+   "exp": "إثبات المصروف مدينًا وإثبات الالتزام المستحق دائنًا لعدم دفعه بعد.",
+   "qe": "The entry to record accrued rent expense of 3,000 SAR at year end:",
+   "oe": [
+    "3,000 Dr. Rent Expense / 3,000 Cr. Accrued Rent (liability)",
+    "3,000 Dr. Accrued Rent / 3,000 Cr. Rent Expense",
+    "3,000 Dr. Rent Expense / 3,000 Cr. Cash",
+    "3,000 Dr. Prepaid Rent / 3,000 Cr. Rent Expense"
+   ],
+   "expe": "Record the expense as a debit and the accrued liability as a credit since it is not yet paid."
   },
   {
    "lvl": 2,
@@ -288,7 +472,15 @@
     "نهاية الفترة المالية"
    ],
    "a": 0,
-   "exp": "الأساس النقدي يسجل الإيراد عند القبض والمصروف عند الدفع، بخلاف أساس الاستحقاق."
+   "exp": "الأساس النقدي يسجل الإيراد عند القبض والمصروف عند الدفع، بخلاف أساس الاستحقاق.",
+   "qe": "The cash basis recognizes revenue when:",
+   "oe": [
+    "Cash is collected only",
+    "The service is rendered",
+    "The invoice is issued",
+    "The end of the financial period"
+   ],
+   "expe": "The cash basis records revenue on collection and expense on payment, unlike the accrual basis."
   },
   {
    "lvl": 3,
@@ -300,7 +492,15 @@
     "10,000 ريال"
    ],
    "a": 0,
-   "exp": "المتاح = 6,000 + 18,000 = 24,000؛ المصروف 16,000؛ الباقي مقدم = 8,000 ريال."
+   "exp": "المتاح = 6,000 + 18,000 = 24,000؛ المصروف 16,000؛ الباقي مقدم = 8,000 ريال.",
+   "qe": "Opening prepaid expense was 6,000 SAR, 18,000 was paid during the period, and 16,000 was incurred. The closing prepaid balance:",
+   "oe": [
+    "8,000 SAR",
+    "2,000 SAR",
+    "4,000 SAR",
+    "10,000 SAR"
+   ],
+   "expe": "Available = 6,000 + 18,000 = 24,000; expense = 16,000; the remainder prepaid = 8,000 SAR."
   },
   {
    "lvl": 2,
@@ -312,7 +512,15 @@
     "9,000 من ح/ الإيراد إلى 9,000 ح/ إيراد مقدم"
    ],
    "a": 0,
-   "exp": "يثبت أصل (إيراد مستحق القبض) مدينًا ويعترف بالإيراد دائنًا وفق الاستحقاق."
+   "exp": "يثبت أصل (إيراد مستحق القبض) مدينًا ويعترف بالإيراد دائنًا وفق الاستحقاق.",
+   "qe": "Accrued revenue earned but not collected at period end, 9,000 SAR. The adjusting entry:",
+   "oe": [
+    "9,000 Dr. Accrued Revenue (asset) / 9,000 Cr. Revenue",
+    "9,000 Dr. Revenue / 9,000 Cr. Accrued Revenue",
+    "9,000 Dr. Cash / 9,000 Cr. Revenue",
+    "9,000 Dr. Revenue / 9,000 Cr. Unearned Revenue"
+   ],
+   "expe": "Record an asset (revenue receivable) as a debit and recognize the revenue as a credit under accrual."
   },
   {
    "lvl": 2,
@@ -324,7 +532,15 @@
     "من ح/ النقدية إلى ح/ المصروفات"
    ],
    "a": 0,
-   "exp": "المصروفات مدينة الطبيعة، فتقفل بجعلها دائنة مقابل ملخص الدخل مدينًا."
+   "exp": "المصروفات مدينة الطبيعة، فتقفل بجعلها دائنة مقابل ملخص الدخل مدينًا.",
+   "qe": "The entry to close expenses at period end:",
+   "oe": [
+    "Dr. Income Summary / Cr. Expenses",
+    "Dr. Expenses / Cr. Income Summary",
+    "Dr. Expenses / Cr. Capital",
+    "Dr. Cash / Cr. Expenses"
+   ],
+   "expe": "Expenses are debit in nature, so they are closed by crediting them against Income Summary as a debit."
   },
   {
    "lvl": 2,
@@ -336,7 +552,15 @@
     "45,000 من ح/ النقدية إلى 45,000 ح/ رأس المال"
    ],
    "a": 0,
-   "exp": "الربح يقفل دائنًا في رأس المال (أو الأرباح المبقاة في الشركات) فيزيد حقوق الملكية."
+   "exp": "الربح يقفل دائنًا في رأس المال (أو الأرباح المبقاة في الشركات) فيزيد حقوق الملكية.",
+   "qe": "If net income is a profit of 45,000 SAR, the entry to close Income Summary in a sole proprietorship:",
+   "oe": [
+    "45,000 Dr. Income Summary / 45,000 Cr. Capital",
+    "45,000 Dr. Capital / 45,000 Cr. Income Summary",
+    "45,000 Dr. Income Summary / 45,000 Cr. Drawings",
+    "45,000 Dr. Cash / 45,000 Cr. Capital"
+   ],
+   "expe": "Profit is closed as a credit to Capital (or retained earnings in companies), increasing equity."
   },
   {
    "lvl": 3,
@@ -348,7 +572,15 @@
     "نقص الربح 25,000 ريال"
    ],
    "a": 0,
-   "exp": "إهمال المصروف يرفع الربح 20,000، وإهمال الإيراد يخفضه 5,000، الصافي مبالغة 15,000 ريال."
+   "exp": "إهمال المصروف يرفع الربح 20,000، وإهمال الإيراد يخفضه 5,000، الصافي مبالغة 15,000 ريال.",
+   "qe": "The accountant omitted an accrued salaries expense of 20,000 SAR and accrued revenue of 5,000 SAR. The net effect on the period's profit:",
+   "oe": [
+    "Profit overstated by 15,000 SAR",
+    "Profit understated by 15,000 SAR",
+    "Profit overstated by 25,000 SAR",
+    "Profit understated by 25,000 SAR"
+   ],
+   "expe": "Omitting the expense raises profit by 20,000; omitting the revenue lowers it by 5,000; net overstatement is 15,000 SAR."
   },
   {
    "lvl": 2,
@@ -360,7 +592,15 @@
     "إلغاء أساس الاستحقاق"
    ],
    "a": 0,
-   "exp": "عكس قيود التسوية المستحقة يجعل تسجيل الدفعة اللاحقة بقيد عادي دون تقسيم بين فترتين."
+   "exp": "عكس قيود التسوية المستحقة يجعل تسجيل الدفعة اللاحقة بقيد عادي دون تقسيم بين فترتين.",
+   "qe": "Reversing entries at the start of the new period aim to:",
+   "oe": [
+    "Simplify recording later payments related to accrued items",
+    "Correct prior-period errors",
+    "Close credit accounts",
+    "Cancel the accrual basis"
+   ],
+   "expe": "Reversing the accrued adjusting entries lets the later payment be recorded as an ordinary entry without splitting between two periods."
   }
  ]
 }

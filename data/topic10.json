@@ -12,7 +12,15 @@
     "المخزون ÷ الأصول"
    ],
    "a": 0,
-   "exp": "تقيس قدرة الأصول المتداولة على تغطية الالتزامات المتداولة (السيولة العامة)."
+   "exp": "تقيس قدرة الأصول المتداولة على تغطية الالتزامات المتداولة (السيولة العامة).",
+   "qe": "The current ratio =",
+   "oe": [
+    "Current assets ÷ current liabilities",
+    "Assets ÷ liabilities",
+    "Cash ÷ liabilities",
+    "Inventory ÷ assets"
+   ],
+   "expe": "It measures the ability of current assets to cover current liabilities (general liquidity)."
   },
   {
    "lvl": 1,
@@ -24,7 +32,15 @@
     "المخزون ÷ المتداولة"
    ],
    "a": 1,
-   "exp": "تستبعد المخزون لبطء تحوله نقدًا، فتقيس السيولة الأشد تحفظًا."
+   "exp": "تستبعد المخزون لبطء تحوله نقدًا، فتقيس السيولة الأشد تحفظًا.",
+   "qe": "The quick (acid-test) ratio =",
+   "oe": [
+    "Current assets ÷ current liabilities",
+    "(Current assets − inventory) ÷ current liabilities",
+    "Cash ÷ sales",
+    "Inventory ÷ current liabilities"
+   ],
+   "expe": "It excludes inventory for its slow conversion to cash, measuring the most conservative liquidity."
   },
   {
    "lvl": 1,
@@ -36,7 +52,15 @@
     "المبيعات ÷ الربح"
    ],
    "a": 1,
-   "exp": "يقيس ما يبقى ربحًا من كل ريال مبيعات بعد كل المصروفات."
+   "exp": "يقيس ما يبقى ربحًا من كل ريال مبيعات بعد كل المصروفات.",
+   "qe": "Net profit margin =",
+   "oe": [
+    "Gross profit ÷ sales",
+    "Net income ÷ net sales",
+    "Profit ÷ assets",
+    "Sales ÷ profit"
+   ],
+   "expe": "It measures what remains as profit from each riyal of sales after all expenses."
   },
   {
    "lvl": 1,
@@ -48,7 +72,15 @@
     "الربح ÷ حقوق الملكية"
    ],
    "a": 0,
-   "exp": "يقيس كفاءة استخدام الأصول في توليد الربح."
+   "exp": "يقيس كفاءة استخدام الأصول في توليد الربح.",
+   "qe": "Return on assets (ROA) =",
+   "oe": [
+    "Net income ÷ average assets",
+    "Profit ÷ sales",
+    "Assets ÷ profit",
+    "Profit ÷ equity"
+   ],
+   "expe": "It measures how efficiently assets are used to generate profit."
   },
   {
    "lvl": 1,
@@ -60,7 +92,15 @@
     "المبيعات ÷ الحقوق"
    ],
    "a": 1,
-   "exp": "يقيس العائد المتحقق لأموال الملاك."
+   "exp": "يقيس العائد المتحقق لأموال الملاك.",
+   "qe": "Return on equity (ROE) =",
+   "oe": [
+    "Profit ÷ assets",
+    "Net income ÷ average equity",
+    "Equity ÷ assets",
+    "Sales ÷ equity"
+   ],
+   "expe": "It measures the return earned on the owners' funds."
   },
   {
    "lvl": 1,
@@ -72,7 +112,15 @@
     "365 × المشتريات"
    ],
    "a": 0,
-   "exp": "تقدر متوسط الأيام اللازمة لتحصيل مستحقات العملاء."
+   "exp": "تقدر متوسط الأيام اللازمة لتحصيل مستحقات العملاء.",
+   "qe": "Receivables collection period (days) =",
+   "oe": [
+    "365 ÷ receivables turnover",
+    "Receivables ÷ sales × 30",
+    "Sales ÷ receivables",
+    "365 × purchases"
+   ],
+   "expe": "It estimates the average days needed to collect what customers owe."
   },
   {
    "lvl": 1,
@@ -84,7 +132,15 @@
     "الشراء ÷ المخزون"
    ],
    "a": 1,
-   "exp": "يقيس عدد مرات تصريف المخزون خلال الفترة؛ الأعلى عادة كفاءة أعلى."
+   "exp": "يقيس عدد مرات تصريف المخزون خلال الفترة؛ الأعلى عادة كفاءة أعلى.",
+   "qe": "Inventory turnover =",
+   "oe": [
+    "Sales ÷ inventory",
+    "Cost of goods sold ÷ average inventory",
+    "Inventory ÷ assets",
+    "Purchases ÷ inventory"
+   ],
+   "expe": "It measures how many times inventory is turned over during the period; higher usually means better efficiency."
   },
   {
    "lvl": 1,
@@ -96,7 +152,15 @@
     "النشاط"
    ],
    "a": 1,
-   "exp": "الارتفاع يعني اعتمادًا أكبر على التمويل الخارجي ومخاطر التزام أعلى."
+   "exp": "الارتفاع يعني اعتمادًا أكبر على التمويل الخارجي ومخاطر التزام أعلى.",
+   "qe": "The debt ratio (debt to assets) measures:",
+   "oe": [
+    "Liquidity",
+    "The share of assets financed by liabilities (financial risk)",
+    "Profitability",
+    "Activity"
+   ],
+   "expe": "A high ratio means greater reliance on external financing and higher commitment risk."
   },
   {
    "lvl": 2,
@@ -108,7 +172,15 @@
     "1.5"
    ],
    "a": 0,
-   "exp": "250,000 ÷ 100,000 = 2.5 مرة."
+   "exp": "250,000 ÷ 100,000 = 2.5 مرة.",
+   "qe": "Current assets 250,000, current liabilities 100,000. The current ratio:",
+   "oe": [
+    "2.5",
+    "0.4",
+    "250% is always correct",
+    "1.5"
+   ],
+   "expe": "250,000 ÷ 100,000 = 2.5 times."
   },
   {
    "lvl": 2,
@@ -120,7 +192,15 @@
     "1.0"
    ],
    "a": 1,
-   "exp": "(250,000 − 90,000) ÷ 100,000 = 1.6 مرة."
+   "exp": "(250,000 − 90,000) ÷ 100,000 = 1.6 مرة.",
+   "qe": "Same data with inventory of 90,000. The quick ratio:",
+   "oe": [
+    "2.5",
+    "1.6",
+    "0.9",
+    "1.0"
+   ],
+   "expe": "(250,000 − 90,000) ÷ 100,000 = 1.6 times."
   },
   {
    "lvl": 2,
@@ -132,7 +212,15 @@
     "15%"
    ],
    "a": 1,
-   "exp": "96,000 ÷ 800,000 = 12%."
+   "exp": "96,000 ÷ 800,000 = 12%.",
+   "qe": "Sales 800,000 SAR and net income 96,000. Net profit margin:",
+   "oe": [
+    "8%",
+    "12%",
+    "9.6%",
+    "15%"
+   ],
+   "expe": "96,000 ÷ 800,000 = 12%."
   },
   {
    "lvl": 2,
@@ -144,7 +232,15 @@
     "50 مرة"
    ],
    "a": 0,
-   "exp": "600,000 ÷ 50,000 = 12 مرة؛ 365 ÷ 12 ≈ 30.4 يوم."
+   "exp": "600,000 ÷ 50,000 = 12 مرة؛ 365 ÷ 12 ≈ 30.4 يوم.",
+   "qe": "Credit sales 600,000 SAR and average receivables 50,000. Receivables turnover and collection period:",
+   "oe": [
+    "12 times and about 30.4 days",
+    "6 times and 60 days",
+    "10 times and 36.5 days",
+    "50 times"
+   ],
+   "expe": "600,000 ÷ 50,000 = 12 times; 365 ÷ 12 ≈ 30.4 days."
   },
   {
    "lvl": 2,
@@ -156,7 +252,15 @@
     "60 مرة"
    ],
    "a": 0,
-   "exp": "360,000 ÷ 60,000 = 6 مرات؛ 365 ÷ 6 ≈ 60.8 يوم."
+   "exp": "360,000 ÷ 60,000 = 6 مرات؛ 365 ÷ 6 ≈ 60.8 يوم.",
+   "qe": "Cost of goods sold 360,000 SAR and average inventory 60,000. Inventory turnover and holding period:",
+   "oe": [
+    "6 times and about 60.8 days",
+    "3 times",
+    "12 times and 30 days",
+    "60 times"
+   ],
+   "expe": "360,000 ÷ 60,000 = 6 times; 365 ÷ 6 ≈ 60.8 days."
   },
   {
    "lvl": 2,
@@ -168,7 +272,15 @@
     "8%"
    ],
    "a": 0,
-   "exp": "60,000 ÷ 500,000 = 12%."
+   "exp": "60,000 ÷ 500,000 = 12%.",
+   "qe": "Assets 500,000, liabilities 200,000, profit 60,000. ROA (on assets):",
+   "oe": [
+    "12%",
+    "30%",
+    "20%",
+    "8%"
+   ],
+   "expe": "60,000 ÷ 500,000 = 12%."
   },
   {
    "lvl": 2,
@@ -180,7 +292,15 @@
     "15%"
    ],
    "a": 1,
-   "exp": "حقوق الملكية = 500,000 − 200,000 = 300,000؛ 60,000 ÷ 300,000 = 20%."
+   "exp": "حقوق الملكية = 500,000 − 200,000 = 300,000؛ 60,000 ÷ 300,000 = 20%.",
+   "qe": "Same data, ROE:",
+   "oe": [
+    "12%",
+    "20%",
+    "30%",
+    "15%"
+   ],
+   "expe": "Equity = 500,000 − 200,000 = 300,000; 60,000 ÷ 300,000 = 20%."
   },
   {
    "lvl": 3,
@@ -192,7 +312,15 @@
     "150,000"
    ],
    "a": 0,
-   "exp": "متداولة = 300,000؛ سريعة = 180,000؛ المخزون = 300,000 − 180,000 = 120,000 ريال."
+   "exp": "متداولة = 300,000؛ سريعة = 180,000؛ المخزون = 300,000 − 180,000 = 120,000 ريال.",
+   "qe": "Current ratio 2 and quick ratio 1.2, with current liabilities of 150,000 SAR. Inventory:",
+   "oe": [
+    "120,000",
+    "180,000",
+    "300,000",
+    "150,000"
+   ],
+   "expe": "Current assets = 300,000; quick assets = 180,000; inventory = 300,000 − 180,000 = 120,000 SAR."
   },
   {
    "lvl": 3,
@@ -204,7 +332,15 @@
     "ذممًا أكبر"
    ],
    "a": 1,
-   "exp": "الدوران الأعلى يعني أيام تحصيل أقل، أي كفاءة أفضل في التحصيل."
+   "exp": "الدوران الأعلى يعني أيام تحصيل أقل، أي كفاءة أفضل في التحصيل.",
+   "qe": "Improved receivables turnover (a higher rate) usually means:",
+   "oe": [
+    "Slower collection",
+    "Faster collection and better credit efficiency",
+    "Lower sales",
+    "Bigger receivables"
+   ],
+   "expe": "Higher turnover means fewer collection days, i.e. better collection efficiency."
   },
   {
    "lvl": 3,
@@ -216,7 +352,15 @@
     "يساويه لـ ROA"
    ],
    "a": 1,
-   "exp": "ما دام عائد الأصول يفوق تكلفة الدين، تتحسن عائدات الملاك بالاقتراض (رفعة موجبة)."
+   "exp": "ما دام عائد الأصول يفوق تكلفة الدين، تتحسن عائدات الملاك بالاقتراض (رفعة موجبة).",
+   "qe": "A company has ROA of 10% and borrows at 7% interest. The effect of borrowing on ROE:",
+   "oe": [
+    "Always lowers it",
+    "Raises it through positive financial leverage",
+    "No effect",
+    "Equals ROA"
+   ],
+   "expe": "As long as the return on assets exceeds the cost of debt, owners' returns improve with borrowing (positive leverage)."
   },
   {
    "lvl": 3,
@@ -228,7 +372,15 @@
     "350,000"
    ],
    "a": 0,
-   "exp": "التزامات = 1.5 × حقوق؛ والأصول = 2.5 × حقوق، فالحقوق 280,000 والالتزامات 420,000 ريال."
+   "exp": "التزامات = 1.5 × حقوق؛ والأصول = 2.5 × حقوق، فالحقوق 280,000 والالتزامات 420,000 ريال.",
+   "qe": "Debt-to-equity ratio 1.5 and assets 700,000 SAR. Liabilities:",
+   "oe": [
+    "420,000",
+    "280,000",
+    "700,000",
+    "350,000"
+   ],
+   "expe": "Liabilities = 1.5 × equity; assets = 2.5 × equity, so equity is 280,000 and liabilities 420,000 SAR."
   },
   {
    "lvl": 3,
@@ -240,7 +392,15 @@
     "مبيعات قوية"
    ],
    "a": 1,
-   "exp": "الدوران المتدني يعني بقاء المخزون مدة أطول، ما يربك السيولة ويرفع تكاليف التخزين."
+   "exp": "الدوران المتدني يعني بقاء المخزون مدة أطول، ما يربك السيولة ويرفع تكاليف التخزين.",
+   "qe": "Inventory turning 4 times a year versus an industry average of 8 may indicate:",
+   "oe": [
+    "High efficiency",
+    "Slow-moving stock or overstocking that traps cash",
+    "High liquidity",
+    "Strong sales"
+   ],
+   "expe": "Low turnover means inventory stays longer, straining liquidity and raising storage costs."
   },
   {
    "lvl": 2,
@@ -252,7 +412,15 @@
     "2 مرة"
    ],
    "a": 0,
-   "exp": "400,000 ÷ 160,000 = 2.5 مرة."
+   "exp": "400,000 ÷ 160,000 = 2.5 مرة.",
+   "qe": "Current assets 400,000 SAR and current liabilities 160,000. The current ratio:",
+   "oe": [
+    "2.5 times",
+    "1.6 times",
+    "0.4 times",
+    "2 times"
+   ],
+   "expe": "400,000 ÷ 160,000 = 2.5 times."
   },
   {
    "lvl": 2,
@@ -264,7 +432,15 @@
     "1 مرة"
    ],
    "a": 0,
-   "exp": "(400,000 − 100,000) ÷ 160,000 = 300,000 ÷ 160,000 = 1.875 مرة."
+   "exp": "(400,000 − 100,000) ÷ 160,000 = 300,000 ÷ 160,000 = 1.875 مرة.",
+   "qe": "Same data with inventory of 100,000 SAR. The quick ratio:",
+   "oe": [
+    "1.875 times",
+    "2.5 times",
+    "1.5 times",
+    "1 time"
+   ],
+   "expe": "(400,000 − 100,000) ÷ 160,000 = 300,000 ÷ 160,000 = 1.875 times."
   },
   {
    "lvl": 2,
@@ -276,7 +452,15 @@
     "4 مرات و90 يومًا"
    ],
    "a": 0,
-   "exp": "الدوران = 480,000 ÷ 80,000 = 6 مرات؛ المدة = 360 ÷ 6 = 60 يومًا."
+   "exp": "الدوران = 480,000 ÷ 80,000 = 6 مرات؛ المدة = 360 ÷ 6 = 60 يومًا.",
+   "qe": "Cost of goods sold 480,000 SAR and average inventory 80,000. Inventory turnover and holding period:",
+   "oe": [
+    "6 times and 60 days",
+    "8 times and 45 days",
+    "5 times and 72 days",
+    "4 times and 90 days"
+   ],
+   "expe": "Turnover = 480,000 ÷ 80,000 = 6 times; period = 360 ÷ 6 = 60 days."
   },
   {
    "lvl": 2,
@@ -288,7 +472,15 @@
     "20%"
    ],
    "a": 0,
-   "exp": "ROE = 75,000 ÷ 500,000 = 15%."
+   "exp": "ROE = 75,000 ÷ 500,000 = 15%.",
+   "qe": "Net income 75,000 SAR and average equity 500,000. Return on equity:",
+   "oe": [
+    "15%",
+    "6.67%",
+    "12%",
+    "20%"
+   ],
+   "expe": "ROE = 75,000 ÷ 500,000 = 15%."
   },
   {
    "lvl": 3,
@@ -300,7 +492,15 @@
     "450,000 ريال"
    ],
    "a": 0,
-   "exp": "الأصول = التزامات + حقوق = 1.8 × حقوق؛ الحقوق = 500,000؛ الالتزامات = 0.8 × 500,000 = 400,000."
+   "exp": "الأصول = التزامات + حقوق = 1.8 × حقوق؛ الحقوق = 500,000؛ الالتزامات = 0.8 × 500,000 = 400,000.",
+   "qe": "Debt-to-equity ratio 0.8 and total assets 900,000 SAR. Liabilities:",
+   "oe": [
+    "400,000 SAR",
+    "500,000 SAR",
+    "720,000 SAR",
+    "450,000 SAR"
+   ],
+   "expe": "Assets = liabilities + equity = 1.8 × equity; equity = 500,000; liabilities = 0.8 × 500,000 = 400,000."
   },
   {
    "lvl": 2,
@@ -312,7 +512,15 @@
     "8 مرات و45 يومًا"
    ],
    "a": 0,
-   "exp": "الدوران = 900,000 ÷ 75,000 = 12 مرة؛ الفترة = 360 ÷ 12 = 30 يومًا."
+   "exp": "الدوران = 900,000 ÷ 75,000 = 12 مرة؛ الفترة = 360 ÷ 12 = 30 يومًا.",
+   "qe": "Credit sales 900,000 SAR and average receivables 75,000. Receivables turnover and collection period:",
+   "oe": [
+    "12 times and 30 days",
+    "10 times and 36 days",
+    "15 times and 24 days",
+    "8 times and 45 days"
+   ],
+   "expe": "Turnover = 900,000 ÷ 75,000 = 12 times; period = 360 ÷ 12 = 30 days."
   },
   {
    "lvl": 2,
@@ -324,7 +532,15 @@
     "40%"
    ],
    "a": 0,
-   "exp": "350,000 ÷ 1,000,000 = 35%."
+   "exp": "350,000 ÷ 1,000,000 = 35%.",
+   "qe": "Sales 1,000,000 SAR and gross profit 350,000. Gross profit margin:",
+   "oe": [
+    "35%",
+    "65%",
+    "30%",
+    "40%"
+   ],
+   "expe": "350,000 ÷ 1,000,000 = 35%."
   },
   {
    "lvl": 2,
@@ -336,7 +552,15 @@
     "ربحية مرتفعة بالضرورة"
    ],
    "a": 0,
-   "exp": "الارتفاع المبالغ فيه ليس دائمًا إيجابيًا؛ قد يعني أموالًا معطلة كان يمكن استثمارها."
+   "exp": "الارتفاع المبالغ فيه ليس دائمًا إيجابيًا؛ قد يعني أموالًا معطلة كان يمكن استثمارها.",
+   "qe": "A very high current ratio (like 8 times) may indicate:",
+   "oe": [
+    "Inefficiently used current assets, such as stagnant inventory or surplus cash",
+    "A severe liquidity problem",
+    "Always excessive debt",
+    "Necessarily high profitability"
+   ],
+   "expe": "Excessive height is not always positive; it may mean idle funds that could have been invested."
   },
   {
    "lvl": 2,
@@ -348,7 +572,15 @@
     "المبيعات ÷ المخزون"
    ],
    "a": 0,
-   "exp": "يقيس كفاءة الأصول في توليد المبيعات، وكلما ارتفع كان أفضل."
+   "exp": "يقيس كفاءة الأصول في توليد المبيعات، وكلما ارتفع كان أفضل.",
+   "qe": "Asset turnover =",
+   "oe": [
+    "Net sales ÷ average total assets",
+    "Net income ÷ total assets",
+    "Current assets ÷ liabilities",
+    "Sales ÷ inventory"
+   ],
+   "expe": "It measures how efficiently assets generate sales; the higher the better."
   },
   {
    "lvl": 3,
@@ -360,7 +592,15 @@
     "يرتفع 10 نقاط"
    ],
    "a": 0,
-   "exp": "ربح إضافي صافٍ = 200,000 × (15% − 10%) = 10,000؛ ROE الجديد = 50,000 ÷ 400,000 = 12.5% بدل 10%، أي +2.5 نقطة (رافعة إيجابية)."
+   "exp": "ربح إضافي صافٍ = 200,000 × (15% − 10%) = 10,000؛ ROE الجديد = 50,000 ÷ 400,000 = 12.5% بدل 10%، أي +2.5 نقطة (رافعة إيجابية).",
+   "qe": "A company has equity of 400,000 SAR, liabilities of 100,000 and net income of 40,000. If it borrows another 200,000 earning 15% before 10% interest, the effect on ROE is approximately:",
+   "oe": [
+    "Rises by about 2.5 percentage points",
+    "Necessarily falls",
+    "Unchanged",
+    "Rises by 10 points"
+   ],
+   "expe": "Additional net profit = 200,000 × (15% − 10%) = 10,000; new ROE = 50,000 ÷ 400,000 = 12.5% instead of 10%, i.e. +2.5 points (positive leverage)."
   }
  ]
 }

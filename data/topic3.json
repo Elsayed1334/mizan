@@ -12,7 +12,15 @@
     "مصادر التمويل"
    ],
    "a": 1,
-   "exp": "قائمة الدخل قائمة فترة تعرض الإيرادات والمصروفات وصافي الربح أو الخسارة."
+   "exp": "قائمة الدخل قائمة فترة تعرض الإيرادات والمصروفات وصافي الربح أو الخسارة.",
+   "qe": "The income statement shows:",
+   "oe": [
+    "Financial position at a specific date",
+    "The entity's revenues and expenses over a period",
+    "Cash flows only",
+    "Sources of financing"
+   ],
+   "expe": "The income statement is a period statement presenting revenues, expenses, and net profit or loss."
   },
   {
    "lvl": 1,
@@ -24,7 +32,15 @@
     "حسب الطلب"
    ],
    "a": 1,
-   "exp": "المركز المالي لقطة للأصول والالتزامات وحقوق الملكية في لحظة (تاريخ) معينة."
+   "exp": "المركز المالي لقطة للأصول والالتزامات وحقوق الملكية في لحظة (تاريخ) معينة.",
+   "qe": "The statement of financial position is prepared at:",
+   "oe": [
+    "A period of time",
+    "A specific date",
+    "The end of each month only",
+    "On demand"
+   ],
+   "expe": "The statement of financial position is a snapshot of assets, liabilities and equity at a specific moment (date)."
   },
   {
    "lvl": 1,
@@ -36,7 +52,15 @@
     "النقدية المقبوضة − المدفوعة"
    ],
    "a": 1,
-   "exp": "صافي الربح ناتج مقارنة إيرادات الفترة بمصروفاتها على أساس الاستحقاق."
+   "exp": "صافي الربح ناتج مقارنة إيرادات الفترة بمصروفاتها على أساس الاستحقاق.",
+   "qe": "Net income equals:",
+   "oe": [
+    "Sales − Purchases",
+    "Revenues − Expenses",
+    "Assets − Liabilities",
+    "Cash collected − Cash paid"
+   ],
+   "expe": "Net income is the result of matching the period's revenues with its expenses on the accrual basis."
   },
   {
    "lvl": 1,
@@ -48,7 +72,15 @@
     "الشهرة"
    ],
    "a": 1,
-   "exp": "المتداولة تُحوَّل إلى نقد خلال دورة تشغيل أو سنة أيهما أطول، كالنقدية والمخزون والعملاء."
+   "exp": "المتداولة تُحوَّل إلى نقد خلال دورة تشغيل أو سنة أيهما أطول، كالنقدية والمخزون والعملاء.",
+   "qe": "Which of the following is a current asset?",
+   "oe": [
+    "Buildings",
+    "Cash, inventory and accounts receivable",
+    "Land",
+    "Goodwill"
+   ],
+   "expe": "Current assets convert to cash within an operating cycle or one year, whichever is longer, such as cash, inventory and customers."
   },
   {
    "lvl": 1,
@@ -60,7 +92,15 @@
     "إيراد مقدم عن شهرين"
    ],
    "a": 1,
-   "exp": "الالتزام طويل الأجل يستحق السداد بعد أكثر من سنة أو دورة تشغيل."
+   "exp": "الالتزام طويل الأجل يستحق السداد بعد أكثر من سنة أو دورة تشغيل.",
+   "qe": "An example of a long-term liability:",
+   "oe": [
+    "Supplier payables due within a month",
+    "A bank loan due after three years",
+    "Accrued expense",
+    "Revenue received in advance for two months"
+   ],
+   "expe": "A long-term liability is due more than one year or one operating cycle ahead."
   },
   {
    "lvl": 1,
@@ -72,7 +112,15 @@
     "المبيعات − المشتريات"
    ],
    "a": 0,
-   "exp": "مجمل الربح فرق صافي المبيعات وتكلفة البضاعة المباعة قبل المصروفات التشغيلية."
+   "exp": "مجمل الربح فرق صافي المبيعات وتكلفة البضاعة المباعة قبل المصروفات التشغيلية.",
+   "qe": "Gross profit equals:",
+   "oe": [
+    "Net sales − Cost of goods sold",
+    "Net sales − Operating expenses",
+    "Revenues − Expenses",
+    "Sales − Purchases"
+   ],
+   "expe": "Gross profit is the difference between net sales and cost of goods sold, before operating expenses."
   },
   {
    "lvl": 1,
@@ -84,7 +132,15 @@
     "القيمة تصاعديًا"
    ],
    "a": 2,
-   "exp": "الترتيب المتعارف عليه من الأعلى سيولة (النقدية) إلى الأقل (الثابتة وغير الملموسة)."
+   "exp": "الترتيب المتعارف عليه من الأعلى سيولة (النقدية) إلى الأقل (الثابتة وغير الملموسة).",
+   "qe": "Assets in the statement of financial position are usually ordered by:",
+   "oe": [
+    "Alphabet",
+    "Purchase date",
+    "Liquidity",
+    "Value ascending"
+   ],
+   "expe": "The customary order runs from most liquid (cash) to least (fixed and intangible assets)."
   },
   {
    "lvl": 1,
@@ -96,7 +152,15 @@
     "محلية وأجنبية"
    ],
    "a": 0,
-   "exp": "التقسيم القياسي ثلاثي: تشغيلية للنشاط اليومي، استثمارية للأصول، تمويلية لمصادر الأموال."
+   "exp": "التقسيم القياسي ثلاثي: تشغيلية للنشاط اليومي، استثمارية للأصول، تمويلية لمصادر الأموال.",
+   "qe": "The cash-flow statement is divided into:",
+   "oe": [
+    "Operating, investing and financing activities",
+    "Credit and debit",
+    "Short and long",
+    "Domestic and foreign"
+   ],
+   "expe": "The standard split is threefold: operating for daily activity, investing for assets, financing for funding sources."
   },
   {
    "lvl": 2,
@@ -108,7 +172,15 @@
     "لا يظهر"
    ],
    "a": 1,
-   "exp": "شراء الأصول طويلة الأجل تدفق خارج ضمن الأنشطة الاستثمارية."
+   "exp": "شراء الأصول طويلة الأجل تدفق خارج ضمن الأنشطة الاستثمارية.",
+   "qe": "Buying equipment for cash appears under:",
+   "oe": [
+    "Operating flows",
+    "Investing flows",
+    "Financing flows",
+    "It does not appear"
+   ],
+   "expe": "Purchases of long-term assets are cash outflows within investing activities."
   },
   {
    "lvl": 2,
@@ -120,7 +192,15 @@
     "المحتجزة"
    ],
    "a": 2,
-   "exp": "التوزيعات تسوية مع الملاك، فتصنف تدفقًا خارجًا تمويليًا."
+   "exp": "التوزيعات تسوية مع الملاك، فتصنف تدفقًا خارجًا تمويليًا.",
+   "qe": "Cash dividends paid appear under:",
+   "oe": [
+    "Operating flows",
+    "Investing flows",
+    "Financing flows",
+    "Retained flows"
+   ],
+   "expe": "Dividends are settlements with owners, so they are classified as financing outflows."
   },
   {
    "lvl": 2,
@@ -132,7 +212,15 @@
     "الإيرادات فقط"
    ],
    "a": 1,
-   "exp": "القائمة تربط أرصدة حقوق الملكية أول الفترة بآخرها موضحة أسباب التغير."
+   "exp": "القائمة تربط أرصدة حقوق الملكية أول الفترة بآخرها موضحة أسباب التغير.",
+   "qe": "The statement of changes in equity shows:",
+   "oe": [
+    "Assets and liabilities",
+    "Capital and retained earnings and the effect of profit, dividends and drawings",
+    "Cash flows",
+    "Revenues only"
+   ],
+   "expe": "The statement bridges opening and closing equity balances, explaining the causes of change."
   },
   {
    "lvl": 2,
@@ -144,7 +232,15 @@
     "القروض"
    ],
    "a": 1,
-   "exp": "صافي الربح يقفل في الأرباح المبقاة فيزيدها، والتوزيعات والخسائر تنقصها."
+   "exp": "صافي الربح يقفل في الأرباح المبقاة فيزيدها، والتوزيعات والخسائر تنقصها.",
+   "qe": "Retained earnings increase with:",
+   "oe": [
+    "Dividends",
+    "Net income, and decrease with dividends and losses",
+    "Drawings",
+    "Loans"
+   ],
+   "expe": "Net income is closed into retained earnings, increasing it; dividends and losses decrease it."
   },
   {
    "lvl": 2,
@@ -156,7 +252,15 @@
     "الالتزامات"
    ],
    "a": 1,
-   "exp": "الإهلاك توزيع لتكلفة الأصل كمصروف على الفترات المستفيدة."
+   "exp": "الإهلاك توزيع لتكلفة الأصل كمصروف على الفترات المستفيدة.",
+   "qe": "Depreciation expense appears in the income statement under:",
+   "oe": [
+    "Revenues",
+    "Expenses (usually operating)",
+    "Equity",
+    "Liabilities"
+   ],
+   "expe": "Depreciation allocates the asset's cost as an expense over the periods that benefit from it."
   },
   {
    "lvl": 2,
@@ -168,7 +272,15 @@
     "إيرادات"
    ],
    "a": 1,
-   "exp": "تمثل التزامًا بتقديم خدمة أو سلعة مستقبلًا حتى تتحقق."
+   "exp": "تمثل التزامًا بتقديم خدمة أو سلعة مستقبلًا حتى تتحقق.",
+   "qe": "Unearned (deferred) revenues are classified on the statement of financial position as:",
+   "oe": [
+    "Current assets",
+    "Current liabilities",
+    "Equity",
+    "Revenues"
+   ],
+   "expe": "They represent an obligation to deliver a service or good in the future until earned."
   },
   {
    "lvl": 2,
@@ -180,7 +292,15 @@
     "حقوق ملكية"
    ],
    "a": 1,
-   "exp": "مدفوع الآن مقابل منفعة فترات مقبلة: أصل حتى تستحق الفترات."
+   "exp": "مدفوع الآن مقابل منفعة فترات مقبلة: أصل حتى تستحق الفترات.",
+   "qe": "Prepaid expenses are classified as:",
+   "oe": [
+    "Liabilities",
+    "Current assets",
+    "Full income-statement expenses",
+    "Equity"
+   ],
+   "expe": "Paid now for a benefit of coming periods: an asset until those periods elapse."
   },
   {
    "lvl": 3,
@@ -192,7 +312,15 @@
     "صافي المبيعات"
    ],
    "a": 1,
-   "exp": "تبدأ من صافي الربح ثم تعدل بالبنود غير النقدية والتغيرات في رأس المال العامل."
+   "exp": "تبدأ من صافي الربح ثم تعدل بالبنود غير النقدية والتغيرات في رأس المال العامل.",
+   "qe": "In the indirect method for operating cash flows, the schedule starts from:",
+   "oe": [
+    "Net cash flow",
+    "Net income",
+    "Opening cash balance",
+    "Net sales"
+   ],
+   "expe": "It starts from net income, then adjusts for non-cash items and changes in working capital."
   },
   {
    "lvl": 3,
@@ -204,7 +332,15 @@
     "تضاف للاستثمارية"
    ],
    "a": 1,
-   "exp": "الزيادة تعني نقدًا محبوسًا في المخزون، فيطرح من صافي الربح ضمن التشغيلية."
+   "exp": "الزيادة تعني نقدًا محبوسًا في المخزون، فيطرح من صافي الربح ضمن التشغيلية.",
+   "qe": "An increase in inventory during the period, in the indirect method:",
+   "oe": [
+    "Is added to net income",
+    "Is subtracted from net income",
+    "Has no effect",
+    "Is added under investing"
+   ],
+   "expe": "The increase means cash tied up in inventory, so it is deducted from net income within operating activities."
   },
   {
    "lvl": 3,
@@ -216,7 +352,15 @@
     "يستبعد نهائيًا"
    ],
    "a": 0,
-   "exp": "الإهلاك مصروف غير نقدي خفض الربح دون مخرج نقدي، فيعاد إضافته."
+   "exp": "الإهلاك مصروف غير نقدي خفض الربح دون مخرج نقدي، فيعاد إضافته.",
+   "qe": "Depreciation expense in the indirect method:",
+   "oe": [
+    "Is added to net income",
+    "Is subtracted from net income",
+    "Appears under financing",
+    "Is excluded entirely"
+   ],
+   "expe": "Depreciation is a non-cash expense that reduced profit with no cash outflow, so it is added back."
   },
   {
    "lvl": 3,
@@ -228,7 +372,15 @@
     "تظهر تمويلية"
    ],
    "a": 1,
-   "exp": "الخسارة خفضت الربح لكنها ناتجة لنشاط استثماري (البيع)، فتستبعد بإضافتها، ويظهر حصيلة البيع كاملة استثمارية."
+   "exp": "الخسارة خفضت الربح لكنها ناتجة لنشاط استثماري (البيع)، فتستبعد بإضافتها، ويظهر حصيلة البيع كاملة استثمارية.",
+   "qe": "A loss on sale of a fixed asset, in the indirect method within operating activities:",
+   "oe": [
+    "Is subtracted",
+    "Is added to net income",
+    "Is ignored",
+    "Appears under financing"
+   ],
+   "expe": "The loss reduced profit but arises from an investing activity (the sale), so it is removed by adding it back; the full sale proceeds appear under investing."
   },
   {
    "lvl": 3,
@@ -240,7 +392,15 @@
     "300,000"
    ],
    "a": 1,
-   "exp": "رأس المال العامل = الأصول المتداولة − الالتزامات المتداولة = 150,000 ريال."
+   "exp": "رأس المال العامل = الأصول المتداولة − الالتزامات المتداولة = 150,000 ريال.",
+   "qe": "Current assets are 300,000 SAR and current liabilities 150,000 SAR. Working capital is:",
+   "oe": [
+    "450,000",
+    "150,000",
+    "2",
+    "300,000"
+   ],
+   "expe": "Working capital = current assets − current liabilities = 150,000 SAR."
   },
   {
    "lvl": 2,
@@ -252,7 +412,15 @@
     "160,000 ريال"
    ],
    "a": 0,
-   "exp": "صافي المبيعات = 480,000؛ مجمل الربح = 480,000 − 300,000 = 180,000 ريال."
+   "exp": "صافي المبيعات = 480,000؛ مجمل الربح = 480,000 − 300,000 = 180,000 ريال.",
+   "qe": "Sales 500,000 SAR, sales returns 20,000, cost of goods sold 300,000. Gross profit:",
+   "oe": [
+    "180,000 SAR",
+    "200,000 SAR",
+    "220,000 SAR",
+    "160,000 SAR"
+   ],
+   "expe": "Net sales = 480,000; gross profit = 480,000 − 300,000 = 180,000 SAR."
   },
   {
    "lvl": 2,
@@ -264,7 +432,15 @@
     "إيراد الخدمات"
    ],
    "a": 0,
-   "exp": "المصروف المقدم أصل متداول في قائمة المركز المالي، أما الباقي فبنود دخل."
+   "exp": "المصروف المقدم أصل متداول في قائمة المركز المالي، أما الباقي فبنود دخل.",
+   "qe": "Which of the following does NOT appear in the income statement?",
+   "oe": [
+    "Prepaid expenses",
+    "Depreciation expense",
+    "Sales returns",
+    "Service revenue"
+   ],
+   "expe": "Prepaid expenses are a current asset on the statement of financial position; the rest are income items."
   },
   {
    "lvl": 2,
@@ -276,7 +452,15 @@
     "إجمالي الإيرادات − المصروفات فقط"
    ],
    "a": 0,
-   "exp": "تتحرك الأرباح المبقاة بإضافة نتيجة الفترة وخصم ما وزع على الملاك."
+   "exp": "تتحرك الأرباح المبقاة بإضافة نتيجة الفترة وخصم ما وزع على الملاك.",
+   "qe": "Retained earnings at the end of the period =",
+   "oe": [
+    "Opening balance + net income − dividends",
+    "Net income + dividends",
+    "Opening balance − net income",
+    "Total revenues − expenses only"
+   ],
+   "expe": "Retained earnings move by adding the period's result and deducting what was distributed to owners."
   },
   {
    "lvl": 2,
@@ -288,7 +472,15 @@
     "لا يظهر في القائمة"
    ],
    "a": 0,
-   "exp": "إصدار الأسهم وسداد القروض والتوزيعات تدفقات تمويلية لأنها تعاملات مع الممولين."
+   "exp": "إصدار الأسهم وسداد القروض والتوزيعات تدفقات تمويلية لأنها تعاملات مع الممولين.",
+   "qe": "Issuing new shares to owners for cash appears in the cash-flow statement under:",
+   "oe": [
+    "Financing activities",
+    "Operating activities",
+    "Investing activities",
+    "It does not appear"
+   ],
+   "expe": "Issuing shares, repaying loans and paying dividends are financing flows because they are dealings with providers of funds."
   },
   {
    "lvl": 2,
@@ -300,7 +492,15 @@
     "علاوة إصدار الأسهم"
    ],
    "a": 0,
-   "exp": "المتداول ما يستحق السداد خلال سنة أو الدورة التشغيلية أيهما أطول."
+   "exp": "المتداول ما يستحق السداد خلال سنة أو الدورة التشغيلية أيهما أطول.",
+   "qe": "Which of the following is a current liability?",
+   "oe": [
+    "Short-term notes payable and accrued expenses",
+    "Long-term loans",
+    "Land",
+    "Share premium"
+   ],
+   "expe": "Current means due for settlement within one year or the operating cycle, whichever is longer."
   },
   {
    "lvl": 3,
@@ -312,7 +512,15 @@
     "135,000 ريال"
    ],
    "a": 0,
-   "exp": "120,000 + 25,000 (غير نقدي) − 30,000 (زيادة أصل متداول) + 10,000 (نقص أصل متداول) = 125,000."
+   "exp": "120,000 + 25,000 (غير نقدي) − 30,000 (زيادة أصل متداول) + 10,000 (نقص أصل متداول) = 125,000.",
+   "qe": "Indirect method: net income 120,000, depreciation 25,000, receivables up 30,000, inventory down 10,000. Net operating cash flow:",
+   "oe": [
+    "125,000 SAR",
+    "145,000 SAR",
+    "115,000 SAR",
+    "135,000 SAR"
+   ],
+   "expe": "120,000 + 25,000 (non-cash) − 30,000 (current asset up) + 10,000 (current asset down) = 125,000."
   },
   {
    "lvl": 2,
@@ -324,7 +532,15 @@
     "الضرائب ثم صافي الربح"
    ],
    "a": 0,
-   "exp": "تبدأ بصافي المبيعات وتخصم التكلفة للوصول لمجمل الربح، ثم المصروفات التشغيلية، ثم البنود الأخرى."
+   "exp": "تبدأ بصافي المبيعات وتخصم التكلفة للوصول لمجمل الربح، ثم المصروفات التشغيلية، ثم البنود الأخرى.",
+   "qe": "A multi-step income statement usually begins with:",
+   "oe": [
+    "Net sales then cost of goods sold",
+    "Operating expenses then revenues",
+    "Other revenues then sales",
+    "Taxes then net income"
+   ],
+   "expe": "It starts with net sales and deducts cost to reach gross profit, then operating expenses, then other items."
   },
   {
    "lvl": 2,
@@ -336,7 +552,15 @@
     "900,000 ريال"
    ],
    "a": 0,
-   "exp": "حقوق الملكية = الأصول − الالتزامات = 900,000 − 360,000 = 540,000 ريال."
+   "exp": "حقوق الملكية = الأصول − الالتزامات = 900,000 − 360,000 = 540,000 ريال.",
+   "qe": "Total assets are 900,000 SAR and total liabilities 360,000 SAR in a balanced statement of financial position, so total equity is:",
+   "oe": [
+    "540,000 SAR",
+    "1,260,000 SAR",
+    "360,000 SAR",
+    "900,000 SAR"
+   ],
+   "expe": "Equity = Assets − Liabilities = 900,000 − 360,000 = 540,000 SAR."
   },
   {
    "lvl": 3,
@@ -348,7 +572,15 @@
     "230,000 ريال"
    ],
    "a": 0,
-   "exp": "210,000 + 80,000 − 30,000 = 260,000 ريال."
+   "exp": "210,000 + 80,000 − 30,000 = 260,000 ريال.",
+   "qe": "If net income is 80,000 SAR, proposed dividends 30,000, and opening retained earnings 210,000, closing retained earnings are:",
+   "oe": [
+    "260,000 SAR",
+    "290,000 SAR",
+    "320,000 SAR",
+    "230,000 SAR"
+   ],
+   "expe": "210,000 + 80,000 − 30,000 = 260,000 SAR."
   },
   {
    "lvl": 2,
@@ -360,7 +592,15 @@
     "دفتر اليومية"
    ],
    "a": 0,
-   "exp": "الإيضاحات جزء لا يتجزأ من القوائم وتوضح أسس القياس والسياسات كطريقة الإهلاك وتقييم المخزون."
+   "exp": "الإيضاحات جزء لا يتجزأ من القوائم وتوضح أسس القياس والسياسات كطريقة الإهلاك وتقييم المخزون.",
+   "qe": "Disclosure of the accounting policies used usually appears in:",
+   "oe": [
+    "The notes to the financial statements",
+    "The income statement directly",
+    "The trial balance",
+    "The journal"
+   ],
+   "expe": "The notes are an integral part of the statements and explain measurement bases and policies such as the depreciation method and inventory valuation."
   }
  ]
 }

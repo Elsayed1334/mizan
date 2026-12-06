@@ -12,7 +12,15 @@
     "حقوق الملكية = الأصول + الالتزامات"
    ],
    "a": 0,
-   "exp": "الأصول تُموَّل إما بالتزامات على الغير أو بحقوق الملكية، فيكون مجموعها مساويًا لهما دائمًا."
+   "exp": "الأصول تُموَّل إما بالتزامات على الغير أو بحقوق الملكية، فيكون مجموعها مساويًا لهما دائمًا.",
+   "qe": "The basic accounting equation is:",
+   "oe": [
+    "Assets = Liabilities + Equity",
+    "Assets = Liabilities − Equity",
+    "Liabilities = Assets + Equity",
+    "Equity = Assets + Liabilities"
+   ],
+   "expe": "Assets are financed either by liabilities or by equity, so total assets always equal the two combined."
   },
   {
    "lvl": 1,
@@ -24,7 +32,15 @@
     "السحوبات الشخصية"
    ],
    "a": 0,
-   "exp": "النقدية منفعة اقتصادية تملكها المنشأة، بينما المصروفات والسحوبات تخفيضات لحقوق الملكية والإيراد بند في قائمة الدخل."
+   "exp": "النقدية منفعة اقتصادية تملكها المنشأة، بينما المصروفات والسحوبات تخفيضات لحقوق الملكية والإيراد بند في قائمة الدخل.",
+   "qe": "Which of the following is an asset of the entity?",
+   "oe": [
+    "Cash on hand",
+    "Salaries expense",
+    "Sales revenue",
+    "Owner's drawings"
+   ],
+   "expe": "Cash is an economic resource owned by the entity, while expenses and drawings reduce equity and revenue is an income-statement item."
   },
   {
    "lvl": 1,
@@ -36,7 +52,15 @@
     "تحويلها إلى التزامات"
    ],
    "a": 1,
-   "exp": "المصروفات تقلل صافي الربح، وصافي الربح جزء من حقوق الملكية، فتنخفض الحقوق بقدر المصروف."
+   "exp": "المصروفات تقلل صافي الربح، وصافي الربح جزء من حقوق الملكية، فتنخفض الحقوق بقدر المصروف.",
+   "qe": "Expenses affect equity by:",
+   "oe": [
+    "Increasing it",
+    "Decreasing it",
+    "Having no effect on it",
+    "Converting it into liabilities"
+   ],
+   "expe": "Expenses reduce net income, and net income is part of equity, so equity falls by the amount of the expense."
   },
   {
    "lvl": 1,
@@ -48,7 +72,15 @@
     "أصل متداول"
    ],
    "a": 1,
-   "exp": "السحوبات ليست تكلفة تشغيل بل توزيع من حقوق الملكية، فتخصم منها مباشرة."
+   "exp": "السحوبات ليست تكلفة تشغيل بل توزيع من حقوق الملكية، فتخصم منها مباشرة.",
+   "qe": "The owner's personal drawings are treated in accounting as:",
+   "oe": [
+    "An expense in the income statement",
+    "A direct reduction of equity",
+    "A liability of the entity",
+    "A current asset"
+   ],
+   "expe": "Drawings are not an operating cost but a distribution out of equity, so they are deducted from it directly."
   },
   {
    "lvl": 1,
@@ -60,7 +92,15 @@
     "حقوق الملكية والالتزامات"
    ],
    "a": 0,
-   "exp": "الأصول والمصروفات تزيد في الجانب المدين، بينما الالتزامات وحقوق الملكية والإيرادات تزيد في الجانب الدائن."
+   "exp": "الأصول والمصروفات تزيد في الجانب المدين، بينما الالتزامات وحقوق الملكية والإيرادات تزيد في الجانب الدائن.",
+   "qe": "Accounts with a normal debit balance are:",
+   "oe": [
+    "Assets and expenses",
+    "Assets and revenues",
+    "Liabilities and revenues",
+    "Equity and liabilities"
+   ],
+   "expe": "Assets and expenses increase on the debit side, while liabilities, equity and revenues increase on the credit side."
   },
   {
    "lvl": 1,
@@ -72,7 +112,15 @@
     "لا تسجل في حساب"
    ],
    "a": 1,
-   "exp": "الإيرادات تزيد حقوق الملكية، وطبيعة حقوق الملكية دائنة، فتكون الإيرادات دائنة الطبيعة."
+   "exp": "الإيرادات تزيد حقوق الملكية، وطبيعة حقوق الملكية دائنة، فتكون الإيرادات دائنة الطبيعة.",
+   "qe": "Revenues increase on the:",
+   "oe": [
+    "Debit side",
+    "Credit side",
+    "Both sides together",
+    "Not recorded in an account"
+   ],
+   "expe": "Revenues increase equity, and equity has a credit nature, so revenues are credit in nature."
   },
   {
    "lvl": 1,
@@ -84,7 +132,15 @@
     "زيادة الالتزامات"
    ],
    "a": 2,
-   "exp": "الآلة (أصل) تزيد والنقدية (أصل) تنقص بالمبلغ نفسه، فيبقى إجمالي الأصول ثابتًا."
+   "exp": "الآلة (أصل) تزيد والنقدية (أصل) تنقص بالمبلغ نفسه، فيبقى إجمالي الأصول ثابتًا.",
+   "qe": "Buying a machine for cash results in:",
+   "oe": [
+    "An increase in total assets",
+    "A decrease in total assets",
+    "One asset up and another asset down with no change in the total",
+    "An increase in liabilities"
+   ],
+   "expe": "The machine (asset) increases and cash (asset) decreases by the same amount, so total assets stay the same."
   },
   {
    "lvl": 1,
@@ -96,7 +152,15 @@
     "قائمة الدخل"
    ],
    "a": 2,
-   "exp": "رأس المال يمثل حق صاحب المنشأة فيها، فيدرج ضمن حقوق الملكية في قائمة المركز المالي."
+   "exp": "رأس المال يمثل حق صاحب المنشأة فيها، فيدرج ضمن حقوق الملكية في قائمة المركز المالي.",
+   "qe": "Capital appears under:",
+   "oe": [
+    "Current assets",
+    "Long-term liabilities",
+    "Equity",
+    "The income statement"
+   ],
+   "expe": "Capital represents the owner's claim on the entity, so it is included in equity on the statement of financial position."
   },
   {
    "lvl": 2,
@@ -108,7 +172,15 @@
     "لا يؤثر في المعادلة"
    ],
    "a": 0,
-   "exp": "النقدية تنقص وحساب الموردين ينقص بالقيمة نفسها، فيقل جانبا المعادلة معًا."
+   "exp": "النقدية تنقص وحساب الموردين ينقص بالقيمة نفسها، فيقل جانبا المعادلة معًا.",
+   "qe": "Paying a supplier liability in cash results in:",
+   "oe": [
+    "Assets down and liabilities down",
+    "Assets down and liabilities up",
+    "Assets down and equity down",
+    "No effect on the equation"
+   ],
+   "expe": "Cash decreases and accounts payable decreases by the same amount, so both sides of the equation shrink together."
   },
   {
    "lvl": 2,
@@ -120,7 +192,15 @@
     "نقص الأصول وزيادة حقوق الملكية"
    ],
    "a": 1,
-   "exp": "النقدية تزيد والإيراد يزيد حقوق الملكية عبر صافي الربح."
+   "exp": "النقدية تزيد والإيراد يزيد حقوق الملكية عبر صافي الربح.",
+   "qe": "Collecting service revenue in cash results in:",
+   "oe": [
+    "Assets up and liabilities up",
+    "Assets up and equity up",
+    "Assets up and liabilities down",
+    "Assets down and equity up"
+   ],
+   "expe": "Cash increases and the revenue increases equity through net income."
   },
   {
    "lvl": 2,
@@ -132,7 +212,15 @@
     "نقص حقوق الملكية"
    ],
    "a": 0,
-   "exp": "المخزون (أصل) يزيد وذمم الموردين (التزام) تزيد بالمبلغ نفسه."
+   "exp": "المخزون (أصل) يزيد وذمم الموردين (التزام) تزيد بالمبلغ نفسه.",
+   "qe": "Buying inventory on credit results in:",
+   "oe": [
+    "Assets up and liabilities up",
+    "Assets up and equity down",
+    "Assets up and other assets down",
+    "Equity down"
+   ],
+   "expe": "Inventory (asset) increases and accounts payable (liability) increases by the same amount."
   },
   {
    "lvl": 2,
@@ -144,7 +232,15 @@
     "زيادة الأصول ونقص حقوق الملكية"
    ],
    "a": 0,
-   "exp": "النقدية تنقص والمصروف يخفض صافي الربح ومنه حقوق الملكية."
+   "exp": "النقدية تنقص والمصروف يخفض صافي الربح ومنه حقوق الملكية.",
+   "qe": "Paying rent expense in cash results in:",
+   "oe": [
+    "Assets down and equity down",
+    "Assets down and liabilities down",
+    "Assets down and liabilities up",
+    "Assets up and equity down"
+   ],
+   "expe": "Cash decreases and the expense reduces net income, and therefore equity."
   },
   {
    "lvl": 2,
@@ -156,7 +252,15 @@
     "500,000"
    ],
    "a": 1,
-   "exp": "حقوق الملكية = الأصول − الالتزامات = 500,000 − 200,000 = 300,000 ريال."
+   "exp": "حقوق الملكية = الأصول − الالتزامات = 500,000 − 200,000 = 300,000 ريال.",
+   "qe": "If assets are 500,000 SAR and liabilities are 200,000 SAR, equity equals:",
+   "oe": [
+    "700,000",
+    "300,000",
+    "200,000",
+    "500,000"
+   ],
+   "expe": "Equity = Assets − Liabilities = 500,000 − 200,000 = 300,000 SAR."
   },
   {
    "lvl": 2,
@@ -168,7 +272,15 @@
     "زيادة الإيرادات"
    ],
    "a": 1,
-   "exp": "النقدية تزيد ورأس المال (حقوق الملكية) يزيد؛ ليس إيرادًا لأنه ليس ناتجًا عن النشاط."
+   "exp": "النقدية تزيد ورأس المال (حقوق الملكية) يزيد؛ ليس إيرادًا لأنه ليس ناتجًا عن النشاط.",
+   "qe": "The owner investing additional cash results in:",
+   "oe": [
+    "Assets up and liabilities up",
+    "Assets up and equity up",
+    "Assets up and liabilities down",
+    "An increase in revenues"
+   ],
+   "expe": "Cash increases and capital (equity) increases; it is not revenue because it did not arise from operations."
   },
   {
    "lvl": 2,
@@ -180,7 +292,15 @@
     "تحصيل إيراد نقدًا"
    ],
    "a": 0,
-   "exp": "في شراء المعدات نقدًا تتبادل الأصول فقط: معدات تزيد ونقدية تنقص بالقيمة نفسها."
+   "exp": "في شراء المعدات نقدًا تتبادل الأصول فقط: معدات تزيد ونقدية تنقص بالقيمة نفسها.",
+   "qe": "Which transaction does NOT change total assets?",
+   "oe": [
+    "Buying equipment for cash",
+    "Buying equipment on credit",
+    "Borrowing a cash loan",
+    "Collecting revenue in cash"
+   ],
+   "expe": "When equipment is bought for cash, assets only exchange: equipment increases and cash decreases by the same value."
   },
   {
    "lvl": 3,
@@ -192,7 +312,15 @@
     "30,000"
    ],
    "a": 1,
-   "exp": "مع ثبات الالتزامات، يتحمل جانب حقوق الملكية كامل نقص الأصول: 120,000 − 30,000 = 90,000."
+   "exp": "مع ثبات الالتزامات، يتحمل جانب حقوق الملكية كامل نقص الأصول: 120,000 − 30,000 = 90,000.",
+   "qe": "Equity was 120,000 SAR, then assets fell by 30,000 with liabilities unchanged. The new equity is:",
+   "oe": [
+    "150,000",
+    "90,000",
+    "120,000",
+    "30,000"
+   ],
+   "expe": "With liabilities constant, equity absorbs the full drop in assets: 120,000 − 30,000 = 90,000."
   },
   {
    "lvl": 3,
@@ -204,7 +332,15 @@
     "لا تغير"
    ],
    "a": 1,
-   "exp": "التغير في حقوق الملكية = التغير في الأصول − التغير في الالتزامات = 50,000 − 20,000 = +30,000."
+   "exp": "التغير في حقوق الملكية = التغير في الأصول − التغير في الالتزامات = 50,000 − 20,000 = +30,000.",
+   "qe": "In a transaction, assets rose by 50,000 SAR and liabilities rose by 20,000 SAR. The change in equity is:",
+   "oe": [
+    "Increase of 70,000",
+    "Increase of 30,000",
+    "Decrease of 30,000",
+    "No change"
+   ],
+   "expe": "Change in equity = change in assets − change in liabilities = 50,000 − 20,000 = +30,000."
   },
   {
    "lvl": 3,
@@ -216,7 +352,15 @@
     "تخص الأصول الثابتة"
    ],
    "a": 1,
-   "exp": "المصروف تكلفة لازمة لتوليد الإيراد، أما السحوبات فهي توزيع لصاحب المنشأة من حقوقه."
+   "exp": "المصروف تكلفة لازمة لتوليد الإيراد، أما السحوبات فهي توزيع لصاحب المنشأة من حقوقه.",
+   "qe": "Personal drawings are NOT an expense in the income statement because they:",
+   "oe": [
+    "Do not reduce cash",
+    "Are a distribution of equity, not a cost of generating revenue",
+    "Appear only in the cash-flow statement",
+    "Relate to fixed assets"
+   ],
+   "expe": "An expense is a cost necessary to generate revenue, while drawings are a distribution to the owner out of his equity."
   },
   {
    "lvl": 3,
@@ -228,7 +372,15 @@
     "تقييم الأصول بسعر البيع الفوري"
    ],
    "a": 1,
-   "exp": "بموجب فرض الاستمرارية تُقيَّم الأصول على أساس استمرار التشغيل لا على أساس قيم التصفية."
+   "exp": "بموجب فرض الاستمرارية تُقيَّم الأصول على أساس استمرار التشغيل لا على أساس قيم التصفية.",
+   "qe": "The going-concern assumption means:",
+   "oe": [
+    "The entity's assets will never change",
+    "Assuming the business will continue operating for the foreseeable future with no intent to liquidate",
+    "The entity never makes losses",
+    "Valuing assets at immediate sale price"
+   ],
+   "expe": "Under going concern, assets are valued on the basis of continued operation, not liquidation values."
   },
   {
    "lvl": 3,
@@ -240,7 +392,15 @@
     "الاستمرار في النشاط"
    ],
    "a": 0,
-   "exp": "المنشأة وحدة اقتصادية مستقلة عن مالكها، فلا تختلط أعماله الخاصة بسجلاتها."
+   "exp": "المنشأة وحدة اقتصادية مستقلة عن مالكها، فلا تختلط أعماله الخاصة بسجلاتها.",
+   "qe": "The accounting-entity assumption (separate legal entity) requires:",
+   "oe": [
+    "Separating the entity's accounts from the owner's personal accounts",
+    "Recording transactions in a single currency",
+    "Consolidating subsidiaries' accounts",
+    "Continuing the activity"
+   ],
+   "expe": "The entity is an economic unit separate from its owner, so his personal affairs must not be mixed with its records."
   },
   {
    "lvl": 2,
@@ -252,7 +412,15 @@
     "200,000 ريال"
    ],
    "a": 0,
-   "exp": "الالتزامات = الأصول − حقوق الملكية = 800,000 − 500,000 = 300,000 ريال."
+   "exp": "الالتزامات = الأصول − حقوق الملكية = 800,000 − 500,000 = 300,000 ريال.",
+   "qe": "An entity has assets of 800,000 SAR and equity of 500,000 SAR, so liabilities equal:",
+   "oe": [
+    "300,000 SAR",
+    "1,300,000 SAR",
+    "500,000 SAR",
+    "200,000 SAR"
+   ],
+   "expe": "Liabilities = Assets − Equity = 800,000 − 500,000 = 300,000 SAR."
   },
   {
    "lvl": 2,
@@ -264,7 +432,15 @@
     "الأصول والالتزامات"
    ],
    "a": 0,
-   "exp": "الالتزامات وحقوق الملكية والإيرادات تزيد في الجانب الدائن، بينما الأصول والمصروفات والسحوبات تزيد في الجانب المدين."
+   "exp": "الالتزامات وحقوق الملكية والإيرادات تزيد في الجانب الدائن، بينما الأصول والمصروفات والسحوبات تزيد في الجانب المدين.",
+   "qe": "Accounts with a normal credit balance are:",
+   "oe": [
+    "Liabilities and revenues",
+    "Assets and expenses",
+    "Expenses and drawings",
+    "Assets and liabilities"
+   ],
+   "expe": "Liabilities, equity and revenues increase on the credit side, while assets, expenses and drawings increase on the debit side."
   },
   {
    "lvl": 2,
@@ -276,7 +452,15 @@
     "زيادة النقدية 20,000 ونقص المخزون 40,000"
    ],
    "a": 0,
-   "exp": "المخزون يزيد بكامل قيمة البضاعة، النقدية تنقص بالمدفوع، والباقي التزام على الموردين."
+   "exp": "المخزون يزيد بكامل قيمة البضاعة، النقدية تنقص بالمدفوع، والباقي التزام على الموردين.",
+   "qe": "An entity bought goods for 40,000 SAR, half in cash and half on credit. The effect is:",
+   "oe": [
+    "Inventory up 40,000, cash down 20,000, liabilities up 20,000",
+    "Inventory up 40,000, cash down 40,000",
+    "Inventory up 20,000 only",
+    "Cash up 20,000, inventory down 40,000"
+   ],
+   "expe": "Inventory increases by the full value of the goods, cash decreases by what was paid, and the rest is a payable to suppliers."
   },
   {
    "lvl": 2,
@@ -288,7 +472,15 @@
     "تقييم الأصول دائمًا بأعلى من قيمتها"
    ],
    "a": 0,
-   "exp": "التحفظ يعني أخذ الخسائر المتوقعة في الحسبان فورًا، وعدم الاعتراف بالإيراد إلا عند تحققه."
+   "exp": "التحفظ يعني أخذ الخسائر المتوقعة في الحسبان فورًا، وعدم الاعتراف بالإيراد إلا عند تحققه.",
+   "qe": "The prudence (conservatism) principle requires:",
+   "oe": [
+    "Recognizing expected losses and not anticipating unrealized profits",
+    "Recording expected profits as soon as they are expected",
+    "Ignoring losses until they actually occur",
+    "Always valuing assets above their value"
+   ],
+   "expe": "Conservatism means taking expected losses into account immediately and recognizing revenue only when realized."
   },
   {
    "lvl": 2,
@@ -300,7 +492,15 @@
     "شراء بضاعة بالأجل"
    ],
    "a": 0,
-   "exp": "من المعادلة: الأصول = الالتزامات + حقوق الملكية؛ لا يمكن أن تنقص الأصول وتزيد حقوق الملكية دون تغير آخر يعوضها."
+   "exp": "من المعادلة: الأصول = الالتزامات + حقوق الملكية؛ لا يمكن أن تنقص الأصول وتزيد حقوق الملكية دون تغير آخر يعوضها.",
+   "qe": "Which of the following increases equity and decreases assets at the same time?",
+   "oe": [
+    "No transaction can do that",
+    "Repaying a loan in cash",
+    "Collecting revenue in cash",
+    "Buying goods on credit"
+   ],
+   "expe": "From the equation: Assets = Liabilities + Equity; assets cannot fall while equity rises without another offsetting change."
   },
   {
    "lvl": 2,
@@ -312,7 +512,15 @@
     "عدم تسجيل العمليات النقدية"
    ],
    "a": 0,
-   "exp": "تُقاس العمليات وتُسجل بوحدة نقدية (كالريال) باعتبارها وحدة قياس مشتركة لجميع عناصر المحاسبة."
+   "exp": "تُقاس العمليات وتُسجل بوحدة نقدية (كالريال) باعتبارها وحدة قياس مشتركة لجميع عناصر المحاسبة.",
+   "qe": "The measurement assumption (monetary unit) means:",
+   "oe": [
+    "Recording transactions in a single, measurable monetary unit",
+    "Recording transactions in foreign currencies only",
+    "Always measuring assets at market value",
+    "Not recording cash transactions"
+   ],
+   "expe": "Transactions are measured and recorded in a monetary unit (such as the riyal) as a common measure for all accounting elements."
   },
   {
    "lvl": 2,
@@ -324,7 +532,15 @@
     "لا تسجل لأنها لصاحب المنشأة"
    ],
    "a": 0,
-   "exp": "السحوبات العينية تعامل كالنقدية: تخفض حقوق الملكية وتقلل المخزون بقيمتها الدفترية."
+   "exp": "السحوبات العينية تعامل كالنقدية: تخفض حقوق الملكية وتقلل المخزون بقيمتها الدفترية.",
+   "qe": "The owner withdrew goods worth 5,000 SAR for personal use. The correct treatment is:",
+   "oe": [
+    "Reduce inventory 5,000 and increase drawings 5,000",
+    "Record sales of 5,000",
+    "Record an expense of 5,000 in the income statement",
+    "Not recorded since it is for the owner"
+   ],
+   "expe": "Drawings in kind are treated like cash drawings: they reduce equity and reduce inventory at its carrying value."
   },
   {
    "lvl": 3,
@@ -336,7 +552,15 @@
     "450,000 ريال"
    ],
    "a": 0,
-   "exp": "حقوق الملكية أولًا = 350,000. التغير = 100,000 − (−40,000) = +140,000. النهاية = 350,000 + 140,000 = 490,000."
+   "exp": "حقوق الملكية أولًا = 350,000. التغير = 100,000 − (−40,000) = +140,000. النهاية = 350,000 + 140,000 = 490,000.",
+   "qe": "At the start of the year, assets were 600,000 and liabilities 250,000. During the year, assets rose 100,000 and liabilities fell 40,000. Year-end equity is:",
+   "oe": [
+    "490,000 SAR",
+    "350,000 SAR",
+    "410,000 SAR",
+    "450,000 SAR"
+   ],
+   "expe": "Opening equity = 350,000. Change = 100,000 − (−40,000) = +140,000. Closing = 350,000 + 140,000 = 490,000."
   },
   {
    "lvl": 3,
@@ -348,7 +572,15 @@
     "زيادة 40,000 ريال"
    ],
    "a": 0,
-   "exp": "صافي الربح 60,000 يزيد حقوق الملكية، والسحوبات 10,000 تخفضها، فيكون الصافي +50,000."
+   "exp": "صافي الربح 60,000 يزيد حقوق الملكية، والسحوبات 10,000 تخفضها، فيكون الصافي +50,000.",
+   "qe": "An entity earned revenues of 200,000 SAR and incurred expenses of 140,000 SAR, and the owner withdrew 10,000. The net effect on equity is:",
+   "oe": [
+    "Increase of 50,000 SAR",
+    "Increase of 60,000 SAR",
+    "Increase of 70,000 SAR",
+    "Increase of 40,000 SAR"
+   ],
+   "expe": "Net income of 60,000 increases equity and drawings of 10,000 reduce it, so the net is +50,000."
   },
   {
    "lvl": 2,
@@ -360,7 +592,15 @@
     "تسجل في يومين متتاليين"
    ],
    "a": 0,
-   "exp": "لكل عملية طرف مدين وطرف دائن بمبالغ متساوية، وهو أساس توازن المعادلة المحاسبية."
+   "exp": "لكل عملية طرف مدين وطرف دائن بمبالغ متساوية، وهو أساس توازن المعادلة المحاسبية.",
+   "qe": "Double entry means that every financial transaction:",
+   "oe": [
+    "Affects at least two parties with equal debit and credit",
+    "Is recorded twice in the journal",
+    "Always affects the cash account",
+    "Is recorded on two consecutive days"
+   ],
+   "expe": "Every transaction has a debit side and a credit side of equal amounts, which is the basis of the accounting equation's balance."
   }
  ]
 }

@@ -12,7 +12,15 @@
     "20%"
    ],
    "a": 2,
-   "exp": "رفعت النسبة من 5% إلى 15% اعتبارًا من 1 يوليو 2020."
+   "exp": "رفعت النسبة من 5% إلى 15% اعتبارًا من 1 يوليو 2020.",
+   "qe": "The standard VAT rate in Saudi Arabia is currently:",
+   "oe": [
+    "5%",
+    "10%",
+    "15%",
+    "20%"
+   ],
+   "expe": "The rate was raised from 5% to 15% effective 1 July 2020."
   },
   {
    "lvl": 1,
@@ -24,7 +32,15 @@
     "على الرواتب"
    ],
    "a": 1,
-   "exp": "المنشآت تحصلها وتوردها للهيئة، والعبء النهائي على المستهلك."
+   "exp": "المنشآت تحصلها وتوردها للهيئة، والعبء النهائي على المستهلك.",
+   "qe": "Value-added tax is:",
+   "oe": [
+    "A direct tax on income",
+    "An indirect tax on consumption borne by the final consumer",
+    "A tax on real estate only",
+    "A tax on salaries"
+   ],
+   "expe": "Businesses collect it and remit it to the authority; the final burden falls on the consumer."
   },
   {
    "lvl": 1,
@@ -36,7 +52,15 @@
     "الأصول الثابتة فقط"
    ],
    "a": 1,
-   "exp": "تحصلها المنشأة من عملائها على توريداتها الخاضعة للضريبة."
+   "exp": "تحصلها المنشأة من عملائها على توريداتها الخاضعة للضريبة.",
+   "qe": "Output tax is the tax on:",
+   "oe": [
+    "Purchases",
+    "Sales (taxable supplies)",
+    "Salaries",
+    "Fixed assets only"
+   ],
+   "expe": "The entity collects it from its customers on its taxable supplies."
   },
   {
    "lvl": 1,
@@ -48,7 +72,15 @@
     "على التوزيعات"
    ],
    "a": 1,
-   "exp": "تدفعها المنشأة لمورديها وتكون قابلة للخصم من ضريبة المخرجات."
+   "exp": "تدفعها المنشأة لمورديها وتكون قابلة للخصم من ضريبة المخرجات.",
+   "qe": "Input tax is the tax:",
+   "oe": [
+    "On sales",
+    "That the entity paid on its taxable purchases and expenses",
+    "On profits",
+    "On dividends"
+   ],
+   "expe": "The entity pays it to its suppliers, and it is deductible from output tax."
   },
   {
    "lvl": 1,
@@ -60,7 +92,15 @@
     "المبيعات × 15%"
    ],
    "a": 1,
-   "exp": "تورد المنشأة الفرق بين ما حصلته على مبيعاتها وما دفعته على مدخلاتها القابلة للخصم."
+   "exp": "تورد المنشأة الفرق بين ما حصلته على مبيعاتها وما دفعته على مدخلاتها القابلة للخصم.",
+   "qe": "Net VAT due to the authority =",
+   "oe": [
+    "Output tax + input tax",
+    "Output tax − deductible input tax",
+    "Input tax only",
+    "Sales × 15%"
+   ],
+   "expe": "The entity remits the difference between what it collected on its sales and what it paid on its deductible inputs."
   },
   {
    "lvl": 1,
@@ -72,7 +112,15 @@
     "لا تسجل"
    ],
    "a": 1,
-   "exp": "في الإعفاء لا ضريبة مخرجات ولا حق بخصم مدخلات التوريد المعفى (كبعض الخدمات المالية والسكنية)."
+   "exp": "في الإعفاء لا ضريبة مخرجات ولا حق بخصم مدخلات التوريد المعفى (كبعض الخدمات المالية والسكنية).",
+   "qe": "VAT-exempt supplies:",
+   "oe": [
+    "Are charged VAT and their inputs are deducted",
+    "Carry no output tax, and their related input tax is not deductible",
+    "Are charged 15% and their inputs are deducted",
+    "Are not recorded"
+   ],
+   "expe": "Under exemption there is no output tax and no right to deduct the exempt supply's inputs (like some financial and residential services)."
   },
   {
    "lvl": 1,
@@ -84,7 +132,15 @@
     "خارج النظام"
    ],
    "a": 1,
-   "exp": "الصفرية خاضعة بنسبة صفر، فيبقى حق خصم المدخلات قائمًا (كالتصدير خارج دول الخليج بشروطه)."
+   "exp": "الصفرية خاضعة بنسبة صفر، فيبقى حق خصم المدخلات قائمًا (كالتصدير خارج دول الخليج بشروطه).",
+   "qe": "Zero-rated supplies:",
+   "oe": [
+    "Are exactly like exempt supplies",
+    "Carry no output tax while keeping the right to deduct their inputs",
+    "Are rated at 15%",
+    "Are outside the system"
+   ],
+   "expe": "Zero-rated means taxable at 0%, so the right to deduct input tax remains (like exports outside the GCC, subject to conditions)."
   },
   {
    "lvl": 1,
@@ -96,7 +152,15 @@
     "لا حد"
    ],
    "a": 1,
-   "exp": "التسجيل إلزامي فوق 375,000 ريال واختياري من 187,500 ريال."
+   "exp": "التسجيل إلزامي فوق 375,000 ريال واختياري من 187,500 ريال.",
+   "qe": "Who generally may NOT register voluntarily for VAT? One whose annual taxable supplies reached:",
+   "oe": [
+    "More than 375,000 SAR (mandatory above it)",
+    "187,500 SAR or more (voluntary)",
+    "Only one million SAR",
+    "No threshold"
+   ],
+   "expe": "Registration is mandatory above 375,000 SAR and voluntary from 187,500 SAR."
   },
   {
    "lvl": 2,
@@ -108,7 +172,15 @@
     "15,000 و100,000"
    ],
    "a": 0,
-   "exp": "الضريبة = 100,000 × 15% = 15,000؛ الإجمالي = 115,000 ريال."
+   "exp": "الضريبة = 100,000 × 15% = 15,000؛ الإجمالي = 115,000 ريال.",
+   "qe": "An entity sold goods for 100,000 SAR (excluding VAT). The tax and the invoice total:",
+   "oe": [
+    "15,000 and 115,000",
+    "13,043 and 113,043",
+    "10,000 and 110,000",
+    "15,000 and 100,000"
+   ],
+   "expe": "Tax = 100,000 × 15% = 15,000; total = 115,000 SAR."
   },
   {
    "lvl": 2,
@@ -120,7 +192,15 @@
     "3,913"
    ],
    "a": 1,
-   "exp": "القيمة قبل الضريبة = 23,000 ÷ 1.15 = 20,000؛ الضريبة = 3,000 ريال."
+   "exp": "القيمة قبل الضريبة = 23,000 ÷ 1.15 = 20,000؛ الضريبة = 3,000 ريال.",
+   "qe": "A purchase invoice totals 23,000 SAR including VAT. The input tax is:",
+   "oe": [
+    "3,450",
+    "3,000",
+    "2,000",
+    "3,913"
+   ],
+   "expe": "Value before tax = 23,000 ÷ 1.15 = 20,000; tax = 3,000 SAR."
   },
   {
    "lvl": 2,
@@ -132,7 +212,15 @@
     "مدين نقدية 57,500 / دائن مبيعات 57,500"
    ],
    "a": 0,
-   "exp": "تحصل النقدية كاملة (شاملة الضريبة) وتثبت المبيعات بصافيها والضريبة التزامًا للهيئة."
+   "exp": "تحصل النقدية كاملة (شاملة الضريبة) وتثبت المبيعات بصافيها والضريبة التزامًا للهيئة.",
+   "qe": "The entry for a cash sale of goods of 50,000 SAR + VAT:",
+   "oe": [
+    "Debit Cash 57,500 / Credit Sales 50,000 and Credit Output VAT 7,500",
+    "Debit Cash 50,000 / Credit Sales 50,000",
+    "Debit Sales / Credit Cash 57,500",
+    "Debit Cash 57,500 / Credit Sales 57,500"
+   ],
+   "expe": "Cash is collected in full (including VAT), sales are recorded net, and the tax is a liability to the authority."
   },
   {
    "lvl": 2,
@@ -144,7 +232,15 @@
     "مدين مصروف ضريبة 3,000 / دائن نقدية"
    ],
    "a": 1,
-   "exp": "تسجل المشتريات بصافيها، وضريبة المدخلات أصل قابل للخصم، والمدفوع الإجمالي."
+   "exp": "تسجل المشتريات بصافيها، وضريبة المدخلات أصل قابل للخصم، والمدفوع الإجمالي.",
+   "qe": "The entry for a cash purchase of goods of 20,000 SAR + VAT:",
+   "oe": [
+    "Debit Purchases 23,000 / Credit Cash 23,000",
+    "Debit Purchases 20,000 and Debit Input VAT 3,000 / Credit Cash 23,000",
+    "Debit Purchases 20,000 / Credit Cash 20,000",
+    "Debit Tax Expense 3,000 / Credit Cash"
+   ],
+   "expe": "Purchases are recorded net, input VAT is a deductible asset, and the payment is the gross total."
   },
   {
    "lvl": 2,
@@ -156,7 +252,15 @@
     "22,000"
    ],
    "a": 1,
-   "exp": "30,000 − 22,000 = 8,000 ريال تورد للهيئة."
+   "exp": "30,000 − 22,000 = 8,000 ريال تورد للهيئة.",
+   "qe": "Output tax 30,000 SAR and deductible input tax 22,000. The net due:",
+   "oe": [
+    "52,000 credit to the authority",
+    "8,000 due to the authority",
+    "8,000 refundable",
+    "22,000"
+   ],
+   "expe": "30,000 − 22,000 = 8,000 SAR remitted to the authority."
   },
   {
    "lvl": 2,
@@ -168,7 +272,15 @@
     "صفر دائمًا"
    ],
    "a": 1,
-   "exp": "فائض المدخلات 6,000 رصيد يطلب استرداده أو يرحل للفترات التالية."
+   "exp": "فائض المدخلات 6,000 رصيد يطلب استرداده أو يرحل للفترات التالية.",
+   "qe": "Output tax 10,000 SAR and deductible input tax 16,000. The result:",
+   "oe": [
+    "6,000 due to the authority",
+    "6,000 credit balance, refunded or carried forward",
+    "26,000",
+    "Always zero"
+   ],
+   "expe": "The 6,000 input-tax surplus is a balance that can be claimed back or carried to later periods."
   },
   {
    "lvl": 2,
@@ -180,7 +292,15 @@
     "تحسب 5%"
    ],
    "a": 1,
-   "exp": "ضريبة مدخلات المصاريف الترفيهية والضيافة غير المرتبطة بنشاط خاضع لا تخصم وفق الضوابط."
+   "exp": "ضريبة مدخلات المصاريف الترفيهية والضيافة غير المرتبطة بنشاط خاضع لا تخصم وفق الضوابط.",
+   "qe": "Entertainment and hospitality expense for non-employees, per the regulations: its input tax is:",
+   "oe": [
+    "Fully deductible",
+    "Not deductible under ZATCA rules",
+    "Always 50% deductible",
+    "Charged at 5%"
+   ],
+   "expe": "Input tax on entertainment and hospitality expenses not linked to a taxable activity is not deductible under the rules."
   },
   {
    "lvl": 3,
@@ -192,7 +312,15 @@
     "تخصم 50%"
    ],
    "a": 1,
-   "exp": "المدخلات المشتركة توزع بنسبة التوريدات الخاضعة إلى إجمالي التوريدات (pro-rata)."
+   "exp": "المدخلات المشتركة توزع بنسبة التوريدات الخاضعة إلى إجمالي التوريدات (pro-rata).",
+   "qe": "An entity with mixed supplies (taxable and exempt): its shared input tax is:",
+   "oe": [
+    "Fully deducted",
+    "Deducted in proportion to taxable supplies (pro-rata apportionment)",
+    "Never deducted",
+    "50% deducted"
+   ],
+   "expe": "Shared inputs are apportioned by the ratio of taxable supplies to total supplies (pro-rata)."
   },
   {
    "lvl": 3,
@@ -204,7 +332,15 @@
     "مدين نقدية / دائن ضريبة مستحقة"
    ],
    "a": 1,
-   "exp": "تقفل حسابا المخرجات والمدخلات في حساب التسوية، ويسدد الصافي المستحق للهيئة."
+   "exp": "تقفل حسابا المخرجات والمدخلات في حساب التسوية، ويسدد الصافي المستحق للهيئة.",
+   "qe": "The entry to remit the net VAT due to the authority in cash:",
+   "oe": [
+    "Debit Output VAT / Credit Cash for all output tax",
+    "Close output and input accounts, then Debit VAT Payable / Credit Cash for the net",
+    "Debit Tax Expense / Credit Cash",
+    "Debit Cash / Credit VAT Payable"
+   ],
+   "expe": "The output and input accounts are closed into a settlement account, and the net due is paid to the authority."
   },
   {
    "lvl": 3,
@@ -216,7 +352,15 @@
     "تاريخ التعاقد فقط"
    ],
    "a": 0,
-   "exp": "الاستحقاق بأقدم التوريد الفعلي أو الفاتورة أو القبض الجزئي/الكلي وفق اللائحة."
+   "exp": "الاستحقاق بأقدم التوريد الفعلي أو الفاتورة أو القبض الجزئي/الكلي وفق اللائحة.",
+   "qe": "The tax due date on a supply is usually the earliest of:",
+   "oe": [
+    "The supply date, invoice issuance or payment (as applicable)",
+    "The end of the year only",
+    "The count date",
+    "The contract date only"
+   ],
+   "expe": "Due date is the earliest of the actual supply, the invoice, or partial/full payment, per the regulations."
   },
   {
    "lvl": 3,
@@ -228,7 +372,15 @@
     "تسجل إيرادًا معفي"
    ],
    "a": 1,
-   "exp": "الاستحقاق الضريبي يتبع أقدم محدداته، لا انتظار إصدار الفاتورة."
+   "exp": "الاستحقاق الضريبي يتبع أقدم محدداته، لا انتظار إصدار الفاتورة.",
+   "qe": "A sales invoice not yet issued although the supply was completed by period end:",
+   "oe": [
+    "No tax is recorded",
+    "The tax is due and recorded despite no invoice being issued",
+    "Deferred to the next period",
+    "Recorded as exempt revenue"
+   ],
+   "expe": "Tax due date follows the earliest of its triggers, not the issuance of the invoice."
   },
   {
    "lvl": 3,
@@ -240,7 +392,15 @@
     "1,000"
    ],
    "a": 1,
-   "exp": "الدفعات المقدمة يستحق عليها الضريبة عند القبض: 11,500 ÷ 1.15 × 15% = 1,500 ريال."
+   "exp": "الدفعات المقدمة يستحق عليها الضريبة عند القبض: 11,500 ÷ 1.15 × 15% = 1,500 ريال.",
+   "qe": "An entity received an advance payment of 11,500 SAR including VAT for a later supply. The tax on the payment:",
+   "oe": [
+    "No tax until the supply",
+    "1,500 due on receipt",
+    "1,725",
+    "1,000"
+   ],
+   "expe": "Advance payments trigger VAT on receipt: 11,500 ÷ 1.15 × 15% = 1,500 SAR."
   },
   {
    "lvl": 2,
@@ -252,7 +412,15 @@
     "52,500 و5,000 ريال"
    ],
    "a": 0,
-   "exp": "الصافي = 57,500 ÷ 1.15 = 50,000؛ الضريبة = 57,500 × 15/115 = 7,500 ريال."
+   "exp": "الصافي = 57,500 ÷ 1.15 = 50,000؛ الضريبة = 57,500 × 15/115 = 7,500 ريال.",
+   "qe": "A sales invoice totals 57,500 SAR including VAT. Net sales and the tax:",
+   "oe": [
+    "50,000 and 7,500 SAR",
+    "55,000 and 2,500 SAR",
+    "57,500 and 8,625 SAR",
+    "52,500 and 5,000 SAR"
+   ],
+   "expe": "Net = 57,500 ÷ 1.15 = 50,000; tax = 57,500 × 15/115 = 7,500 SAR."
   },
   {
    "lvl": 2,
@@ -264,7 +432,15 @@
     "5,000 ريال"
    ],
    "a": 0,
-   "exp": "34,500 × 15/115 = 4,500 ريال."
+   "exp": "34,500 × 15/115 = 4,500 ريال.",
+   "qe": "A purchase invoice totals 34,500 SAR including VAT. Deductible input tax:",
+   "oe": [
+    "4,500 SAR",
+    "5,175 SAR",
+    "3,450 SAR",
+    "5,000 SAR"
+   ],
+   "expe": "34,500 × 15/115 = 4,500 SAR."
   },
   {
    "lvl": 2,
@@ -276,7 +452,15 @@
     "9,000 ريال"
    ],
    "a": 0,
-   "exp": "الصافي = المخرجات − المدخلات = 15,000 − 9,000 = 6,000 ريال."
+   "exp": "الصافي = المخرجات − المدخلات = 15,000 − 9,000 = 6,000 ريال.",
+   "qe": "Output tax for the period 15,000 SAR and deductible input tax 9,000. Net due to the authority:",
+   "oe": [
+    "6,000 SAR",
+    "24,000 SAR",
+    "15,000 SAR",
+    "9,000 SAR"
+   ],
+   "expe": "Net = output − input = 15,000 − 9,000 = 6,000 SAR."
   },
   {
    "lvl": 2,
@@ -288,7 +472,15 @@
     "2,000 ريال"
    ],
    "a": 0,
-   "exp": "الدفعة المقدمة تاريخ استحقاق مبكر للضريبة: 23,000 × 15/115 = 3,000 ريال."
+   "exp": "الدفعة المقدمة تاريخ استحقاق مبكر للضريبة: 23,000 × 15/115 = 3,000 ريال.",
+   "qe": "An advance payment of 23,000 SAR including VAT was collected from a customer for a later supply. Output tax due now:",
+   "oe": [
+    "3,000 SAR",
+    "3,450 SAR",
+    "No tax until the supply",
+    "2,000 SAR"
+   ],
+   "expe": "An advance payment is an early due-date trigger: 23,000 × 15/115 = 3,000 SAR."
   },
   {
    "lvl": 2,
@@ -300,7 +492,15 @@
     "100,000 ريال"
    ],
    "a": 0,
-   "exp": "الإلزامي 375,000 ريال، والاختياري متاح من 187,500 ريال."
+   "exp": "الإلزامي 375,000 ريال، والاختياري متاح من 187,500 ريال.",
+   "qe": "The mandatory VAT registration threshold in Saudi Arabia for annual supplies:",
+   "oe": [
+    "375,000 SAR",
+    "187,500 SAR",
+    "1,000,000 SAR",
+    "100,000 SAR"
+   ],
+   "expe": "Mandatory at 375,000 SAR; voluntary is available from 187,500 SAR."
   },
   {
    "lvl": 2,
@@ -312,7 +512,15 @@
     "معفاة دون خصم مدخلات"
    ],
    "a": 0,
-   "exp": "التصدير صفري: لا ضريبة مخرجات مع بقاء حق خصم ضريبة المدخلات، بخلاف الإعفاء."
+   "exp": "التصدير صفري: لا ضريبة مخرجات مع بقاء حق خصم ضريبة المدخلات، بخلاف الإعفاء.",
+   "qe": "Goods exported outside Saudi Arabia are subject to VAT at:",
+   "oe": [
+    "0%",
+    "15%",
+    "5%",
+    "Exempt with no input deduction"
+   ],
+   "expe": "Exports are zero-rated: no output tax while the right to deduct input tax remains, unlike exemption."
   },
   {
    "lvl": 2,
@@ -324,7 +532,15 @@
     "المطاعم والضيافة"
    ],
    "a": 0,
-   "exp": "التوريدات المعفاة لا تستحق عليها ضريبة ولا يخصم ما يقابلها من مدخلات، كالتأجير السكني وخدمات مالية محددة."
+   "exp": "التوريدات المعفاة لا تستحق عليها ضريبة ولا يخصم ما يقابلها من مدخلات، كالتأجير السكني وخدمات مالية محددة.",
+   "qe": "Among VAT-exempt supplies in Saudi Arabia:",
+   "oe": [
+    "Residential leasing and certain financial services",
+    "Sales of electronic devices",
+    "Management consulting services",
+    "Restaurants and hospitality"
+   ],
+   "expe": "Exempt supplies carry no tax and their corresponding inputs are not deductible, like residential leasing and specified financial services."
   },
   {
    "lvl": 2,
@@ -336,7 +552,15 @@
     "10 ملايين ريال"
    ],
    "a": 0,
-   "exp": "من تجاوزت توريداته 40 مليونًا يقدم إقرارات شهرية، وما دونها ربع سنوية."
+   "exp": "من تجاوزت توريداته 40 مليونًا يقدم إقرارات شهرية، وما دونها ربع سنوية.",
+   "qe": "The monthly tax period applies to those whose annual supplies exceed:",
+   "oe": [
+    "40 million SAR",
+    "375,000 SAR",
+    "5 million SAR",
+    "10 million SAR"
+   ],
+   "expe": "Those exceeding 40 million file monthly returns; below that, quarterly."
   },
   {
    "lvl": 2,
@@ -348,7 +572,15 @@
     "30,000 من ح/ النقدية إلى 30,000 ح/ المبيعات"
    ],
    "a": 0,
-   "exp": "العميل مدين بالإجمالي الشامل: 30,000 × 1.15 = 34,500، والضريبة 4,500 مخرجات دائنة."
+   "exp": "العميل مدين بالإجمالي الشامل: 30,000 × 1.15 = 34,500، والضريبة 4,500 مخرجات دائنة.",
+   "qe": "The entry for a credit sale of goods of 30,000 SAR + VAT:",
+   "oe": [
+    "34,500 Dr. Customers / 30,000 Cr. Sales and 4,500 Cr. Output VAT",
+    "30,000 Dr. Customers / 30,000 Cr. Sales",
+    "34,500 Dr. Sales / 34,500 Cr. Customers",
+    "30,000 Dr. Cash / 30,000 Cr. Sales"
+   ],
+   "expe": "The customer is debited for the gross total: 30,000 × 1.15 = 34,500, and the 4,500 tax is credited as output VAT."
   },
   {
    "lvl": 3,
@@ -360,7 +592,15 @@
     "13,500 ريال"
    ],
    "a": 0,
-   "exp": "مخرجات 30,000 − مدخلات مشتريات 18,000 = 12,000؛ ضريبة الضيافة الترفيهية 1,500 غير قابلة للخصم."
+   "exp": "مخرجات 30,000 − مدخلات مشتريات 18,000 = 12,000؛ ضريبة الضيافة الترفيهية 1,500 غير قابلة للخصم.",
+   "qe": "An entity made taxable sales of 200,000 SAR and taxable purchases of 120,000 (net of VAT), and paid client entertainment hospitality of 10,000 + 1,500 VAT. Net VAT due:",
+   "oe": [
+    "12,000 SAR",
+    "10,500 SAR",
+    "30,000 SAR",
+    "13,500 SAR"
+   ],
+   "expe": "Output 30,000 − purchase inputs 18,000 = 12,000; the 1,500 entertainment hospitality tax is not deductible."
   }
  ]
 }

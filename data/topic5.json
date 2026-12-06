@@ -12,7 +12,15 @@
     "التأمين السنوي"
    ],
    "a": 1,
-   "exp": "ترسمل كل المصاريف اللازمة للاقتناء والتجهيز (نقل، تركيب، تجربة) حتى الجاهزية للاستخدام."
+   "exp": "ترسمل كل المصاريف اللازمة للاقتناء والتجهيز (نقل، تركيب، تجربة) حتى الجاهزية للاستخدام.",
+   "qe": "The cost of a fixed asset includes:",
+   "oe": [
+    "The purchase price only",
+    "The purchase price plus the expenses needed until it is ready for use",
+    "Later periodic maintenance",
+    "Annual insurance"
+   ],
+   "expe": "All expenses necessary for acquisition and preparation (shipping, installation, testing) are capitalized until the asset is ready for use."
   },
   {
    "lvl": 1,
@@ -24,7 +32,15 @@
     "تقييم الأصل بالتكلفة الاستبدالية"
    ],
    "a": 1,
-   "exp": "الإهلاك تخصيص منهجي للتكلفة القابلة للإهلاك على العمر الإنتاجي، وليس عملية تقييم سوقي."
+   "exp": "الإهلاك تخصيص منهجي للتكلفة القابلة للإهلاك على العمر الإنتاجي، وليس عملية تقييم سوقي.",
+   "qe": "Depreciation is:",
+   "oe": [
+    "A decline in the asset's market price",
+    "Allocating the asset's cost over the periods that benefit from it",
+    "An annual cash expense",
+    "Valuing the asset at replacement cost"
+   ],
+   "expe": "Depreciation is the systematic allocation of the depreciable cost over the useful life; it is not a market-valuation process."
   },
   {
    "lvl": 1,
@@ -36,7 +52,15 @@
     "تكلفة الأصل + مجمع الإهلاك"
    ],
    "a": 1,
-   "exp": "تهلك التكلفة بعد استبعاد ما يتوقع تحصيله عند التخلص من الأصل (القيمة التخريدية)."
+   "exp": "تهلك التكلفة بعد استبعاد ما يتوقع تحصيله عند التخلص من الأصل (القيمة التخريدية).",
+   "qe": "Depreciable cost equals:",
+   "oe": [
+    "The asset's cost",
+    "Cost − salvage value",
+    "Salvage value",
+    "Cost + accumulated depreciation"
+   ],
+   "expe": "Cost is depreciated after excluding what is expected to be recovered on disposal (salvage value)."
   },
   {
    "lvl": 1,
@@ -48,7 +72,15 @@
     "مصروفًا"
    ],
    "a": 2,
-   "exp": "مجمع الإهلاك حساب مقابل يطرح من تكلفة الأصل للوصول إلى القيمة الدفترية."
+   "exp": "مجمع الإهلاك حساب مقابل يطرح من تكلفة الأصل للوصول إلى القيمة الدفترية.",
+   "qe": "Accumulated depreciation is classified as:",
+   "oe": [
+    "An asset",
+    "A liability",
+    "A contra (valuation) account deducted from the asset",
+    "An expense"
+   ],
+   "expe": "Accumulated depreciation is a contra account deducted from the asset's cost to reach book value."
   },
   {
    "lvl": 1,
@@ -60,7 +92,15 @@
     "سعر السوق"
    ],
    "a": 0,
-   "exp": "القيمة الدفترية هي التكلفة مطروحًا منها مجمع الإهلاك حتى تاريخه."
+   "exp": "القيمة الدفترية هي التكلفة مطروحًا منها مجمع الإهلاك حتى تاريخه.",
+   "qe": "The book value of an asset equals:",
+   "oe": [
+    "Cost − accumulated depreciation",
+    "Cost + accumulated depreciation",
+    "Cost − salvage value",
+    "Market price"
+   ],
+   "expe": "Book value is cost minus accumulated depreciation to date."
   },
   {
    "lvl": 1,
@@ -72,7 +112,15 @@
     "مدين الأصل / دائن مجمع الإهلاك"
    ],
    "a": 1,
-   "exp": "يثبت المصروف مدينًا ويقابل بزيادة مجمع الإهلاك دائنًا دون تخفيض حساب الأصل مباشرة."
+   "exp": "يثبت المصروف مدينًا ويقابل بزيادة مجمع الإهلاك دائنًا دون تخفيض حساب الأصل مباشرة.",
+   "qe": "The entry to record annual depreciation expense:",
+   "oe": [
+    "Debit Accumulated Depreciation / Credit Depreciation Expense",
+    "Debit Depreciation Expense / Credit Accumulated Depreciation",
+    "Debit Depreciation Expense / Credit the Asset",
+    "Debit the Asset / Credit Accumulated Depreciation"
+   ],
+   "expe": "The expense is debited and accumulated depreciation is increased as a credit, without reducing the asset account directly."
   },
   {
    "lvl": 1,
@@ -84,7 +132,15 @@
     "الآلات"
    ],
    "a": 2,
-   "exp": "الأرض لا يفنى عمرها الإنتاجي بالاستخدام، فلا تخضع للإهلاك."
+   "exp": "الأرض لا يفنى عمرها الإنتاجي بالاستخدام، فلا تخضع للإهلاك.",
+   "qe": "Which of the following assets is NOT depreciated?",
+   "oe": [
+    "Buildings",
+    "Vehicles",
+    "Land",
+    "Machines"
+   ],
+   "expe": "Land's useful life is not consumed by use, so it is not subject to depreciation."
   },
   {
    "lvl": 1,
@@ -96,7 +152,15 @@
     "مدة الضمان"
    ],
    "a": 1,
-   "exp": "يقدر بالفترات (أو الوحدات) المتوقع أن يدرها الأصل من منافع للمنشأة."
+   "exp": "يقدر بالفترات (أو الوحدات) المتوقع أن يدرها الأصل من منافع للمنشأة.",
+   "qe": "An asset's useful life is:",
+   "oe": [
+    "How long it stays in storage",
+    "The period it is expected to benefit the entity",
+    "The entity's legal age",
+    "The warranty period"
+   ],
+   "expe": "It is estimated by the periods (or units) of benefit the asset is expected to yield to the entity."
   },
   {
    "lvl": 2,
@@ -108,7 +172,15 @@
     "9,000"
    ],
    "a": 0,
-   "exp": "(60,000 − 6,000) ÷ 9 = 6,000 ريال سنويًا."
+   "exp": "(60,000 − 6,000) ÷ 9 = 6,000 ريال سنويًا.",
+   "qe": "A machine costs 60,000 SAR, salvage value 6,000, life 9 years. Annual straight-line depreciation:",
+   "oe": [
+    "6,000",
+    "6,667",
+    "5,400",
+    "9,000"
+   ],
+   "expe": "(60,000 − 6,000) ÷ 9 = 6,000 SAR per year."
   },
   {
    "lvl": 2,
@@ -120,7 +192,15 @@
     "12,500"
    ],
    "a": 1,
-   "exp": "50,000 × 20% = 10,000 ريال في السنة الأولى."
+   "exp": "50,000 × 20% = 10,000 ريال في السنة الأولى.",
+   "qe": "A car of 50,000 SAR is depreciated at 20% per year by declining balance. First-year depreciation:",
+   "oe": [
+    "5,000",
+    "10,000",
+    "8,000",
+    "12,500"
+   ],
+   "expe": "50,000 × 20% = 10,000 SAR in the first year."
   },
   {
    "lvl": 2,
@@ -132,7 +212,15 @@
     "التكلفة + مجمع الإهلاك"
    ],
    "a": 2,
-   "exp": "يطبق المعدل على القيمة الدفترية (الصافية) أول كل سنة، فتتناقص الأقساط تباعًا."
+   "exp": "يطبق المعدل على القيمة الدفترية (الصافية) أول كل سنة، فتتناقص الأقساط تباعًا.",
+   "qe": "Under declining balance, the basis for second-year depreciation is:",
+   "oe": [
+    "Cost",
+    "Cost − salvage value",
+    "Book value at the start of year two",
+    "Cost + accumulated depreciation"
+   ],
+   "expe": "The rate applies to the net book value at the start of each year, so installments decline successively."
   },
   {
    "lvl": 2,
@@ -144,7 +232,15 @@
     "3,333"
    ],
    "a": 1,
-   "exp": "معدل الوحدة = 40,000 ÷ 100,000 = 0.4 ريال؛ 12,000 × 0.4 = 4,800 ريال."
+   "exp": "معدل الوحدة = 40,000 ÷ 100,000 = 0.4 ريال؛ 12,000 × 0.4 = 4,800 ريال.",
+   "qe": "A 40,000 SAR machine is expected to produce 100,000 units and actually produced 12,000 units. Units-of-production depreciation (no salvage):",
+   "oe": [
+    "4,000",
+    "4,800",
+    "12,000",
+    "3,333"
+   ],
+   "expe": "Rate per unit = 40,000 ÷ 100,000 = 0.4 SAR; 12,000 × 0.4 = 4,800 SAR."
   },
   {
    "lvl": 2,
@@ -156,7 +252,15 @@
     "لا أثر على الدخل"
    ],
    "a": 1,
-   "exp": "الربح = سعر البيع − القيمة الدفترية = 18,000 − 15,000 = 3,000 ريال."
+   "exp": "الربح = سعر البيع − القيمة الدفترية = 18,000 − 15,000 = 3,000 ريال.",
+   "qe": "Selling an asset with a book value of 15,000 SAR for 18,000 cash results in:",
+   "oe": [
+    "A loss of 3,000",
+    "A gain of 3,000",
+    "Revenue of 18,000",
+    "No effect on income"
+   ],
+   "expe": "Gain = sale price − book value = 18,000 − 15,000 = 3,000 SAR."
   },
   {
    "lvl": 2,
@@ -168,7 +272,15 @@
     "المصروف فقط"
    ],
    "a": 2,
-   "exp": "يُحذف حساب الأصل ومجمع إهلاكه المرتبط به، وتثبت الحصيلة والربح أو الخسارة."
+   "exp": "يُحذف حساب الأصل ومجمع إهلاكه المرتبط به، وتثبت الحصيلة والربح أو الخسارة.",
+   "qe": "When an asset is sold, what is removed from the books:",
+   "oe": [
+    "The asset only",
+    "Accumulated depreciation only",
+    "Both the asset and its accumulated depreciation",
+    "The expense only"
+   ],
+   "expe": "The asset account and its related accumulated depreciation are removed, and the proceeds and gain or loss are recorded."
   },
   {
    "lvl": 2,
@@ -180,7 +292,15 @@
     "تخصم من الإيراد"
    ],
    "a": 1,
-   "exp": "مصاريف ما قبل التشغيل ضرورية للجاهزية، فترسمل ضمن تكلفة الأصل."
+   "exp": "مصاريف ما قبل التشغيل ضرورية للجاهزية، فترسمل ضمن تكلفة الأصل.",
+   "qe": "Initial finishing costs of a new machine before operating it are treated as:",
+   "oe": [
+    "A period expense",
+    "Added to the asset's cost (capitalized)",
+    "Spread over 5 years",
+    "Deducted from revenue"
+   ],
+   "expe": "Pre-operation costs necessary for readiness are capitalized within the asset's cost."
   },
   {
    "lvl": 3,
@@ -192,7 +312,15 @@
     "12,500"
    ],
    "a": 0,
-   "exp": "القسط السنوي = (100,000 − 20,000) ÷ 8 = 10,000؛ بعد 3 سنوات = 30,000 ريال."
+   "exp": "القسط السنوي = (100,000 − 20,000) ÷ 8 = 10,000؛ بعد 3 سنوات = 30,000 ريال.",
+   "qe": "A machine costs 100,000 SAR, life 8 years, salvage 20,000. Accumulated depreciation after 3 years (straight line):",
+   "oe": [
+    "30,000",
+    "37,500",
+    "10,000",
+    "12,500"
+   ],
+   "expe": "Annual installment = (100,000 − 20,000) ÷ 8 = 10,000; after 3 years = 30,000 SAR."
   },
   {
    "lvl": 3,
@@ -204,7 +332,15 @@
     "خسارة 30,000"
    ],
    "a": 1,
-   "exp": "القيمة الدفترية = 80,000 − 50,000 = 30,000؛ بيع بـ25,000 يعني خسارة 5,000 ريال."
+   "exp": "القيمة الدفترية = 80,000 − 50,000 = 30,000؛ بيع بـ25,000 يعني خسارة 5,000 ريال.",
+   "qe": "An asset costing 80,000 SAR with accumulated depreciation of 50,000 was sold for 25,000 cash. The result:",
+   "oe": [
+    "Gain of 5,000",
+    "Loss of 5,000",
+    "Gain of 25,000",
+    "Loss of 30,000"
+   ],
+   "expe": "Book value = 80,000 − 50,000 = 30,000; selling for 25,000 means a loss of 5,000 SAR."
   },
   {
    "lvl": 3,
@@ -216,7 +352,15 @@
     "إهلاك فوري لكامل القيمة"
    ],
    "a": 1,
-   "exp": "التغييرات في التقديرات (كالعمر الإنتاجي) تعالج مستقبلًا بتوزيع القيمة الدفترية المتبقية على العمر المعدل."
+   "exp": "التغييرات في التقديرات (كالعمر الإنتاجي) تعالج مستقبلًا بتوزيع القيمة الدفترية المتبقية على العمر المعدل.",
+   "qe": "The entity changes its estimate of an asset's useful life from 10 to 6 years. The treatment:",
+   "oe": [
+    "Retrospective correction",
+    "A change in accounting estimate applied prospectively",
+    "An error requiring restatement",
+    "Immediate full depreciation"
+   ],
+   "expe": "Changes in estimates (like useful life) are treated prospectively by spreading the remaining book value over the revised life."
   },
   {
    "lvl": 3,
@@ -228,7 +372,15 @@
     "تضاف للقيمة التخريدية"
    ],
    "a": 1,
-   "exp": "الصيانة العادية تحافظ على المنفعة الحالية فقط، فتحمل مصروفًا على الفترة."
+   "exp": "الصيانة العادية تحافظ على المنفعة الحالية فقط، فتحمل مصروفًا على الفترة.",
+   "qe": "Routine maintenance that keeps the asset efficient without extending its life or capacity:",
+   "oe": [
+    "Is capitalized",
+    "Is charged as a period expense",
+    "Is deducted from accumulated depreciation",
+    "Is added to salvage value"
+   ],
+   "expe": "Ordinary maintenance only preserves current benefit, so it is expensed in the period."
   },
   {
    "lvl": 3,
@@ -240,7 +392,15 @@
     "يسجل التزامًا"
    ],
    "a": 1,
-   "exp": "الاستبدال المطيل للعمر أو الرافع للطاقة تحسين يرسمل، ويعاد احتساب الإهلاك على العمر الجديد."
+   "exp": "الاستبدال المطيل للعمر أو الرافع للطاقة تحسين يرسمل، ويعاد احتساب الإهلاك على العمر الجديد.",
+   "qe": "Replacing a major component that extends the asset's useful life:",
+   "oe": [
+    "Immediate expense",
+    "Is capitalized and subsequent depreciation is re-estimated",
+    "Is deducted from revenue",
+    "Is recorded as a liability"
+   ],
+   "expe": "Replacement that extends life or raises capacity is an improvement that is capitalized, and depreciation is recomputed over the new life."
   },
   {
    "lvl": 2,
@@ -252,7 +412,15 @@
     "12,000 ريال"
    ],
    "a": 0,
-   "exp": "(120,000 − 12,000) ÷ 6 = 108,000 ÷ 6 = 18,000 ريال سنويًا."
+   "exp": "(120,000 − 12,000) ÷ 6 = 108,000 ÷ 6 = 18,000 ريال سنويًا.",
+   "qe": "A machine costs 120,000 SAR, salvage 12,000, useful life 6 years. Annual straight-line installment:",
+   "oe": [
+    "18,000 SAR",
+    "20,000 SAR",
+    "22,000 SAR",
+    "12,000 SAR"
+   ],
+   "expe": "(120,000 − 12,000) ÷ 6 = 108,000 ÷ 6 = 18,000 SAR per year."
   },
   {
    "lvl": 2,
@@ -264,7 +432,15 @@
     "18,000 ريال"
    ],
    "a": 0,
-   "exp": "السنة الأولى: 80,000 × 25% = 20,000. الثانية: (80,000 − 20,000) × 25% = 60,000 × 25% = 15,000."
+   "exp": "السنة الأولى: 80,000 × 25% = 20,000. الثانية: (80,000 − 20,000) × 25% = 60,000 × 25% = 15,000.",
+   "qe": "An asset of 80,000 SAR is depreciated at 25% declining balance. Second-year depreciation:",
+   "oe": [
+    "15,000 SAR",
+    "20,000 SAR",
+    "10,000 SAR",
+    "18,000 SAR"
+   ],
+   "expe": "Year one: 80,000 × 25% = 20,000. Year two: (80,000 − 20,000) × 25% = 60,000 × 25% = 15,000."
   },
   {
    "lvl": 2,
@@ -276,7 +452,15 @@
     "14,000 ريال"
    ],
    "a": 0,
-   "exp": "معدل الوحدة = 81,000 ÷ 270,000 = 0.3 ريال؛ الإهلاك = 40,000 × 0.3 = 12,000 ريال."
+   "exp": "معدل الوحدة = 81,000 ÷ 270,000 = 0.3 ريال؛ الإهلاك = 40,000 × 0.3 = 12,000 ريال.",
+   "qe": "A machine costs 90,000 SAR, salvage 9,000, expected output 270,000 units; it produced 40,000 units in year one. Units-of-production depreciation:",
+   "oe": [
+    "12,000 SAR",
+    "13,333 SAR",
+    "9,000 SAR",
+    "14,000 SAR"
+   ],
+   "expe": "Rate per unit = 81,000 ÷ 270,000 = 0.3 SAR; depreciation = 40,000 × 0.3 = 12,000 SAR."
   },
   {
    "lvl": 2,
@@ -288,7 +472,15 @@
     "إيراد 33,000 ريال"
    ],
    "a": 0,
-   "exp": "سعر البيع أقل من الدفترية بـ7,000، فتثبت خسارة بيع أصل."
+   "exp": "سعر البيع أقل من الدفترية بـ7,000، فتثبت خسارة بيع أصل.",
+   "qe": "Selling an asset with a book value of 40,000 SAR for 33,000 cash results in:",
+   "oe": [
+    "A loss of 7,000 SAR",
+    "A gain of 7,000 SAR",
+    "No gain or loss",
+    "Revenue of 33,000 SAR"
+   ],
+   "expe": "The sale price is 7,000 below book value, so a loss on sale of the asset is recorded."
   },
   {
    "lvl": 2,
@@ -300,7 +492,15 @@
     "70,000 ريال"
    ],
    "a": 0,
-   "exp": "القسط السنوي 10,000؛ مجمع 4 سنوات = 40,000؛ الدفترية = 100,000 − 40,000 = 60,000."
+   "exp": "القسط السنوي 10,000؛ مجمع 4 سنوات = 40,000؛ الدفترية = 100,000 − 40,000 = 60,000.",
+   "qe": "A machine costs 100,000 SAR, life 10 years, no salvage value. Book value after 4 years (straight line):",
+   "oe": [
+    "60,000 SAR",
+    "40,000 SAR",
+    "50,000 SAR",
+    "70,000 SAR"
+   ],
+   "expe": "Annual installment 10,000; 4-year accumulated = 40,000; book value = 100,000 − 40,000 = 60,000."
   },
   {
    "lvl": 3,
@@ -312,7 +512,15 @@
     "15,000 ريال"
    ],
    "a": 0,
-   "exp": "الدفترية بعد 4 سنوات = 50,000 − 20,000 = 30,000؛ توزع على العمر الجديد: 30,000 ÷ 3 = 10,000 (تغير تقديري مستقبلي)."
+   "exp": "الدفترية بعد 4 سنوات = 50,000 − 20,000 = 30,000؛ توزع على العمر الجديد: 30,000 ÷ 3 = 10,000 (تغير تقديري مستقبلي).",
+   "qe": "An asset of 50,000 SAR is depreciated straight line over 10 years, no salvage. After 4 years, the remaining life is re-estimated at only 3 years. Year-five installment:",
+   "oe": [
+    "10,000 SAR",
+    "5,000 SAR",
+    "7,500 SAR",
+    "15,000 SAR"
+   ],
+   "expe": "Book value after 4 years = 50,000 − 20,000 = 30,000; spread over the new life: 30,000 ÷ 3 = 10,000 (prospective change in estimate)."
   },
   {
    "lvl": 2,
@@ -324,7 +532,15 @@
     "تسجل إيرادًا مؤجلًا"
    ],
    "a": 0,
-   "exp": "كل تكلفة لازمة لجعل الأصل جاهزًا للاستخدام تُرسمل ضمن تكلفته."
+   "exp": "كل تكلفة لازمة لجعل الأصل جاهزًا للاستخدام تُرسمل ضمن تكلفته.",
+   "qe": "Registration and licensing fees paid when buying a fixed asset, before operating it:",
+   "oe": [
+    "Are charged to the asset's cost",
+    "Are recorded as an immediate expense",
+    "Are deducted from equity",
+    "Are recorded as deferred revenue"
+   ],
+   "expe": "Every cost necessary to make the asset ready for use is capitalized within its cost."
   },
   {
    "lvl": 2,
@@ -336,7 +552,15 @@
     "تخصم من مجمع الإهلاك فقط"
    ],
    "a": 0,
-   "exp": "النفقات التي تحسن الأداء أو تطيل العمر نفقات إيرادية مؤجلة ترسمل، بخلاف الصيانة الدورية التي تُصرف."
+   "exp": "النفقات التي تحسن الأداء أو تطيل العمر نفقات إيرادية مؤجلة ترسمل، بخلاف الصيانة الدورية التي تُصرف.",
+   "qe": "A comprehensive overhaul of a machine that increased its productive capacity and extended its life. The treatment:",
+   "oe": [
+    "Capitalize and add to the asset's cost",
+    "Record as maintenance expense",
+    "Record as an immediate loss",
+    "Deduct from accumulated depreciation only"
+   ],
+   "expe": "Expenditures that improve performance or extend life are deferred revenue expenditures capitalized, unlike periodic maintenance which is expensed."
   },
   {
    "lvl": 2,
@@ -348,7 +572,15 @@
     "25%"
    ],
    "a": 0,
-   "exp": "معدل القسط الثابت 10%، ومضاعفته تعني 20% سنويًا على الرصيد المتناقص."
+   "exp": "معدل القسط الثابت 10%، ومضاعفته تعني 20% سنويًا على الرصيد المتناقص.",
+   "qe": "The double-declining-balance method for a 10-year asset uses an annual rate of:",
+   "oe": [
+    "20%",
+    "10%",
+    "15%",
+    "25%"
+   ],
+   "expe": "The straight-line rate is 10%; doubling it means 20% per year on the declining balance."
   },
   {
    "lvl": 3,
@@ -360,7 +592,15 @@
     "دائن ربح 80,000"
    ],
    "a": 0,
-   "exp": "الدفترية 80,000 والبيع 95,000 فينتج ربح 15,000؛ يلغى الأصل ومجمعه وتثبت النقدية والربح."
+   "exp": "الدفترية 80,000 والبيع 95,000 فينتج ربح 15,000؛ يلغى الأصل ومجمعه وتثبت النقدية والربح.",
+   "qe": "An asset costing 200,000 SAR with accumulated depreciation of 120,000 was sold for 95,000 cash. The entry includes:",
+   "oe": [
+    "Credit Asset 200,000 and debit Accumulated 120,000, Cash 95,000, Gain 15,000",
+    "Credit Asset 200,000 and debit Cash 95,000 only",
+    "Debit Asset 80,000 and credit Cash 95,000",
+    "Credit Gain 80,000"
+   ],
+   "expe": "Book value 80,000 and sale price 95,000 produce a gain of 15,000; the asset and its accumulated depreciation are removed and cash and the gain are recorded."
   }
  ]
 }

@@ -12,7 +12,15 @@
     "حقوق ملكية"
    ],
    "a": 1,
-   "exp": "المخزون معد للبيع خلال دورة التشغيل، فهو من الأصول المتداولة."
+   "exp": "المخزون معد للبيع خلال دورة التشغيل، فهو من الأصول المتداولة.",
+   "qe": "Inventory is classified on the statement of financial position as:",
+   "oe": [
+    "An intangible asset",
+    "A current asset",
+    "A current liability",
+    "Equity"
+   ],
+   "expe": "Inventory is held for sale within the operating cycle, so it is a current asset."
   },
   {
    "lvl": 1,
@@ -24,7 +32,15 @@
     "مخزون آخر المدة − أول المدة"
    ],
    "a": 1,
-   "exp": "ما كان متاحًا للبيع (أول المدة + المشتريات) مطروحًا منه ما تبقى (آخر المدة) يساوي ما بيع فعلًا."
+   "exp": "ما كان متاحًا للبيع (أول المدة + المشتريات) مطروحًا منه ما تبقى (آخر المدة) يساوي ما بيع فعلًا.",
+   "qe": "Cost of goods sold =",
+   "oe": [
+    "Purchases − Inventory",
+    "Opening inventory + Purchases − Closing inventory",
+    "Sales − Gross profit, always only",
+    "Closing inventory − Opening inventory"
+   ],
+   "expe": "What was available for sale (opening + purchases) minus what remains (closing) equals what was actually sold."
   },
   {
    "lvl": 1,
@@ -36,7 +52,15 @@
     "لا يحدث أبدًا"
    ],
    "a": 1,
-   "exp": "الجرد المستمر يسجل أثر كل حركة أولًا بأول فيبقى رصيد المخزون معروفًا في أي وقت."
+   "exp": "الجرد المستمر يسجل أثر كل حركة أولًا بأول فيبقى رصيد المخزون معروفًا في أي وقت.",
+   "qe": "Under perpetual inventory, the inventory account is updated:",
+   "oe": [
+    "Only at year end",
+    "With every purchase or sale transaction",
+    "Only at the physical count",
+    "Never"
+   ],
+   "expe": "Perpetual inventory records the effect of every movement continuously, so the inventory balance is known at any time."
   },
   {
    "lvl": 1,
@@ -48,7 +72,15 @@
     "شهريًا حتمًا"
    ],
    "a": 1,
-   "exp": "لا يُعرف رصيد المخزون في الجرد الدوري إلا بالجرد الفعلي نهاية الفترة ثم تحسب التكلفة."
+   "exp": "لا يُعرف رصيد المخزون في الجرد الدوري إلا بالجرد الفعلي نهاية الفترة ثم تحسب التكلفة.",
+   "qe": "Under periodic inventory, cost of goods sold is determined:",
+   "oe": [
+    "With every sale",
+    "After the physical count at period end",
+    "With every purchase",
+    "Necessarily monthly"
+   ],
+   "expe": "Under periodic inventory, the stock balance is known only through the period-end physical count, then cost is computed."
   },
   {
    "lvl": 1,
@@ -60,7 +92,15 @@
     "سعر السوق الحالي"
    ],
    "a": 1,
-   "exp": "تفترض FIFO أن البضاعة الأقدم تخرج أولًا، فيبقى المخزون مقدرًا بأحدث التكاليف."
+   "exp": "تفترض FIFO أن البضاعة الأقدم تخرج أولًا، فيبقى المخزون مقدرًا بأحدث التكاليف.",
+   "qe": "First-in, first-out (FIFO) means:",
+   "oe": [
+    "The newest purchases are sold first",
+    "The oldest purchases are sold first",
+    "The average of all purchases",
+    "The current market price"
+   ],
+   "expe": "FIFO assumes the oldest goods leave first, so ending inventory is valued at the most recent costs."
   },
   {
    "lvl": 1,
@@ -72,7 +112,15 @@
     "لا فرق"
    ],
    "a": 1,
-   "exp": "تكلفة البضاعة المباعة الأقدم الأقل تجعل الربح أعلى ومخزون آخر المدة أقرب للأسعار الحديثة."
+   "exp": "تكلفة البضاعة المباعة الأقدم الأقل تجعل الربح أعلى ومخزون آخر المدة أقرب للأسعار الحديثة.",
+   "qe": "In periods of rising prices, FIFO compared with weighted average gives:",
+   "oe": [
+    "Higher cost of goods sold",
+    "Higher gross profit",
+    "Lower ending inventory",
+    "No difference"
+   ],
+   "expe": "The older, lower costs in COGS make profit higher and ending inventory closer to recent prices."
   },
   {
    "lvl": 1,
@@ -84,7 +132,15 @@
     "أول سعر شراء"
    ],
    "a": 1,
-   "exp": "يقسم إجمالي التكلفة المتاحة على إجمالي الوحدات للحصول على متوسط للوحدة."
+   "exp": "يقسم إجمالي التكلفة المتاحة على إجمالي الوحدات للحصول على متوسط للوحدة.",
+   "qe": "The weighted average cost is computed as:",
+   "oe": [
+    "The highest purchase price",
+    "Total cost of goods available ÷ total units available",
+    "The last purchase price",
+    "The first purchase price"
+   ],
+   "expe": "Total available cost is divided by total units to get a per-unit average."
   },
   {
    "lvl": 1,
@@ -96,7 +152,15 @@
     "تخفيض الضريبة"
    ],
    "a": 1,
-   "exp": "يكشف الجرد العجز أو الزيادة والأصناف الراكدة، ويصحح الرصيد الدفتري."
+   "exp": "يكشف الجرد العجز أو الزيادة والأصناف الراكدة، ويصحح الرصيد الدفتري.",
+   "qe": "The physical inventory count aims to:",
+   "oe": [
+    "Set the selling price",
+    "Match the book balance with what physically exists and detect differences",
+    "Increase purchases",
+    "Reduce tax"
+   ],
+   "expe": "The count reveals shortage, overage and slow-moving items, and corrects the book balance."
   },
   {
    "lvl": 2,
@@ -108,7 +172,15 @@
     "38,000"
    ],
    "a": 0,
-   "exp": "10,000 + 50,000 − 12,000 = 48,000 ريال."
+   "exp": "10,000 + 50,000 − 12,000 = 48,000 ريال.",
+   "qe": "Opening inventory 10,000, purchases 50,000, closing inventory 12,000. Cost of goods sold:",
+   "oe": [
+    "48,000",
+    "52,000",
+    "60,000",
+    "38,000"
+   ],
+   "expe": "10,000 + 50,000 − 12,000 = 48,000 SAR."
   },
   {
    "lvl": 2,
@@ -120,7 +192,15 @@
     "يصبح صفرًا"
    ],
    "a": 1,
-   "exp": "تخفيض مخزون آخر المدة يرفع تكلفة البضاعة المباعة فينخفض الربح."
+   "exp": "تخفيض مخزون آخر المدة يرفع تكلفة البضاعة المباعة فينخفض الربح.",
+   "qe": "If closing inventory is understated below its true value, the period's net income:",
+   "oe": [
+    "Is overstated",
+    "Decreases",
+    "Is unaffected",
+    "Becomes zero"
+   ],
+   "expe": "Understating closing inventory raises cost of goods sold, so profit decreases."
   },
   {
    "lvl": 2,
@@ -132,7 +212,15 @@
     "النقدية فقط"
    ],
    "a": 1,
-   "exp": "مخزون آخر الفترة الأولى يصبح مخزون أول الفترة الثانية؛ المبالغة فيه ترفع تكلفة البضاعة المباعة للفترة التالية فينخفض ربحها، ويصحح الخطأ نفسه على مدار الفترتين."
+   "exp": "مخزون آخر الفترة الأولى يصبح مخزون أول الفترة الثانية؛ المبالغة فيه ترفع تكلفة البضاعة المباعة للفترة التالية فينخفض ربحها، ويصحح الخطأ نفسه على مدار الفترتين.",
+   "qe": "The effect of overstating the first period's closing inventory extends to:",
+   "oe": [
+    "It does not extend",
+    "Lower net income in the following period",
+    "Liabilities only",
+    "Cash only"
+   ],
+   "expe": "The first period's closing inventory becomes the second period's opening inventory; overstating it raises the next period's COGS and lowers its profit, and the error self-corrects over the two periods."
   },
   {
    "lvl": 2,
@@ -144,7 +232,15 @@
     "تسجل مصروفًا"
    ],
    "a": 1,
-   "exp": "بشرط نقطة الشحن تنتقل الملكية عند الشحن، فتدخل البضاعة في الطريق ضمن مخزون المشتري."
+   "exp": "بشرط نقطة الشحن تنتقل الملكية عند الشحن، فتدخل البضاعة في الطريق ضمن مخزون المشتري.",
+   "qe": "Goods in transit we bought on FOB shipping point terms that had not arrived by year end:",
+   "oe": [
+    "Are not included in our inventory",
+    "Are included in the buyer's inventory because ownership has passed",
+    "Are included in the seller's inventory",
+    "Are recorded as an expense"
+   ],
+   "expe": "Under shipping-point terms, ownership passes at shipment, so goods in transit belong to the buyer's inventory."
   },
   {
    "lvl": 2,
@@ -156,7 +252,15 @@
     "24"
    ],
    "a": 1,
-   "exp": "(1,000 + 1,400) ÷ 200 = 12 ريالًا للوحدة."
+   "exp": "(1,000 + 1,400) ÷ 200 = 12 ريالًا للوحدة.",
+   "qe": "Weighted average: 100 units at 10 SAR then 100 units at 14 SAR. Average per unit:",
+   "oe": [
+    "10",
+    "12",
+    "14",
+    "24"
+   ],
+   "expe": "(1,000 + 1,400) ÷ 200 = 12 SAR per unit."
   },
   {
    "lvl": 2,
@@ -168,7 +272,15 @@
     "1,200"
    ],
    "a": 1,
-   "exp": "50 × 12 = 600 ريال."
+   "exp": "50 × 12 = 600 ريال.",
+   "qe": "With the same data, ending inventory cost (50 units remaining) under weighted average:",
+   "oe": [
+    "500",
+    "600",
+    "700",
+    "1,200"
+   ],
+   "expe": "50 × 12 = 600 SAR."
   },
   {
    "lvl": 2,
@@ -180,7 +292,15 @@
     "الرواتب الإدارية"
    ],
    "a": 0,
-   "exp": "ترسمل تكاليف الاقتناء والإيصال لحالة الجاهزية، بينما مصروفات البيع والإدارة تحمل على الفترة."
+   "exp": "ترسمل تكاليف الاقتناء والإيصال لحالة الجاهزية، بينما مصروفات البيع والإدارة تحمل على الفترة.",
+   "qe": "Inventory cost includes:",
+   "oe": [
+    "Purchase price + shipping and duties until it is ready for sale",
+    "The purchase price only",
+    "Selling expenses",
+    "Administrative salaries"
+   ],
+   "expe": "Acquisition and delivery costs up to readiness are capitalized, while selling and administrative expenses are charged to the period."
   },
   {
    "lvl": 3,
@@ -192,7 +312,15 @@
     "يعلق بلا قيد"
    ],
    "a": 1,
-   "exp": "الفاقد العادي ضمن المعدلات الطبيعية يحمل على الفترة كمصروف أو ضمن التكلفة."
+   "exp": "الفاقد العادي ضمن المعدلات الطبيعية يحمل على الفترة كمصروف أو ضمن التكلفة.",
+   "qe": "An inventory shortage of 5,000 SAR within normal limits (ordinary loss) is treated as:",
+   "oe": [
+    "Added to inventory",
+    "Charged as an expense within the period's cost",
+    "Deducted from capital",
+    "Left unrecorded"
+   ],
+   "expe": "Ordinary loss within normal rates is charged to the period as an expense or within cost."
   },
   {
    "lvl": 3,
@@ -204,7 +332,15 @@
     "سعر آخر شراء"
    ],
    "a": 1,
-   "exp": "يقيم المخزون بالتكلفة أو صافي القيمة البيعية أيهما أقل (الحيطة والحذر)."
+   "exp": "يقيم المخزون بالتكلفة أو صافي القيمة البيعية أيهما أقل (الحيطة والحذر).",
+   "qe": "Net realizable value (NRV) of inventory is:",
+   "oe": [
+    "The purchase price",
+    "Expected selling price − costs of completion and sale",
+    "Cost + profit margin",
+    "The last purchase price"
+   ],
+   "expe": "Inventory is measured at the lower of cost or NRV (prudence)."
   },
   {
    "lvl": 3,
@@ -216,7 +352,15 @@
     "تسجيل التزام"
    ],
    "a": 1,
-   "exp": "عند انخفاض NRV عن التكلفة يخفض المخزون إلى 17,000 وتحمل الخسارة 3,000 على الفترة."
+   "exp": "عند انخفاض NRV عن التكلفة يخفض المخزون إلى 17,000 وتحمل الخسارة 3,000 على الفترة.",
+   "qe": "Inventory costing 20,000 SAR has an NRV of 17,000. The treatment:",
+   "oe": [
+    "No entry",
+    "Write inventory down by 3,000, charged as a period loss",
+    "Raise inventory by 3,000",
+    "Record a liability"
+   ],
+   "expe": "When NRV falls below cost, inventory is written down to 17,000 and the 3,000 loss is charged to the period."
   },
   {
    "lvl": 3,
@@ -228,7 +372,15 @@
     "مخزون آخر أعلى"
    ],
    "a": 1,
-   "exp": "مع الهبوط تخرج أقدم التكاليف الأعلى كتكلفة مبيعات، فينخفض الربح مقارنة بالمتوسط."
+   "exp": "مع الهبوط تخرج أقدم التكاليف الأعلى كتكلفة مبيعات، فينخفض الربح مقارنة بالمتوسط.",
+   "qe": "Falling prices with FIFO applied, compared with weighted average, lead to:",
+   "oe": [
+    "Higher gross profit",
+    "Lower gross profit",
+    "Always the same result",
+    "Higher ending inventory"
+   ],
+   "expe": "In a decline, the oldest (higher) costs flow out as cost of sales, lowering profit compared with the average."
   },
   {
    "lvl": 3,
@@ -240,7 +392,15 @@
     "175,000"
    ],
    "a": 1,
-   "exp": "مجمل الربح = 200,000 × 25% = 50,000؛ التكلفة = 200,000 − 50,000 = 150,000 ريال."
+   "exp": "مجمل الربح = 200,000 × 25% = 50,000؛ التكلفة = 200,000 − 50,000 = 150,000 ريال.",
+   "qe": "Sales 200,000 SAR and gross profit 25%. Cost of goods sold:",
+   "oe": [
+    "50,000",
+    "150,000",
+    "160,000",
+    "175,000"
+   ],
+   "expe": "Gross profit = 200,000 × 25% = 50,000; cost = 200,000 − 50,000 = 150,000 SAR."
   },
   {
    "lvl": 2,
@@ -252,7 +412,15 @@
     "2,100 ريال"
    ],
    "a": 0,
-   "exp": "FIFO: 100 × 10 + 50 × 14 = 1,000 + 700 = 1,700 ريال."
+   "exp": "FIFO: 100 × 10 + 50 × 14 = 1,000 + 700 = 1,700 ريال.",
+   "qe": "Inventory: 100 units at 10 SAR, then a purchase of 100 units at 14 SAR; 150 units were sold. FIFO cost of goods sold:",
+   "oe": [
+    "1,700 SAR",
+    "1,800 SAR",
+    "1,500 SAR",
+    "2,100 SAR"
+   ],
+   "expe": "FIFO: 100 × 10 + 50 × 14 = 1,000 + 700 = 1,700 SAR."
   },
   {
    "lvl": 2,
@@ -264,7 +432,15 @@
     "1,700 ريال"
    ],
    "a": 0,
-   "exp": "يتبقى 50 وحدة من آخر شراء: 50 × 14 = 700 ريال (أحدث تكلفة)."
+   "exp": "يتبقى 50 وحدة من آخر شراء: 50 × 14 = 700 ريال (أحدث تكلفة).",
+   "qe": "With the same data, FIFO ending inventory cost:",
+   "oe": [
+    "700 SAR",
+    "500 SAR",
+    "600 SAR",
+    "1,700 SAR"
+   ],
+   "expe": "50 units remain from the latest purchase: 50 × 14 = 700 SAR (most recent cost)."
   },
   {
    "lvl": 2,
@@ -276,7 +452,15 @@
     "29,000 ريال ولا تخفيض"
    ],
    "a": 0,
-   "exp": "NRV = 33,000 − 4,000 = 29,000 < التكلفة 30,000، فيخفض المخزون بـ1,000 بقيد خسارة."
+   "exp": "NRV = 33,000 − 4,000 = 29,000 < التكلفة 30,000، فيخفض المخزون بـ1,000 بقيد خسارة.",
+   "qe": "Inventory costing 30,000 SAR, expected selling price 33,000, selling costs 4,000. NRV and the treatment:",
+   "oe": [
+    "29,000 SAR, write inventory down by 1,000",
+    "33,000 SAR, no write-down",
+    "30,000 SAR, no write-down",
+    "29,000 SAR, no write-down"
+   ],
+   "expe": "NRV = 33,000 − 4,000 = 29,000 < cost of 30,000, so inventory is written down by 1,000 with a loss entry."
   },
   {
    "lvl": 2,
@@ -288,7 +472,15 @@
     "118,000 ريال"
    ],
    "a": 0,
-   "exp": "المتاحة للبيع 100,000 − آخر المدة 18,000 = 82,000 ريال."
+   "exp": "المتاحة للبيع 100,000 − آخر المدة 18,000 = 82,000 ريال.",
+   "qe": "Opening inventory 15,000 SAR, net purchases 85,000, closing inventory 18,000 (periodic). Cost of goods sold:",
+   "oe": [
+    "82,000 SAR",
+    "100,000 SAR",
+    "88,000 SAR",
+    "118,000 SAR"
+   ],
+   "expe": "Goods available for sale 100,000 − closing 18,000 = 82,000 SAR."
   },
   {
    "lvl": 2,
@@ -300,7 +492,15 @@
     "التعريف المحدد"
    ],
    "a": 0,
-   "exp": "IFRS تحظر LIFO لتشويهها قيمة المخزون في فترات التضخم؛ المسموح FIFO والمتوسط المرجح والتعريف المحدد."
+   "exp": "IFRS تحظر LIFO لتشويهها قيمة المخزون في فترات التضخم؛ المسموح FIFO والمتوسط المرجح والتعريف المحدد.",
+   "qe": "Under IFRS and Saudi standards, the inventory valuation method that is NOT permitted:",
+   "oe": [
+    "Last-in, first-out (LIFO)",
+    "First-in, first-out (FIFO)",
+    "Weighted average",
+    "Specific identification"
+   ],
+   "expe": "IFRS prohibits LIFO because it distorts inventory value in inflationary periods; FIFO, weighted average and specific identification are allowed."
   },
   {
    "lvl": 2,
@@ -312,7 +512,15 @@
     "البيع بالأجل فقط"
    ],
    "a": 0,
-   "exp": "في الجرد المستمر يعاد حساب متوسط التكلفة بعد كل عملية شراء، وهو ما يسمى المتوسط المتحرك."
+   "exp": "في الجرد المستمر يعاد حساب متوسط التكلفة بعد كل عملية شراء، وهو ما يسمى المتوسط المتحرك.",
+   "qe": "The moving-average unit-cost method is usually used with:",
+   "oe": [
+    "Perpetual inventory",
+    "Periodic inventory",
+    "Annual counts only",
+    "Credit sales only"
+   ],
+   "expe": "Under perpetual inventory, the average cost is recomputed after every purchase; this is the moving average."
   },
   {
    "lvl": 3,
@@ -324,7 +532,15 @@
     "أقل بـ16,000"
    ],
    "a": 0,
-   "exp": "مخزون أول مبالغ فيه يرفع تكلفة البضاعة المباعة فينخفض الربح بنفس المقدار."
+   "exp": "مخزون أول مبالغ فيه يرفع تكلفة البضاعة المباعة فينخفض الربح بنفس المقدار.",
+   "qe": "If opening inventory is overstated by 8,000 SAR, the period's net income is:",
+   "oe": [
+    "Lower than true by 8,000",
+    "Higher than true by 8,000",
+    "Unaffected",
+    "Lower by 16,000"
+   ],
+   "expe": "Overstated opening inventory raises cost of goods sold, so profit falls by the same amount."
   },
   {
    "lvl": 2,
@@ -336,7 +552,15 @@
     "يرحل للفترة التالية"
    ],
    "a": 0,
-   "exp": "الفاقد غير الطبيعي لا يدخل تكلفة الإنتاج ويعالج خسارة مستقلة في قائمة الدخل."
+   "exp": "الفاقد غير الطبيعي لا يدخل تكلفة الإنتاج ويعالج خسارة مستقلة في قائمة الدخل.",
+   "qe": "An abnormal inventory loss of 20,000 SAR from a fire is treated as:",
+   "oe": [
+    "A loss in the period's income statement",
+    "Part of cost of goods sold",
+    "A deduction from purchases",
+    "Carried to the next period"
+   ],
+   "expe": "Abnormal loss is not part of production cost; it is treated as a separate loss in the income statement."
   },
   {
    "lvl": 2,
@@ -348,7 +572,15 @@
     "سعر الشراء بعد الخصم التجاري"
    ],
    "a": 0,
-   "exp": "تكلفة المخزون تشمل الشراء والرسوم والنقل حتى المخزن، أما مصاريف البيع فمصروف فترة."
+   "exp": "تكلفة المخزون تشمل الشراء والرسوم والنقل حتى المخزن، أما مصاريف البيع فمصروف فترة.",
+   "qe": "Which of the following is NOT included in the cost of purchased inventory?",
+   "oe": [
+    "Selling and marketing expenses",
+    "Freight of purchases to the warehouse",
+    "Customs and import duties",
+    "Purchase price after trade discount"
+   ],
+   "expe": "Inventory cost includes purchase, duties and freight to the warehouse; selling expenses are period costs."
   },
   {
    "lvl": 2,
@@ -360,7 +592,15 @@
     "210,000 ريال"
    ],
    "a": 0,
-   "exp": "مجمل الربح = 300,000 × 40% = 120,000؛ التكلفة = 300,000 − 120,000 = 180,000 ريال."
+   "exp": "مجمل الربح = 300,000 × 40% = 120,000؛ التكلفة = 300,000 − 120,000 = 180,000 ريال.",
+   "qe": "Sales 300,000 SAR with a gross-profit ratio of 40% of sales. Cost of goods sold:",
+   "oe": [
+    "180,000 SAR",
+    "120,000 SAR",
+    "200,000 SAR",
+    "210,000 SAR"
+   ],
+   "expe": "Gross profit = 300,000 × 40% = 120,000; cost = 300,000 − 120,000 = 180,000 SAR."
   }
  ]
 }

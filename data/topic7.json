@@ -12,7 +12,15 @@
     "الاقتراض"
    ],
    "a": 1,
-   "exp": "البيع الآجل ينشئ حقًا للمنشأة على العميل يسجل أصلًا متداولًا."
+   "exp": "البيع الآجل ينشئ حقًا للمنشأة على العميل يسجل أصلًا متداولًا.",
+   "qe": "Accounts receivable (customers) arise from:",
+   "oe": [
+    "Cash sales",
+    "Credit sales",
+    "Credit purchases",
+    "Borrowing"
+   ],
+   "expe": "A credit sale creates a right of the entity against the customer, recorded as a current asset."
   },
   {
    "lvl": 1,
@@ -24,7 +32,15 @@
     "القروض البنكية"
    ],
    "a": 1,
-   "exp": "تقدير لما قد لا يحصل من أرصدة العملاء، عملًا بمبدأ الحيطة."
+   "exp": "تقدير لما قد لا يحصل من أرصدة العملاء، عملًا بمبدأ الحيطة.",
+   "qe": "Doubtful debts are:",
+   "oe": [
+    "Collected debts",
+    "Debts of which part is expected to be uncollectible",
+    "Suppliers' debts",
+    "Bank loans"
+   ],
+   "expe": "An estimate of what may not be collected from customer balances, applying prudence."
   },
   {
    "lvl": 1,
@@ -36,7 +52,15 @@
     "إيرادًا"
    ],
    "a": 2,
-   "exp": "المخصص حساب مقيم للذمم يطرح منها لتظهر بصافي القيمة المتوقع تحصيلها."
+   "exp": "المخصص حساب مقيم للذمم يطرح منها لتظهر بصافي القيمة المتوقع تحصيلها.",
+   "qe": "The allowance for doubtful debts is classified as:",
+   "oe": [
+    "An asset",
+    "A liability",
+    "A contra account deducted from accounts receivable",
+    "Revenue"
+   ],
+   "expe": "The allowance is a valuation account deducted from receivables so they appear at the net amount expected to be collected."
   },
   {
    "lvl": 1,
@@ -48,7 +72,15 @@
     "مدين مصروف / دائن ذمم مدينة"
    ],
    "a": 1,
-   "exp": "تحمل الفترة بالمصروف مدينًا ويكون المخصص دائنًا."
+   "exp": "تحمل الفترة بالمصروف مدينًا ويكون المخصص دائنًا.",
+   "qe": "The entry to create an allowance for doubtful debts:",
+   "oe": [
+    "Debit the Allowance / Credit Expense",
+    "Debit Doubtful Debts Expense / Credit Allowance for Doubtful Debts",
+    "Debit Accounts Receivable / Credit the Allowance",
+    "Debit Expense / Credit Accounts Receivable"
+   ],
+   "expe": "The period is charged with the expense (debit) and the allowance is credited."
   },
   {
    "lvl": 1,
@@ -60,7 +92,15 @@
     "لا تستخدم"
    ],
    "a": 1,
-   "exp": "في المباشرة لا مخصص؛ يعدم الدين المؤكد التعثر مباشرة كمصروف."
+   "exp": "في المباشرة لا مخصص؛ يعدم الدين المؤكد التعثر مباشرة كمصروف.",
+   "qe": "The direct write-off method:",
+   "oe": [
+    "Uses an allowance",
+    "Writes the debt off as an expense when it is confirmed uncollectible",
+    "Reduces sales",
+    "Is not used"
+   ],
+   "expe": "Under the direct method there is no allowance; the confirmed bad debt is written off directly as an expense."
   },
   {
    "lvl": 1,
@@ -72,7 +112,15 @@
     "مدين نقدية / دائن ذمم مدينة"
    ],
    "a": 1,
-   "exp": "يصفى الدين المعسول ضد المخصص القائم دون مصروف جديد، لأن الأثر حُمل سابقًا."
+   "exp": "يصفى الدين المعسول ضد المخصص القائم دون مصروف جديد، لأن الأثر حُمل سابقًا.",
+   "qe": "The entry to write off a confirmed bad debt when a sufficient allowance exists:",
+   "oe": [
+    "Debit Expense / Credit Accounts Receivable",
+    "Debit Allowance for Doubtful Debts / Credit Accounts Receivable",
+    "Debit Accounts Receivable / Credit the Allowance",
+    "Debit Cash / Credit Accounts Receivable"
+   ],
+   "expe": "The bad debt is settled against the existing allowance with no new expense, because the effect was charged earlier."
   },
   {
    "lvl": 1,
@@ -84,7 +132,15 @@
     "المخصص فقط"
    ],
    "a": 1,
-   "exp": "تعرض الذمم بصافيها بعد طرح المخصص، أي بالقيمة المتوقع تحصيلها."
+   "exp": "تعرض الذمم بصافيها بعد طرح المخصص، أي بالقيمة المتوقع تحصيلها.",
+   "qe": "Net accounts receivable on the statement of financial position =",
+   "oe": [
+    "Receivables + allowance",
+    "Accounts receivable − allowance for doubtful debts",
+    "Receivables − sales",
+    "The allowance only"
+   ],
+   "expe": "Receivables are shown net of the allowance, i.e. at the value expected to be collected."
   },
   {
    "lvl": 1,
@@ -96,7 +152,15 @@
     "خصم مسموح به"
    ],
    "a": 0,
-   "exp": "يسترد الدين بقيد عكس الإعدام ثم إثبات التحصيل، ويظهر كإيراد ديون معادة."
+   "exp": "يسترد الدين بقيد عكس الإعدام ثم إثبات التحصيل، ويظهر كإيراد ديون معادة.",
+   "qe": "Collecting a debt previously written off is called:",
+   "oe": [
+    "A recovered debt (bad-debts-recovered revenue)",
+    "Sales",
+    "Doubtful debts",
+    "Discount allowed"
+   ],
+   "expe": "The debt is reinstated by reversing the write-off, then the collection is recorded; it appears as recovered-debts revenue."
   },
   {
    "lvl": 2,
@@ -108,7 +172,15 @@
     "لا قيد"
    ],
    "a": 1,
-   "exp": "المطلوب 6,000 والقائم 4,000، فيكمل الفرق 2,000 كمصروف الفترة."
+   "exp": "المطلوب 6,000 والقائم 4,000، فيكمل الفرق 2,000 كمصروف الفترة.",
+   "qe": "Receivables are 100,000 SAR with an existing allowance of 4,000, and management set the allowance at 6%. The adjusting entry:",
+   "oe": [
+    "Expense of 6,000",
+    "Expense of 2,000",
+    "Expense of 10,000",
+    "No entry"
+   ],
+   "expe": "The required allowance is 6,000 and 4,000 already exists, so only the 2,000 difference is charged to the period."
   },
   {
    "lvl": 2,
@@ -120,7 +192,15 @@
     "تخفيضًا للمخزون"
    ],
    "a": 1,
-   "exp": "الخصم المسموح به مصروف يخصم من الإيرادات أو يظهر ضمن المصروفات."
+   "exp": "الخصم المسموح به مصروف يخصم من الإيرادات أو يظهر ضمن المصروفات.",
+   "qe": "A cash discount granted to a customer for early settlement is recorded as:",
+   "oe": [
+    "A reduction of purchases",
+    "An expense (discount allowed)",
+    "Revenue",
+    "A reduction of inventory"
+   ],
+   "expe": "Discount allowed is an expense deducted from revenues or shown among expenses."
   },
   {
    "lvl": 2,
@@ -132,7 +212,15 @@
     "8,000"
    ],
    "a": 0,
-   "exp": "80,000 × 5% = 4,000 ريال."
+   "exp": "80,000 × 5% = 4,000 ريال.",
+   "qe": "Credit sales of 80,000 SAR and the entity's experience is that 5% is uncollectible. Doubtful-debts expense (no existing allowance):",
+   "oe": [
+    "4,000",
+    "80,000",
+    "5,000",
+    "8,000"
+   ],
+   "expe": "80,000 × 5% = 4,000 SAR."
   },
   {
    "lvl": 2,
@@ -144,7 +232,15 @@
     "112,000"
    ],
    "a": 1,
-   "exp": "المخصص = 120,000 × 7% = 8,400؛ الصافي = 120,000 − 8,400 = 111,600 ريال."
+   "exp": "المخصص = 120,000 × 7% = 8,400؛ الصافي = 120,000 − 8,400 = 111,600 ريال.",
+   "qe": "Receivables of 120,000 SAR and the required allowance is 7%. The net receivables shown:",
+   "oe": [
+    "120,000",
+    "111,600",
+    "8,400",
+    "112,000"
+   ],
+   "expe": "Allowance = 120,000 × 7% = 8,400; net = 120,000 − 8,400 = 111,600 SAR."
   },
   {
    "lvl": 2,
@@ -156,7 +252,15 @@
     "ذمم مدينة / مبيعات"
    ],
    "a": 1,
-   "exp": "أولًا عكس الإعدام (ذمم مدينة / ديون معادة) ثم إثبات التحصيل (نقدية / ذمم مدينة)."
+   "exp": "أولًا عكس الإعدام (ذمم مدينة / ديون معادة) ثم إثبات التحصيل (نقدية / ذمم مدينة).",
+   "qe": "A customer's written-off debt of 3,000 SAR was reinstated and then collected in cash. The two entries:",
+   "oe": [
+    "One entry: Cash / Revenue",
+    "Reinstate the receivable, then Cash / Accounts Receivable",
+    "Expense / Cash",
+    "Accounts Receivable / Sales"
+   ],
+   "expe": "First reverse the write-off (receivable / recovered debts), then record the collection (cash / receivable)."
   },
   {
    "lvl": 2,
@@ -168,7 +272,15 @@
     "لا قيد أبدًا"
    ],
    "a": 1,
-   "exp": "يخفض المخصص للمطلوب ويقابل الفرق ردًا للمصروف أو إيرادًا."
+   "exp": "يخفض المخصص للمطلوب ويقابل الفرق ردًا للمصروف أو إيرادًا.",
+   "qe": "If the existing allowance exceeds the required one at period end, the adjusting entry:",
+   "oe": [
+    "An additional expense",
+    "Debit the Allowance / Credit Expense (or revenue) for the difference",
+    "Debit Receivables / Credit the Allowance",
+    "Never an entry"
+   ],
+   "expe": "The allowance is reduced to the required level and the difference is credited back to expense or revenue."
   },
   {
    "lvl": 2,
@@ -180,7 +292,15 @@
     "لا تحصيل لها"
    ],
    "a": 1,
-   "exp": "ورقة القبض سند مكتوب بمبلغ وأجل وربما فائدة، وهي أقوى إثباتًا من الذمم المفتوحة."
+   "exp": "ورقة القبض سند مكتوب بمبلغ وأجل وربما فائدة، وهي أقوى إثباتًا من الذمم المفتوحة.",
+   "qe": "Notes receivable differ from accounts receivable in that they are:",
+   "oe": [
+    "Not recorded",
+    "A formal written promise to pay, usually with interest",
+    "Bad debts",
+    "Not collectible"
+   ],
+   "expe": "A note receivable is a written instrument with an amount, a term and perhaps interest; it is stronger evidence than open receivables."
   },
   {
    "lvl": 3,
@@ -192,7 +312,15 @@
     "3,000"
    ],
    "a": 1,
-   "exp": "المطلوب 10,000 والقائم 3,000 دائن، فيحمل مصروف الفترة بـ7,000 فقط."
+   "exp": "المطلوب 10,000 والقائم 3,000 دائن، فيحمل مصروف الفترة بـ7,000 فقط.",
+   "qe": "Receivables 200,000, existing allowance 3,000 credit, period-end estimate: 5% doubtful. The period's expense:",
+   "oe": [
+    "10,000",
+    "7,000",
+    "13,000",
+    "3,000"
+   ],
+   "expe": "Required 10,000 and existing 3,000 credit, so the period is charged with only 7,000."
   },
   {
    "lvl": 3,
@@ -204,7 +332,15 @@
     "7,000"
    ],
    "a": 2,
-   "exp": "الوصول لـ10,000 دائنًا من رصيد مدين 2,000 يتطلب مصروفًا 12,000."
+   "exp": "الوصول لـ10,000 دائنًا من رصيد مدين 2,000 يتطلب مصروفًا 12,000.",
+   "qe": "Same data, but the existing allowance has a 2,000 DEBIT balance. The period's expense:",
+   "oe": [
+    "8,000",
+    "10,000",
+    "12,000",
+    "7,000"
+   ],
+   "expe": "Reaching a 10,000 credit from a 2,000 debit balance requires an expense of 12,000."
   },
   {
    "lvl": 3,
@@ -216,7 +352,15 @@
     "المخزون"
    ],
    "a": 1,
-   "exp": "طريقة نسبة المبيعات تقابل مصروف الديون مع إيراد الفترة، بينما نسبة الذمم تركز على رصيد المخصص المطلوب."
+   "exp": "طريقة نسبة المبيعات تقابل مصروف الديون مع إيراد الفترة، بينما نسبة الذمم تركز على رصيد المخصص المطلوب.",
+   "qe": "Estimating doubtful debts as a percentage of credit sales (income-statement approach) focuses on:",
+   "oe": [
+    "The receivables balance",
+    "The period expense matching its revenue",
+    "Cash",
+    "Inventory"
+   ],
+   "expe": "The percentage-of-sales approach matches debt expense to the period's revenue, while the percentage-of-receivables approach focuses on the required allowance balance."
   },
   {
    "lvl": 3,
@@ -228,7 +372,15 @@
     "لا أثر"
    ],
    "a": 1,
-   "exp": "نقص المصروف يضخم الربح، ونقص المخصص يضخم صافي الذمم المعروض."
+   "exp": "نقص المصروف يضخم الربح، ونقص المخصص يضخم صافي الذمم المعروض.",
+   "qe": "Neglecting to form a sufficient allowance leads to:",
+   "oe": [
+    "Understated assets",
+    "Overstated net receivables and net income",
+    "Overstated liabilities",
+    "No effect"
+   ],
+   "expe": "Understated expense inflates profit, and an understated allowance inflates the net receivables shown."
   },
   {
    "lvl": 3,
@@ -240,7 +392,15 @@
     "100"
    ],
    "a": 1,
-   "exp": "10,000 × 12% × 3/12 = 300 ريال."
+   "exp": "10,000 × 12% × 3/12 = 300 ريال.",
+   "qe": "Interest on a 10,000 SAR note receivable at 12% for 3 months:",
+   "oe": [
+    "1,200",
+    "300",
+    "400",
+    "100"
+   ],
+   "expe": "10,000 × 12% × 3/12 = 300 SAR."
   },
   {
    "lvl": 2,
@@ -252,7 +412,15 @@
     "3,000 ريال"
    ],
    "a": 0,
-   "exp": "المطلوب 10,000 والقائم 3,000، فيكوَّن الفرق فقط: 7,000 ريال."
+   "exp": "المطلوب 10,000 والقائم 3,000، فيكوَّن الفرق فقط: 7,000 ريال.",
+   "qe": "Receivables 250,000 SAR, required allowance 4%, existing allowance balance 3,000 credit. The period's doubtful-debts expense:",
+   "oe": [
+    "7,000 SAR",
+    "10,000 SAR",
+    "13,000 SAR",
+    "3,000 SAR"
+   ],
+   "expe": "Required 10,000 and existing 3,000, so only the difference is formed: 7,000 SAR."
   },
   {
    "lvl": 2,
@@ -264,7 +432,15 @@
     "6,000 ريال"
    ],
    "a": 0,
-   "exp": "طريقة نسبة المبيعات تحسب المصروف مباشرة: 300,000 × 3% = 9,000، دون النظر لرصيد المخصص."
+   "exp": "طريقة نسبة المبيعات تحسب المصروف مباشرة: 300,000 × 3% = 9,000، دون النظر لرصيد المخصص.",
+   "qe": "Credit sales 300,000 SAR and doubtful debts estimated at 3% of credit sales (income-statement approach). The expense:",
+   "oe": [
+    "9,000 SAR regardless of the allowance balance",
+    "9,000 SAR minus the allowance balance",
+    "3,000 SAR",
+    "6,000 SAR"
+   ],
+   "expe": "The percentage-of-sales approach computes the expense directly: 300,000 × 3% = 9,000, regardless of the allowance balance."
   },
   {
    "lvl": 2,
@@ -276,7 +452,15 @@
     "1,500 ريال"
    ],
    "a": 0,
-   "exp": "20,000 × 10% × 6/12 = 1,000 ريال."
+   "exp": "20,000 × 10% × 6/12 = 1,000 ريال.",
+   "qe": "A 20,000 SAR note receivable at 10% annual interest for 6 months. Interest at maturity:",
+   "oe": [
+    "1,000 SAR",
+    "2,000 SAR",
+    "500 SAR",
+    "1,500 SAR"
+   ],
+   "expe": "20,000 × 10% × 6/12 = 1,000 SAR."
   },
   {
    "lvl": 2,
@@ -288,7 +472,15 @@
     "خصم مكتسب 200 ونقدية 10,000"
    ],
    "a": 0,
-   "exp": "يقفل دين العميل كاملًا، والنقدية بالمقبوض، والخصم المسموح مصروف مدين."
+   "exp": "يقفل دين العميل كاملًا، والنقدية بالمقبوض، والخصم المسموح مصروف مدين.",
+   "qe": "A customer owing 10,000 SAR settled early with a 2% cash discount. The entry records:",
+   "oe": [
+    "Cash 9,800 and Discount Allowed 200 against Customer 10,000",
+    "Cash 10,000 against Customer 10,000",
+    "Cash 9,800 against Customer 9,800",
+    "Discount Received 200 and Cash 10,000"
+   ],
+   "expe": "The customer's debt is closed in full, cash is recorded at what was received, and discount allowed is a debit expense."
   },
   {
    "lvl": 2,
@@ -300,7 +492,15 @@
     "450 ريال"
    ],
    "a": 0,
-   "exp": "30,000 × 9% × 4/12 = 900 ريال."
+   "exp": "30,000 × 9% × 4/12 = 900 ريال.",
+   "qe": "A 30,000 SAR note receivable at 9% per year for 4 months. Its interest:",
+   "oe": [
+    "900 SAR",
+    "2,700 SAR",
+    "1,200 SAR",
+    "450 SAR"
+   ],
+   "expe": "30,000 × 9% × 4/12 = 900 SAR."
   },
   {
    "lvl": 2,
@@ -312,7 +512,15 @@
     "9,000 ريال"
    ],
    "a": 0,
-   "exp": "صافي الذمم = إجمالي الذمم − المخصص = 180,000 − 9,000 = 171,000 ريال."
+   "exp": "صافي الذمم = إجمالي الذمم − المخصص = 180,000 − 9,000 = 171,000 ريال.",
+   "qe": "Receivables 180,000 SAR and allowance for doubtful debts 9,000. Net receivables on the statement of financial position:",
+   "oe": [
+    "171,000 SAR",
+    "189,000 SAR",
+    "180,000 SAR",
+    "9,000 SAR"
+   ],
+   "expe": "Net receivables = gross receivables − allowance = 180,000 − 9,000 = 171,000 SAR."
   },
   {
    "lvl": 2,
@@ -324,7 +532,15 @@
     "تعدم الديون فور تأخرها يومًا واحدًا"
    ],
    "a": 0,
-   "exp": "كلما طال تأخر الدين زادت نسبة الشك، فتطبق نسب تصاعدية على فئات الأعمار وهي أدق من النسبة الموحدة."
+   "exp": "كلما طال تأخر الدين زادت نسبة الشك، فتطبق نسب تصاعدية على فئات الأعمار وهي أدق من النسبة الموحدة.",
+   "qe": "The aging-of-receivables method for estimating doubtful debts:",
+   "oe": [
+    "Classifies receivables by how overdue they are, with different percentages per bracket",
+    "Applies one percentage to all receivables",
+    "Deducts a percentage of credit sales",
+    "Writes debts off one day after they are overdue"
+   ],
+   "expe": "The longer a debt is overdue, the higher the doubt percentage, so rising rates are applied to age brackets; it is more accurate than a single rate."
   },
   {
    "lvl": 2,
@@ -336,7 +552,15 @@
     "عند تشكيل المخصص"
    ],
    "a": 0,
-   "exp": "الطريقة المباشرة لا تعترف بمصروف إلا عند التأكد الفعلي من التعثر، بخلاف المخصص التقديري."
+   "exp": "الطريقة المباشرة لا تعترف بمصروف إلا عند التأكد الفعلي من التعثر، بخلاف المخصص التقديري.",
+   "qe": "Under the direct method, a debt is written off:",
+   "oe": [
+    "Only when its default is confirmed",
+    "At the end of each period at an estimated percentage",
+    "Immediately when goods are sold",
+    "When the allowance is formed"
+   ],
+   "expe": "The direct method recognizes no expense until default is actually confirmed, unlike the estimated allowance."
   },
   {
    "lvl": 3,
@@ -348,7 +572,15 @@
     "5,000 ريال"
    ],
    "a": 0,
-   "exp": "المطلوب 150,000 × 6% = 9,000؛ القائم 5,000؛ المصروف = 9,000 − 5,000 = 4,000 ريال."
+   "exp": "المطلوب 150,000 × 6% = 9,000؛ القائم 5,000؛ المصروف = 9,000 − 5,000 = 4,000 ريال.",
+   "qe": "Receivables 150,000 SAR, existing allowance 5,000 credit, and management set a 6% allowance. The period's expense:",
+   "oe": [
+    "4,000 SAR",
+    "9,000 SAR",
+    "14,000 SAR",
+    "5,000 SAR"
+   ],
+   "expe": "Required 150,000 × 6% = 9,000; existing 5,000; expense = 9,000 − 5,000 = 4,000 SAR."
   },
   {
    "lvl": 2,
@@ -360,7 +592,15 @@
     "إيداعها كضمان فقط دون نقد"
    ],
    "a": 0,
-   "exp": "التخصيم بيع الورقة للبنك بقيمتها ناقص فائدة عن المدة المتبقية، ويحصل المخصوم النقد فورًا."
+   "exp": "التخصيم بيع الورقة للبنك بقيمتها ناقص فائدة عن المدة المتبقية، ويحصل المخصوم النقد فورًا.",
+   "qe": "Discounting a note receivable at the bank before maturity means:",
+   "oe": [
+    "Collecting its value minus the discounting interest",
+    "Cancelling the note permanently",
+    "Transferring it to the debtor directly",
+    "Depositing it as collateral only, with no cash"
+   ],
+   "expe": "Discounting sells the note to the bank at its value less interest for the remaining term, and the discounter receives cash immediately."
   }
  ]
 }
