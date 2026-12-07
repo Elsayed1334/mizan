@@ -1,4 +1,4 @@
-const CACHE='mizan-v3';
+const CACHE='mizan-v4';
 const SHELL=[
   './','./index.html','./style.css?v=3','./app.js?v=3','./manifest.json',
   './img/icon-192.png','./img/icon-512.png',
