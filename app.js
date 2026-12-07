@@ -364,6 +364,16 @@ function applyLang(l){
    resRetry:T('إعادة','Retry'),
    resReview:T('مراجعة الأخطاء','Review mistakes'),
    resHome:T('الرئيسية','Home'),
+   cmT:T('مجتمع المحاسبين','Accountants Community'),
+   cmS:T('شات وأسئلة ولوحة وظائف','Chat, Q&A and a jobs board'),
+   crsT2:T('دورات مجانية','Free Courses'),
+   crsS:T('كورسات محققة بروابط مباشرة','Verified courses with direct links'),
+   carT2:T('كيف تحصل على وظيفة','How to Land a Job'),
+   carS:T('خطوات عملية للمحاسب','Practical steps for accountants'),
+   cmNote:T('اسألوا وتبادلوا الخبرة. لا تكتب بيانات شخصية أو أرقام حسابات أو أسرار عملاء.','Ask and share experience. Do not post personal data, account numbers, or client secrets.'),
+   cmGateLbl:T('اكتب اسمًا مستعارًا يظهر للمحاسبين','Pick a display name for the community'),
+   cmEnter:T('دخول المجتمع','Enter the community'),
+   crsNote:T('كورسات حقيقية مجانية من منصات موثوقة — تأكدنا من الروابط. التسجيل من موقع المنصة نفسها.','Real free courses from trusted platforms — links verified. Enroll on the platform site.'),
   };
   const set=(id,v)=>{const e=$(id);if(e)e.textContent=v};
   set('#brandSub',S.brandSub);set('#mockTitle',S.mockTitle);set('#mockDesc',S.mockDesc);set('#mockBtn',S.mockBtn);
@@ -373,6 +383,12 @@ function applyLang(l){
   set('#topicsH',S.topicsH);
   set('#notesBack',S.backHome);set('#noteBack',S.backTopics);set('#lvlBack',S.backTopics);set('#dictBack',S.backHome);set('#supBack',S.backHome);
   set('#notesTitle',S.notesT);set('#dictTitle',S.dictT);set('#supTitle',S.supT);
+  set('#goCommunity .ht-t',S.cmT);set('#goCommunity .ht-s',S.cmS);
+  set('#goCourses .ht-t',S.crsT2);set('#goCourses .ht-s',S.crsS);
+  set('#goCareer .ht-t',S.carT2);set('#goCareer .ht-s',S.carS);
+  set('#cmTitle',S.cmT);set('#cmBack',S.backHome);set('#cmNote',S.cmNote);set('#cmGateLbl',S.cmGateLbl);set('#cmEnter',S.cmEnter);
+  set('#crsTitle',S.crsT2);set('#crsBack',S.backHome);set('#crsNote',S.crsNote);
+  set('#carTitle',S.carT2);set('#carBack',S.backHome);
   set('#tabLesson',S.tabLesson);set('#tabSummary',S.tabSummary);set('#noteQuizBtn',S.noteQuiz);
   const ds=$('#dictSearch');if(ds)ds.placeholder=S.dictSearchPh;
   set('#authSub',S.authSub);set('#authGuest',S.authGuest);set('#authOr',S.authOr);set('#authFieldLbl',S.authField);set('#authSend',S.authSend);
@@ -396,3 +412,167 @@ $('#langBtn').onclick=()=>{
   else show('auth');
 })();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+
+/* ---------- مجتمع المحاسبين: شات + أسئلة + وظائف ---------- */
+const FBCFG={apiKey:"AIzaSyA92jahQCCt0aYGVnBqTK4zMhDCWpkzn8g",authDomain:"rafiq-fa6cd.firebaseapp.com",projectId:"rafiq-fa6cd",storageBucket:"rafiq-fa6cd.firebasestorage.app",messagingSenderId:"973586871018",appId:"1:973586871018:web:20c697561cfe01e788dd93"};
+let mdb=null,mauth=null,mReady=false,unMC=null,unMQ=null,unMJ=null,unMQD=null,mQaCur=null,mJf='all';
+const mEsc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function mInit(){
+  if(mReady)return true;
+  if(typeof firebase==='undefined')return false;
+  try{firebase.initializeApp(FBCFG);mauth=firebase.auth();mdb=firebase.firestore();mReady=true;return true;}catch(e){return false;}
+}
+function cmNameGet(){return LS('mz_cm_name')}
+function mTime(ts){if(!ts)return '';const d=new Date(ts);return num(d.getDate()+'/'+(d.getMonth()+1)+' '+d.getHours()+':'+String(d.getMinutes()).padStart(2,'0'))}
+$('#goCommunity').onclick=()=>{show('community');cmOpen()};
+$('#cmBack').onclick=()=>show('home');
+function cmOpen(){
+  const n=cmNameGet();
+  if(n)enterCm(n);else{$('#cmGate').style.display='';$('#cmMain').style.display='none';}
+}
+$('#cmEnter').onclick=async()=>{
+  const n=$('#cmName').value.trim().slice(0,30);
+  if(!n){$('#cmGateErr').textContent='اكتب الاسم أولًا';return}
+  $('#cmGateErr').textContent='';
+  if(!mInit()){$('#cmGateErr').textContent='المجتمع يحتاج اتصالًا بالإنترنت.';return}
+  try{await mauth.signInAnonymously();LS('mz_cm_name',n);enterCm(n);}catch(e){$('#cmGateErr').textContent='تعذر الدخول، حاول مرة أخرى.';}
+};
+$('#cmOut').onclick=()=>{localStorage.removeItem('mz_cm_name');cmOpen()};
+async function enterCm(n){
+  if(!mInit()){$('#cmGateErr').textContent='المجتمع يحتاج اتصالًا بالإنترنت.';return}
+  if(!mauth.currentUser){try{await mauth.signInAnonymously()}catch(e){$('#cmGateErr').textContent='تعذر الدخول، حاول مرة أخرى.';return}}
+  $('#cmGate').style.display='none';$('#cmMain').style.display='';
+  $('#cmWho').textContent='أنت: '+n;
+  startChat();startQa();startJobs();
+}
+$$('[data-mtab]').forEach(b=>b.onclick=()=>{
+  $$('[data-mtab]').forEach(x=>x.classList.toggle('active',x===b));
+  $('#mTabChat').style.display=b.dataset.mtab==='chat'?'':'none';
+  $('#mTabQA').style.display=b.dataset.mtab==='qa'?'':'none';
+  $('#mTabJobs').style.display=b.dataset.mtab==='jobs'?'':'none';
+});
+$$('[data-mjf]').forEach(b=>b.onclick=()=>{
+  $$('[data-mjf]').forEach(x=>x.classList.toggle('active',x===b));
+  mJf=b.dataset.mjf;if(unMJ)startJobs();
+});
+function startChat(){
+  if(unMC)unMC();
+  unMC=mdb.collection('mz_chat').orderBy('ts','desc').limit(60).onSnapshot(s=>{
+    const rows=[];s.forEach(d=>rows.push([d.id,d.data()]));rows.reverse();
+    $('#mChatList').innerHTML=rows.length?rows.map(([id,m])=>'<div class="msg"><b>'+mEsc(m.name)+'</b> <span class="muted" style="font-size:.78em;margin:0">'+mTime(m.ts)+'</span><div>'+mEsc(m.text)+'</div></div>').join(''):'<p class="muted" style="margin:0">لا رسائل بعد — ابدأ الحديث.</p>';
+    $('#mChatList').scrollTop=$('#mChatList').scrollHeight;
+  },()=>{$('#mChatList').innerHTML='<p class="muted" style="margin:0">تعذر التحميل.</p>';});
+}
+$('#mChatSend').onclick=async()=>{
+  const t=$('#mChatText').value.trim().slice(0,500);if(!t)return;
+  const u=mauth.currentUser;if(!u)return;
+  $('#mChatText').value='';
+  try{await mdb.collection('mz_chat').add({name:cmNameGet(),text:t,ts:Date.now(),uid:u.uid});}catch(e){}
+};
+function startQa(){
+  if(unMQ)unMQ();
+  unMQ=mdb.collection('mz_qna').orderBy('ts','desc').limit(50).onSnapshot(s=>{
+    const rows=[];s.forEach(d=>rows.push([d.id,d.data()]));
+    $('#mQaList').innerHTML=rows.length?rows.map(([id,q])=>'<div class="card mqa-item" data-q="'+id+'" style="padding:10px;margin:6px 0;cursor:pointer"><div>'+mEsc(q.text)+'</div><div class="muted" style="font-size:.78em;margin:4px 0 0">'+mEsc(q.name)+' · '+mTime(q.ts)+' · '+num(q.ac||0)+' رد</div></div>').join(''):'<p class="muted">لا أسئلة بعد — انشر أول سؤال.</p>';
+    $$('#mQaList .mqa-item').forEach(el=>el.onclick=()=>qaOpen(el.dataset.q));
+  },()=>{$('#mQaList').innerHTML='<p class="muted">تعذر التحميل.</p>';});
+}
+$('#mQaAsk').onclick=async()=>{
+  const t=$('#mQaText').value.trim().slice(0,600);if(!t)return;
+  const u=mauth.currentUser;if(!u)return;
+  $('#mQaText').value='';
+  try{await mdb.collection('mz_qna').add({name:cmNameGet(),text:t,ts:Date.now(),uid:u.uid,ac:0});}catch(e){}
+};
+function qaOpen(id){
+  mQaCur=id;
+  $('#mQaMain').style.display='none';$('#mQaDetail').style.display='';
+  renderQaDetail();
+}
+$('#mQaBack').onclick=()=>{$('#mQaDetail').style.display='none';$('#mQaMain').style.display='';mQaCur=null;if(unMQD){unMQD();unMQD=null;}};
+async function renderQaDetail(){
+  if(unMQD){unMQD();unMQD=null;}
+  try{
+    const d=await mdb.collection('mz_qna').doc(mQaCur).get();
+    if(!d.exists){$('#mQaBody').innerHTML='<p class="muted">السؤال غير موجود.</p>';return;}
+    const q=d.data();
+    $('#mQaBody').innerHTML='<div class="card" style="padding:10px;margin-bottom:8px"><div>'+mEsc(q.text)+'</div><div class="muted" style="font-size:.78em;margin:4px 0 0">'+mEsc(q.name)+' · '+mTime(q.ts)+'</div></div><div id="mQaAnsList"></div>';
+    const box=$('#mQaAnsList');
+    unMQD=mdb.collection('mz_qna').doc(mQaCur).collection('answers').orderBy('ts','asc').limit(50).onSnapshot(s=>{
+      const rows=[];s.forEach(x=>rows.push(x.data()));
+      box.innerHTML=rows.length?rows.map(a=>'<div class="card" style="padding:10px;margin:6px 0"><div>'+mEsc(a.text)+'</div><div class="muted" style="font-size:.78em;margin:4px 0 0">'+mEsc(a.name)+' · '+mTime(a.ts)+'</div></div>').join(''):'<p class="muted">لا ردود بعد.</p>';
+    });
+  }catch(e){$('#mQaBody').innerHTML='<p class="muted">تعذر التحميل.</p>';}
+}
+$('#mQaAnsSend').onclick=async()=>{
+  const t=$('#mQaAnsText').value.trim().slice(0,600);if(!t||!mQaCur)return;
+  const u=mauth.currentUser;if(!u)return;
+  $('#mQaAnsText').value='';
+  try{
+    const ref=mdb.collection('mz_qna').doc(mQaCur);
+    const b=mdb.batch();
+    b.set(ref.collection('answers').doc(),{name:cmNameGet(),text:t,ts:Date.now(),uid:u.uid});
+    b.update(ref,{ac:firebase.firestore.FieldValue.increment(1)});
+    await b.commit();
+  }catch(e){}
+};
+function startJobs(){
+  if(unMJ)unMJ();
+  unMJ=mdb.collection('mz_jobs').orderBy('ts','desc').limit(60).onSnapshot(s=>{
+    const rows=[];s.forEach(d=>rows.push([d.id,d.data()]));
+    const flt=rows.filter(([id,j])=>mJf==='all'||j.kind===mJf);
+    $('#mJobList').innerHTML=flt.length?flt.map(([id,j])=>'<div class="card" style="padding:10px;margin:6px 0"><div style="display:flex;gap:8px;align-items:center;margin-bottom:4px"><span class="badge">'+(j.kind==='offer'?'عرض وظيفة':'طلب وظيفة')+'</span><b>'+mEsc(j.title)+'</b></div><div>'+mEsc(j.text)+'</div><div class="muted" style="font-size:.78em;margin:4px 0 0">'+mEsc(j.name)+(j.city?' · '+mEsc(j.city):'')+(j.contact?' · '+mEsc(j.contact):'')+' · '+mTime(j.ts)+'</div></div>').join(''):'<p class="muted">لا إعلانات بعد.</p>';
+  },()=>{$('#mJobList').innerHTML='<p class="muted">تعذر التحميل.</p>';});
+}
+$('#mJobAdd').onclick=async()=>{
+  const kind=$('#mJobKind').value==='seek'?'seek':'offer';
+  const title=$('#mJobTitle').value.trim().slice(0,60),city=$('#mJobCity').value.trim().slice(0,40),contact=$('#mJobContact').value.trim().slice(0,60),text=$('#mJobText').value.trim().slice(0,600);
+  if(!title||!text)return;
+  const u=mauth.currentUser;if(!u)return;
+  $('#mJobTitle').value='';$('#mJobCity').value='';$('#mJobContact').value='';$('#mJobText').value='';
+  try{await mdb.collection('mz_jobs').add({kind:kind,title:title,city:city,contact:contact,text:text,name:cmNameGet(),ts:Date.now(),uid:u.uid});}catch(e){}
+};
+
+/* ---------- دورات مجانية ---------- */
+const COURSES=[
+  {t:'المحاسبة والإدارة المالية (AFM101)',p:'إدراك',lang:'عربي',note:'مساق عربي كامل للمبتدئين من منصة إدراك',u:'https://courses.edraak.org/courses/course-v1:edraak+AFM101+T4_2019/course/'},
+  {t:'كورس محاسبة مالية (سلسلة فيديوهات)',p:'يوتيوب',lang:'عربي',note:'شرح عربي عملي من الأساسيات — ابدأ من الجزء الأول وأكمل السلسلة',u:'https://www.youtube.com/watch?v=A7M2AwuPdOI'},
+  {t:'Financial Accounting Fundamentals',p:'Coursera — University of Virginia (Darden)',lang:'English',note:'مجاني للمشاهدة (Audit)؛ الشهادة المدفوعة اختيارية',u:'https://www.coursera.org/learn/uva-darden-financial-accounting'},
+  {t:'Introduction to Bookkeeping',p:'edX — ACCA-X',lang:'English',note:'من ACCA العالمية؛ مجاني للمشاهدة (Audit)',u:'https://www.edx.org/learn/bookkeeping/acca-introduction-to-bookkeeping'},
+  {t:'Financial Accounting (BUS103)',p:'Saylor Academy',lang:'English',note:'مجاني بالكامل مع شهادة مجانية بعد اجتياز الامتحان',u:'https://learn.saylor.org/course/bus103'},
+  {t:'Accounting Fundamentals',p:'Corporate Finance Institute',lang:'English',note:'كورس مجاني من CFI مع شهادة إتمام',u:'https://corporatefinanceinstitute.com/course/learn-accounting-fundamentals-corporate-finance/'},
+  {t:'Accounting Courses',p:'Alison',lang:'English',note:'مجموعة كورسات مجانية في المحاسبة والقيود والقوائم',u:'https://alison.com/tag/accounting'},
+  {t:'AccountingCoach',p:'AccountingCoach',lang:'English',note:'شروحات وتمارين مجانية تغطي كل موضوعات المحاسبة',u:'https://www.accountingcoach.com/'},
+];
+$('#goCourses').onclick=()=>{show('courses');renderCourses()};
+$('#crsBack').onclick=()=>show('home');
+function renderCourses(){
+  $('#crsList').innerHTML=COURSES.map(c=>'<div class="card" style="padding:12px;margin:8px 0"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b>'+mEsc(c.t)+'</b><span class="badge">'+c.lang+'</span></div><div class="muted" style="margin:6px 0">'+mEsc(c.p)+' — '+mEsc(c.note)+'</div><a class="btn" href="'+c.u+'" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none;margin-top:2px">افتح الدورة ↗</a></div>').join('');
+}
+
+/* ---------- كيف تحصل على وظيفة ---------- */
+$('#goCareer').onclick=()=>{show('career');renderCareer()};
+$('#carBack').onclick=()=>show('home');
+function renderCareer(){
+  const sites=[['LinkedIn','https://www.linkedin.com/'],['Indeed','https://www.indeed.com/'],['Bayt (بيت.كوم)','https://www.bayt.com/'],['Wuzzuf (وظف)','https://wuzzuf.net/'],['Tanqeeb (تنقيب)','https://tanqeeb.com/']];
+  const sec=(t,body)=>'<div class="card" style="padding:12px;margin:8px 0"><div class="card-title" style="font-size:15px">'+t+'</div>'+(Array.isArray(body)?'<ul style="margin:4px 0;padding-right:18px">'+body.map(i=>'<li style="margin:5px 0">'+i+'</li>').join('')+'</ul>':body)+'</div>';
+  $('#carBody').innerHTML=
+    sec('١) جهّز سيرة ذاتية قوية',[
+      'صفحة واحدة تكفي في أول مشوارك، ورتّبها: بيانات التواصل، ملخص مهني، التعليم، الخبرات أو التدريب، المهارات، الشهادات.',
+      'اكتب إنجازات بأرقام: «أعددت إقرارات ضريبية لعشرين عميلًا» أقوى من «مسؤول عن الإقرارات».',
+      'احفظها PDF نظيفًا باسم واضح مثل: Name-Accountant-CV.pdf.'])
+   +sec('٢) شهادات ترفع فرصك',[
+      'CMA (المحاسب الإداري المعتمد): الأكثر طلبًا في مصر والخليج.',
+      'دبلومة IFRS من ACCA: ميزة قوية لوظائف القوائم والشركات المدرجة.',
+      'CPA: الأقوى لمن يستهدف الشركات الكبرى أو العمل بأمريكا.',
+      'ابدأ الآن مجانًا: قسم «دورات مجانية» هنا في التطبيق.'])
+   +sec('٣) فين تدور على وظائف',
+      '<div>'+sites.map(s=>'<a class="btn ghost" href="'+s[1]+'" target="_blank" rel="noopener" style="display:inline-block;margin:3px;text-decoration:none;padding:8px 12px">'+s[0]+' ↗</a>').join('')+'</div><p class="muted" style="margin:8px 0 0">فعّل تنبيهات الوظائف بكلمة «محاسب» ومدينتك، وقدّم كل يوم — الانتظام أهم من الكم في يوم واحد. وأعلن في لوحة «وظائف» بمجتمعنا أنك تبحث عن عمل.</p>')
+   +sec('٤) استعد للمقابلة',[
+      'راجع أساسياتك: القيود، التسويات، الإقرارات الضريبية، ومعايير IFRS الشائعة — اختبر نفسك هنا في ميزان قبل المقابلة.',
+      'تدرّب على إجابة «حدثني عن نفسك» في دقيقة واحدة بالعربي وبالإنجليزي.',
+      'اسأل في النهاية سؤالًا ذكيًا مثل: «ما نظام ERP المستخدم لديكم؟» — يترك انطباعًا احترافيًا.'])
+   +sec('٥) مهارات تفرق فعلًا',[
+      'Excel متقدم: XLOOKUP وPivot Tables وPower Query.',
+      'نظام ERP واحد على الأقل: SAP أو Oracle أو Odoo.',
+      'إنجليزية مهنية: معظم الإعلانات الجيدة تشترطها — ابدأ بمصطلحات «قاموس المحاسب» هنا في التطبيق.']);
+}

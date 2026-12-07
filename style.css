@@ -143,3 +143,11 @@ main{padding:14px;max-width:640px;margin:0 auto}
 .copy-btn.done{background:#d8f3e3;color:#1a7f4b}
 .sup-btns{display:flex;gap:8px;margin-top:14px}
 .sup-btns .btn{flex:1}
+
+/* المجتمع والدورات والوظائف */
+#view-community input,textarea,select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);font-family:inherit;font-size:1rem;resize:vertical}
+select{resize:none}
+.badge{display:inline-block;padding:2px 8px;border-radius:8px;border:1px solid var(--line);background:#f7fafc;color:var(--muted);font-size:.78rem;font-weight:700;white-space:nowrap}
+.msg{margin:8px 0;padding-bottom:8px;border-bottom:1px dashed var(--line)}
+.msg:last-child{border-bottom:none}
+#cmGate .field span{display:block;font-size:.85rem;color:var(--muted);margin-bottom:6px}
