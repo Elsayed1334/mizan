@@ -256,15 +256,16 @@ function viewCv(){
   document.getElementById('cvPrint').onclick=()=>window.print();
   const dl=(blob,name)=>{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
   const fname=()=>((readCv().name||'CV').replace(/[^\w\u0600-\u06ff]+/g,'_')||'CV');
-  document.getElementById('cvDocx').onclick=()=>{try{dl(new Blob([CVLIB.docx(readCv(),LANG==='ar')],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}),fname()+'.docx');document.getElementById('cvExpMsg').textContent=T('تم تنزيل ملف Word.','Word file downloaded.')}catch(e){document.getElementById('cvExpMsg').textContent=T('تعذّر إنشاء الملف.','Could not create the file.')}};
-  document.getElementById('cvTxt').onclick=()=>dl(new Blob([CVLIB.toText(readCv(),LANG==='ar')],{type:'text/plain;charset=utf-8'}),fname()+'.txt');
+  document.getElementById('cvDocx').onclick=()=>{try{dl(new Blob([CVLIB.docx(readCv(),cvLang(readCv())==='ar')],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}),fname()+'.docx');document.getElementById('cvExpMsg').textContent=T('تم تنزيل ملف Word.','Word file downloaded.')}catch(e){document.getElementById('cvExpMsg').textContent=T('تعذّر إنشاء الملف.','Could not create the file.')}};
+  document.getElementById('cvTxt').onclick=()=>dl(new Blob([CVLIB.toText(readCv(),cvLang(readCv())==='ar')],{type:'text/plain;charset=utf-8'}),fname()+'.txt');
   document.getElementById('cvCopy').onclick=()=>{
-    const t=CVLIB.toText(readCv(),LANG==='ar');
+    const t=CVLIB.toText(readCv(),cvLang(readCv())==='ar');
     (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{document.getElementById('cvCopy').textContent=T('تم النسخ ✓','Copied ✓')}).catch(()=>{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();document.getElementById('cvCopy').textContent=T('تم النسخ ✓','Copied ✓')});
   };
   renderCv();renderReport();
 }
 function fixBack(v){const b=document.querySelector('#view-'+v+' .reader-head .btn');if(b)b.onclick=()=>{buildHome();show('home')}}
+function cvLang(d){const s=[d.name,d.title,d.summary,d.exp].join(' ');const a=(s.match(/[\u0600-\u06ff]/g)||[]).length,l=(s.match(/[A-Za-z]/g)||[]).length;return a>l?'ar':'en'}
 function readCv(){const d={};CVF.forEach(f=>d[f[0]]=document.getElementById('cv_'+f[0]).value);return d}
 function renderReport(){
   const box=document.getElementById('cvReport');if(!box)return;
@@ -290,8 +291,8 @@ function renderCv(){
   const jobs=d.exp.split(/\n\s*\n/).filter(x=>x.trim()).map(b=>{const l=b.split('\n').filter(x=>x.trim());return '<div class="cv-job"><div class="cv-jt">'+esc(l[0])+'</div><ul>'+l.slice(1).map(x=>'<li>'+esc(x.replace(/^[\s•\-*·]+/,''))+'</li>').join('')+'</ul></div>'}).join('');
   const sk=d.skills.split(/[,،]/).map(x=>x.trim()).filter(Boolean);
   const skH=cvStyle==='side'?'<div>'+sk.map(x=>'<span class="cv-chip">'+esc(x)+'</span>').join('')+'</div>':'<p>'+sk.map(esc).join(' • ')+'</p>';
-  const contact='<div class="cv-contact">'+[d.phone,d.email,d.city].filter(Boolean).map(esc).join(' &nbsp;|&nbsp; ')+'</div>';
-  const ar=LANG==='ar';
+  const contact='<div class="cv-contact">'+[d.phone,d.email,d.city].filter(Boolean).map(x=>'<bdi>'+esc(x)+'</bdi>').join(' &nbsp;|&nbsp; ')+'</div>';
+  const ar=cvLang(d)==='ar';sh.setAttribute('dir',ar?'rtl':'ltr');
   const H=(a,e)=>'<h3>'+(ar?a:e)+'</h3>';
   const secs={
     sum:d.summary.trim()?H('نبذة مهنية','Professional Summary')+'<p>'+esc(d.summary)+'</p>':'',
