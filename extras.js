@@ -13,7 +13,7 @@ const TILES=[
  {id:'goTpl',ic:'📊',t:['قوالب إكسل','Excel templates'],s:['ميزانية · قيود يومية · كشف رواتب','Budget · journal · payroll'],v:'tpl'},
  {id:'goDaily',ic:'📅',t:['سؤال اليوم','Question of the day'],s:['سؤال محاسبي جديد كل يوم','A new accounting question daily'],v:'daily'},
  {id:'goQuick',ic:'⚡',t:['اختبارات سريعة','Quick quizzes'],s:['١٠ أسئلة: مبتدئ · متوسط · محترف','10 questions: beginner · intermediate · pro'],v:'quick'},
- {id:'goCv',ic:'📄',t:['قوالب سيرة ذاتية','CV templates'],s:['سيرة محاسب جاهزة للطباعة PDF','Accountant CV ready to print as PDF'],v:'cv'}
+ {id:'goCv',ic:'📄',t:['سيرة ذاتية ATS','ATS CV builder'],s:['حسّن سيرتك وصدّرها PDF وWord','Improve your CV, export PDF and Word'],v:'cv'}
 ];
 function mkTiles(){
   const grid=document.querySelector('.home-grid');if(!grid)return;
@@ -219,45 +219,86 @@ const CVS={
  senior:{ar:{name:'اسمك الكامل',title:'مدير مالي',phone:'05XXXXXXXX',email:'name@email.com',city:'جدة',summary:'مدير مالي بخبرة تزيد على ١٠ سنوات في الإشراف على الدورة المحاسبية الكاملة والموازنات والتدفقات النقدية والمراجعة والالتزام بمعايير IFRS ومتطلبات الزكاة والضريبة. قدت فرق محاسبة وحسّنت الرقابة الداخلية ودقة التقارير.',exp:'مدير مالي، شركة (اسم الشركة) — ٢٠٢٠ إلى الآن\nقيادة فريق من ٨ محاسبين وإعداد القوائم المالية وفق IFRS\nإعداد الموازنة السنوية ومتابعة الانحرافات شهريًا\nإدارة التدفقات النقدية والتسهيلات البنكية\nالتنسيق مع المراجع الخارجي وهيئة الزكاة والضريبة\n\nرئيس حسابات، شركة (اسم الشركة) — ٢٠١٥ إلى ٢٠٢٠\nإقفال الحسابات الشهري وتقليص زمن الإقفال من ١٠ إلى ٥ أيام',edu:'بكالوريوس المحاسبة — ٢٠١١\nماجستير إدارة أعمال (اختياري)',skills:'القوائم المالية IFRS، الموازنات، التدفقات النقدية، الرقابة الداخلية، الزكاة والضريبة، قيادة الفرق، تحليل مالي',certs:'(اذكر شهادتك: SOCPA / CMA / ACCA / CPA)',langs:'العربية: لغة الأم\nالإنجليزية: طلاقة'},
   en:{name:'Your Full Name',title:'Finance Manager',phone:'+966 5X XXX XXXX',email:'name@email.com',city:'Jeddah',summary:'Finance manager with 10+ years overseeing the full accounting cycle, budgets, cash flow, audit and compliance with IFRS and zakat/tax rules. Led accounting teams and improved internal controls and reporting accuracy.',exp:'Finance Manager, (Company name) — 2020 to present\nLed a team of 8 accountants; prepared IFRS financial statements\nBuilt the annual budget and tracked variances monthly\nManaged cash flow and bank facilities\nCoordinated with external auditors and ZATCA\n\nChief Accountant, (Company name) — 2015 to 2020\nMonthly close; cut close time from 10 to 5 days',edu:'B.Sc. in Accounting — 2011\nMBA (optional)',skills:'IFRS reporting, Budgeting, Cash flow, Internal control, Zakat and tax, Team leadership, Financial analysis',certs:'(Add your credential: SOCPA / CMA / ACCA / CPA)',langs:'Arabic: Native\nEnglish: Fluent'}}
 };
-let cvLevel='mid',cvStyle='classic',cvData=null;
-const CVF=[['name','الاسم','Name','input'],['title','المسمى الوظيفي','Job title','input'],['phone','الجوال','Phone','input'],['email','البريد','Email','input'],['city','المدينة','City','input'],['summary','نبذة مهنية','Summary','area'],['exp','الخبرات (سطر لكل نقطة، وسطر فارغ بين وظيفة وأخرى، وأول سطر في كل وظيفة هو العنوان)','Experience (one line per point, blank line between jobs, first line of each job is the heading)','area'],['edu','التعليم','Education','area'],['skills','المهارات (افصل بفاصلة)','Skills (comma separated)','input'],['certs','الدورات والشهادات','Courses and certificates','area'],['langs','اللغات','Languages','area']];
+let cvLevel='mid',cvStyle='ats',cvData=null,cvRole='apar',cvTimer=null;
+const CVF=[['name','الاسم','Name','input'],['title','المسمى الوظيفي','Job title','input'],['phone','الجوال','Phone','input'],['email','البريد','Email','input'],['city','المدينة','City','input'],['summary','نبذة مهنية','Summary','area'],['exp','الخبرات (أول سطر: المسمى، الشركة، المدة. بعده نقطة في كل سطر. سطر فارغ بين وظيفة وأخرى)','Experience (first line: title, company, dates; then one bullet per line; blank line between jobs)','area'],['edu','التعليم','Education','area'],['skills','المهارات (افصل بفاصلة)','Skills (comma separated)','area'],['certs','الدورات والشهادات','Courses & certificates','area'],['langs','اللغات','Languages','area']];
+const CVSTYLES=[['ats','كلاسيكي ATS','Classic ATS',1],['mod','عصري ATS','Modern ATS',1],['cmp','مضغوط ATS','Compact ATS',1],['exe','تنفيذي ATS','Executive ATS',1],['side','شريط جانبي (شكل فقط)','Sidebar (visual only)',0]];
+const CVROLES=[['apar','محاسب ذمم وحسابات عامة','General / AP-AR accountant'],['mgr','محاسب إداري / مدير مالي','Management accountant / finance manager'],['aud','مراجع','Auditor'],['zakat','زكاة وضريبة','Zakat & tax']];
 function viewCv(){
   cvData=Object.assign({},CVS[cvLevel][LANG]);
   const lv=[['fresh','خريج جديد','Fresh graduate'],['mid','محاسب بخبرة','Experienced accountant'],['senior','مدير مالي','Finance manager']];
-  const st=[['classic','كلاسيكي','Classic'],['side','شريط جانبي','Sidebar'],['clean','مبسّط','Minimal']];
-  const s=mkView('cv',head(T('قوالب سيرة ذاتية','CV templates'),'cvBack')+
-   '<p class="muted">'+T('اختر المستوى والتصميم، عدّل البيانات بنفسك، ثم اضغط طباعة واحفظ كـ PDF. بياناتك تبقى على جهازك ولا تُرسل لأي مكان.','Pick a level and design, edit the text, then press print and save as PDF. Your data stays on your device and is never uploaded.')+'</p>'+
-   '<div class="note-tabs" id="cvLv">'+lv.map(x=>'<button class="note-tab'+(x[0]===cvLevel?' active':'')+'" data-lv="'+x[0]+'">'+T(x[1],x[2])+'</button>').join('')+'</div>'+
-   '<div class="note-tabs" id="cvSt" style="margin-top:6px">'+st.map(x=>'<button class="note-tab'+(x[0]===cvStyle?' active':'')+'" data-st="'+x[0]+'">'+T(x[1],x[2])+'</button>').join('')+'</div>'+
-   '<div class="card cv-form" id="cvForm">'+CVF.map(f=>'<label class="cf"><span>'+T(f[1],f[2])+'</span>'+(f[3]==='area'?'<textarea id="cv_'+f[0]+'" rows="'+(f[0]==='exp'?7:3)+'">':'<input id="cv_'+f[0]+'" type="text" value="')+(f[3]==='area'?esc(cvData[f[0]])+'</textarea>':esc(cvData[f[0]])+'">')+'</label>').join('')+'</div>'+
-   '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px"><button class="btn" id="cvPrint">🖨 '+T('طباعة / حفظ PDF','Print / Save PDF')+'</button><button class="btn ghost" id="cvCopy">'+T('نسخ النص','Copy text')+'</button></div>'+
+  const s=mkView('cv',head(T('سيرتك الذاتية (ATS)','Your CV (ATS)'),'cvBack')+
+   '<p class="muted">'+T('اللصق أو الرفع أو القالب الجاهز: كلها على جهازك ولا تُرسل لأي مكان. التصاميم المعلّمة ATS بعمود واحد وعناوين قياسية بدون جداول أو صور، عشان أنظمة التوظيف تقرأها صح.','Paste, upload or start from a template: everything stays on your device. ATS designs are single column with standard headings, no tables or graphics, so hiring systems parse them correctly.')+'</p>'+
+   '<div class="card"><b>① '+T('عندك سيرة؟ حسّنها','Have a CV? Improve it')+'</b><p class="muted" style="margin:4px 0 8px">'+T('الصق نص سيرتك (أو ارفع ملف Word .docx أو نص .txt). لو سيرتك PDF افتحها وانسخ النص والصقه هنا. بنوزّعها على الأقسام ونقيّمها.','Paste your CV text (or upload a .docx or .txt). If yours is a PDF, copy its text and paste it. We split it into sections and score it.')+'</p>'+
+   '<textarea id="cvPaste" rows="6" style="width:100%" placeholder="'+T('الصق السيرة هنا…','Paste your CV here…')+'"></textarea>'+
+   '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center"><button class="btn" id="cvParse">'+T('نسّق وقيّم','Structure and score')+'</button><label class="btn ghost" style="cursor:pointer">'+T('رفع ملف','Upload file')+'<input type="file" id="cvFile" accept=".docx,.txt" style="display:none"></label><span class="muted" id="cvParseMsg"></span></div></div>'+
+   '<div class="note-tabs" id="cvLv" style="margin-top:10px">'+lv.map(x=>'<button class="note-tab'+(x[0]===cvLevel?' active':'')+'" data-lv="'+x[0]+'">'+T(x[1],x[2])+'</button>').join('')+'</div>'+
+   '<div class="note-tabs" id="cvSt" style="margin-top:6px">'+CVSTYLES.map(x=>'<button class="note-tab'+(x[0]===cvStyle?' active':'')+'" data-st="'+x[0]+'">'+T(x[1],x[2])+'</button>').join('')+'</div>'+
+   '<div class="card cv-form" id="cvForm"><b>② '+T('راجع بياناتك','Review your data')+'</b>'+CVF.map(f=>'<label class="cf"><span>'+T(f[1],f[2])+'</span>'+(f[3]==='area'?'<textarea id="cv_'+f[0]+'" rows="'+(f[0]==='exp'?8:3)+'">':'<input id="cv_'+f[0]+'" type="text" value="')+(f[3]==='area'?esc(cvData[f[0]])+'</textarea>':esc(cvData[f[0]])+'">')+'</label>').join('')+'</div>'+
+   '<div class="card" id="cvReport"></div>'+
+   '<div class="card"><b>③ '+T('حمّل سيرتك','Export')+'</b><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn" id="cvPrint">🖨 '+T('PDF (طباعة وحفظ)','PDF (print and save)')+'</button><button class="btn" id="cvDocx">📝 '+T('Word (.docx)','Word (.docx)')+'</button><button class="btn ghost" id="cvTxt">'+T('نص .txt','Plain .txt')+'</button><button class="btn ghost" id="cvCopy">'+T('نسخ النص','Copy text')+'</button></div><p class="muted" id="cvExpMsg" style="margin-top:6px"></p></div>'+
    '<div class="cv-wrap"><div id="cvSheet" class="cv-sheet cv-'+cvStyle+'" dir="'+(LANG==='ar'?'rtl':'ltr')+'"></div></div>');
   s.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{cvLevel=b.dataset.lv;viewCv();show('cv');fixBack('cv')});
   s.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{cvStyle=b.dataset.st;s.querySelectorAll('[data-st]').forEach(x=>x.classList.toggle('active',x===b));renderCv()});
-  CVF.forEach(f=>{document.getElementById('cv_'+f[0]).oninput=renderCv});
+  CVF.forEach(f=>{document.getElementById('cv_'+f[0]).oninput=()=>{renderCv();clearTimeout(cvTimer);cvTimer=setTimeout(renderReport,350)}});
+  const setForm=d=>CVF.forEach(f=>{document.getElementById('cv_'+f[0]).value=d[f[0]]||''});
+  const msg=document.getElementById('cvParseMsg');
+  const doParse=txt=>{
+    if(!txt.trim()){msg.textContent=T('الصق نص السيرة الأول.','Paste your CV text first.');return}
+    const d=CVLIB.parse(txt);setForm(d);renderCv();renderReport();
+    msg.textContent=d._headings?T('تم التوزيع على '+d._headings+' أقسام. راجع الحقول تحت.','Split into '+d._headings+' sections. Review the fields below.'):T('ما لقيتش عناوين أقسام واضحة (مثل الخبرات والتعليم)، فحطيت النص في الخبرات. وزّعه يدويًا.','No clear section headings found, so I put the text under Experience. Please split it by hand.');
+    document.getElementById('cvForm').scrollIntoView({behavior:'smooth'});
+  };
+  document.getElementById('cvParse').onclick=()=>doParse(document.getElementById('cvPaste').value);
+  document.getElementById('cvFile').onchange=async e=>{
+    const f=e.target.files[0];if(!f)return;
+    try{let t;if(/\.docx$/i.test(f.name))t=await CVLIB.readDocx(await f.arrayBuffer());else t=await f.text();document.getElementById('cvPaste').value=t;doParse(t)}catch(er){msg.textContent=T('تعذّر قراءة الملف. جرّب لصق النص.','Could not read the file. Try pasting the text.')}
+  };
   document.getElementById('cvPrint').onclick=()=>window.print();
+  const dl=(blob,name)=>{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
+  const fname=()=>((readCv().name||'CV').replace(/[^\w\u0600-\u06ff]+/g,'_')||'CV');
+  document.getElementById('cvDocx').onclick=()=>{try{dl(new Blob([CVLIB.docx(readCv(),LANG==='ar')],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}),fname()+'.docx');document.getElementById('cvExpMsg').textContent=T('تم تنزيل ملف Word.','Word file downloaded.')}catch(e){document.getElementById('cvExpMsg').textContent=T('تعذّر إنشاء الملف.','Could not create the file.')}};
+  document.getElementById('cvTxt').onclick=()=>dl(new Blob([CVLIB.toText(readCv(),LANG==='ar')],{type:'text/plain;charset=utf-8'}),fname()+'.txt');
   document.getElementById('cvCopy').onclick=()=>{
-    const d=readCv();const t=d.name+'\n'+d.title+'\n'+[d.phone,d.email,d.city].filter(Boolean).join(' | ')+'\n\n'+d.summary+'\n\n'+T('الخبرات','Experience')+'\n'+d.exp+'\n\n'+T('التعليم','Education')+'\n'+d.edu+'\n\n'+T('المهارات','Skills')+'\n'+d.skills+'\n\n'+T('الدورات','Courses')+'\n'+d.certs+'\n\n'+T('اللغات','Languages')+'\n'+d.langs;
+    const t=CVLIB.toText(readCv(),LANG==='ar');
     (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{document.getElementById('cvCopy').textContent=T('تم النسخ ✓','Copied ✓')}).catch(()=>{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();document.getElementById('cvCopy').textContent=T('تم النسخ ✓','Copied ✓')});
   };
-  renderCv();
+  renderCv();renderReport();
 }
 function fixBack(v){const b=document.querySelector('#view-'+v+' .reader-head .btn');if(b)b.onclick=()=>{buildHome();show('home')}}
 function readCv(){const d={};CVF.forEach(f=>d[f[0]]=document.getElementById('cv_'+f[0]).value);return d}
+function renderReport(){
+  const box=document.getElementById('cvReport');if(!box)return;
+  const d=readCv(),a=CVLIB.analyze(d,cvRole,T);
+  const col=a.score>=80?'#1f9d63':a.score>=60?'#d68a00':'#c0392b';
+  const ic={ok:'✅',mid:'⚠️',bad:'❌'};
+  const side=CVSTYLES.find(x=>x[0]===cvStyle);
+  box.innerHTML='<b>④ '+T('تقييم ATS واقتراحات التحسين','ATS score and improvement tips')+'</b>'+
+   '<div style="display:flex;align-items:center;gap:14px;margin:10px 0"><div style="min-width:74px;height:74px;border-radius:50%;border:6px solid '+col+';display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;color:'+col+'">'+num(a.score)+'</div><div class="muted">'+T('النتيجة من ١٠٠. اللي تحت ٧٠ محتاج شغل. هي تقدير مبني على قواعد عامة، مش ضمان قبول من نظام معين.','Score out of 100. Below 70 needs work. A rule-based estimate, not a guarantee for any specific system.')+'</div></div>'+
+   (side&&!side[3]?'<p class="cv-warn">⚠️ '+T('تصميم الشريط الجانبي للشكل فقط، وأنظمة ATS ممكن تقرأه بترتيب غلط. للتقديم الإلكتروني اختر تصميم ATS.','The sidebar layout is visual only; ATS may read it out of order. Use an ATS design for online applications.')+'</p>':'')+
+   '<label class="cf"><span>'+T('الوظيفة المستهدفة (للكلمات المفتاحية)','Target role (for keywords)')+'</span><select id="cvRole">'+CVROLES.map(r=>'<option value="'+r[0]+'"'+(r[0]===cvRole?' selected':'')+'>'+T(r[1],r[2])+'</option>').join('')+'</select></label>'+
+   '<div class="cv-checks">'+a.checks.map(c=>'<div class="cv-chk"><span>'+ic[c.st]+' '+c.title+'</span>'+(c.st!=='ok'?'<small>'+c.tip+'</small>':'')+'</div>').join('')+'</div>'+
+   (a.missing.length?'<p><b>'+T('كلمات مفتاحية ناقصة (ضيف اللي ينطبق عليك فقط):','Missing keywords (add only what truly applies):')+'</b><br>'+a.missing.map(k=>'<span class="cv-kw">'+esc(k)+'</span>').join(' ')+'</p>':'')+
+   (a.found.length?'<p class="muted"><b>'+T('موجود:','Found:')+'</b> '+a.found.map(esc).join('، ')+'</p>':'')+
+   (a.weak.length?'<p><b>'+T('نقاط تحتاج صياغة أقوى:','Bullets to rewrite:')+'</b></p><ul class="cv-weak">'+a.weak.map(w=>'<li>«'+esc(w.b)+'»<br><small>'+(w.weak?T('بداية ضعيفة: ابدأ بفعل إنجاز. ','Weak opening: start with an action verb. '):'')+(w.num?T('ضيف رقم أو نسبة. ','Add a number or %. '):'')+'</small></li>').join('')+'</ul><p class="muted">'+T('القالب: [فعل إنجاز] + [إيه اللي عملته] + [النتيجة بالرقم]. مثال: «خفّضت مدة الإقفال الشهري من ٩ إلى ٥ أيام».','Formula: [action verb] + [what you did] + [result with a number]. Example: "Cut month-end close from 9 to 5 days."')+'</p>':'')+
+   a.warns.map(w=>'<p class="cv-warn">⚠️ '+w+'</p>').join('');
+  const sel=document.getElementById('cvRole');if(sel)sel.onchange=()=>{cvRole=sel.value;renderReport()};
+}
 function renderCv(){
   const d=readCv(),sh=document.getElementById('cvSheet');if(!sh)return;
   sh.className='cv-sheet cv-'+cvStyle;
-  const lines=t=>t.split('\n').filter(x=>x.trim()).map(x=>'<li>'+esc(x)+'</li>').join('');
-  const jobs=d.exp.split(/\n\s*\n/).filter(x=>x.trim()).map(b=>{const l=b.split('\n').filter(x=>x.trim());return '<div class="cv-job"><div class="cv-jt">'+esc(l[0])+'</div><ul>'+l.slice(1).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>'}).join('');
-  const chips=d.skills.split(/[,،]/).map(x=>x.trim()).filter(Boolean).map(x=>'<span class="cv-chip">'+esc(x)+'</span>').join('');
-  const contact='<div class="cv-contact">'+[d.phone,d.email,d.city].filter(Boolean).map(esc).join(' &nbsp;•&nbsp; ')+'</div>';
-  const H=(ar,en)=>'<h3>'+T(ar,en)+'</h3>';
+  const lines=t=>t.split('\n').filter(x=>x.trim()).map(x=>'<li>'+esc(x.replace(/^[\s•\-*·]+/,''))+'</li>').join('');
+  const jobs=d.exp.split(/\n\s*\n/).filter(x=>x.trim()).map(b=>{const l=b.split('\n').filter(x=>x.trim());return '<div class="cv-job"><div class="cv-jt">'+esc(l[0])+'</div><ul>'+l.slice(1).map(x=>'<li>'+esc(x.replace(/^[\s•\-*·]+/,''))+'</li>').join('')+'</ul></div>'}).join('');
+  const sk=d.skills.split(/[,،]/).map(x=>x.trim()).filter(Boolean);
+  const skH=cvStyle==='side'?'<div>'+sk.map(x=>'<span class="cv-chip">'+esc(x)+'</span>').join('')+'</div>':'<p>'+sk.map(esc).join(' • ')+'</p>';
+  const contact='<div class="cv-contact">'+[d.phone,d.email,d.city].filter(Boolean).map(esc).join(' &nbsp;|&nbsp; ')+'</div>';
+  const ar=LANG==='ar';
+  const H=(a,e)=>'<h3>'+(ar?a:e)+'</h3>';
   const secs={
-    sum:d.summary.trim()?H('نبذة مهنية','Profile')+'<p>'+esc(d.summary)+'</p>':'',
-    exp:jobs?H('الخبرات العملية','Experience')+jobs:'',
+    sum:d.summary.trim()?H('نبذة مهنية','Professional Summary')+'<p>'+esc(d.summary)+'</p>':'',
+    exp:jobs?H('الخبرات العملية','Work Experience')+jobs:'',
     edu:d.edu.trim()?H('التعليم','Education')+'<ul>'+lines(d.edu)+'</ul>':'',
-    sk:chips?H('المهارات','Skills')+'<div>'+chips+'</div>':'',
-    ce:d.certs.trim()?H('الدورات والشهادات','Courses & certificates')+'<ul>'+lines(d.certs)+'</ul>':'',
+    sk:sk.length?H('المهارات','Skills')+skH:'',
+    ce:d.certs.trim()?H('الدورات والشهادات','Certifications and Courses')+'<ul>'+lines(d.certs)+'</ul>':'',
     lg:d.langs.trim()?H('اللغات','Languages')+'<ul>'+lines(d.langs)+'</ul>':''
   };
   if(cvStyle==='side'){
