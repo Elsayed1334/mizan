@@ -1,6 +1,6 @@
-const CACHE='mizan-v5';
+const CACHE='mizan-v6';
 const SHELL=[
-  './','./index.html','./style.css?v=4','./app.js?v=4','./vendor/firebase-app-compat.js','./vendor/firebase-auth-compat.js','./vendor/firebase-firestore-compat.js','./manifest.json',
+  './','./index.html','./style.css?v=5','./app.js?v=5','./vendor/firebase-app-compat.js','./vendor/firebase-auth-compat.js','./vendor/firebase-firestore-compat.js','./manifest.json','./extras.js?v=1',
   './img/icon-192.png','./img/icon-512.png',
   './fonts/cairo-400.woff2','./fonts/cairo-700.woff2',
   './data/topics.json','./data/dict.json',

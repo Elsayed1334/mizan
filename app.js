@@ -126,7 +126,10 @@ function finish(){
   clearInterval(timerInt);
   const total=quiz.qs.length,ok=quiz.ok;
   const pct=Math.round(100*ok/total);
-  if(quiz.cfg.mock){
+  if(quiz.cfg.quick){
+    const qk='mizan_quick_best_'+quiz.cfg.lvl;
+    if(pct>(LS(qk)||0))LS(qk,pct);
+  }else if(quiz.cfg.mock){
     if(pct>(LS('mizan_mock_best')||0))LS('mizan_mock_best',pct);
   }else{
     const k=bestKey(quiz.cfg.t,quiz.cfg.lvl);
@@ -150,7 +153,7 @@ $('#resReview').onclick=()=>{
   $('#reviewList').scrollIntoView({behavior:'smooth'});
 };
 $('#resRetry').onclick=()=>{
-  if(quiz.cfg.mock)startMock();else startQuiz(quiz.cfg.t,quiz.cfg.lvl);
+  if(quiz.cfg.quick)startQuick(quiz.cfg.lvl);else if(quiz.cfg.mock)startMock();else startQuiz(quiz.cfg.t,quiz.cfg.lvl);
 };
 $('#resHome').onclick=()=>{buildHome();show('home');};
 $('#mockBtn').onclick=startMock;

@@ -814,5 +814,431 @@
   "en": "Commercial Books",
   "d": "اليومية والأستاذ ودفاتر الجرد الملزم بها التاجر",
   "de": "The journal, ledger and inventory books the merchant is bound to keep"
+ },
+ {
+  "ar": "كشف الرواتب",
+  "en": "Payroll",
+  "d": "سجل شهري بأجور الموظفين واستحقاقاتهم وخصوماتهم وصافي ما يُدفع لكل منهم",
+  "de": "A monthly record of employees' pay, allowances, deductions and net amount paid"
+ },
+ {
+  "ar": "مكافأة نهاية الخدمة",
+  "en": "End-of-Service Benefit",
+  "d": "مبلغ يستحقه العامل عند انتهاء علاقة العمل، يُحسب من الأجر الأخير ومدة الخدمة",
+  "de": "An amount due to the employee when employment ends, based on last wage and years of service"
+ },
+ {
+  "ar": "التأمينات الاجتماعية",
+  "en": "Social Insurance (GOSI)",
+  "d": "اشتراكات شهرية يدفعها العامل وصاحب العمل لتغطية المعاش والبطالة وإصابات العمل",
+  "de": "Monthly contributions by employee and employer covering pension, unemployment and work injury"
+ },
+ {
+  "ar": "الأجر الأساسي",
+  "en": "Basic Salary",
+  "d": "الأجر الثابت المتفق عليه قبل البدلات والخصومات",
+  "de": "The agreed fixed pay before allowances and deductions"
+ },
+ {
+  "ar": "بدل السكن",
+  "en": "Housing Allowance",
+  "d": "مبلغ شهري يُضاف للراتب لتغطية السكن، ويدخل غالبًا في أجر التأمينات والمكافأة",
+  "de": "A monthly amount added to pay for housing, usually included in social insurance and end-of-service wage"
+ },
+ {
+  "ar": "صافي الراتب",
+  "en": "Net Pay",
+  "d": "ما يستلمه الموظف فعليًا بعد خصم التأمينات والسلف والجزاءات",
+  "de": "What the employee actually receives after insurance, advances and penalties"
+ },
+ {
+  "ar": "الإجازة السنوية",
+  "en": "Annual Leave",
+  "d": "إجازة مدفوعة الأجر يستحقها العامل كل سنة بحسب نظام العمل",
+  "de": "Paid leave an employee earns each year under labor law"
+ },
+ {
+  "ar": "سلفة موظف",
+  "en": "Employee Advance",
+  "d": "مبلغ يُصرف للموظف مقدمًا من راتبه أو لمهمة عمل ويُسوّى لاحقًا",
+  "de": "An amount paid to an employee in advance of salary or for work, settled later"
+ },
+ {
+  "ar": "دليل الحسابات",
+  "en": "Chart of Accounts",
+  "d": "قائمة مرقّمة ومبوّبة بكل حسابات المنشأة",
+  "de": "A numbered, classified list of all of an entity's accounts"
+ },
+ {
+  "ar": "دفتر الأستاذ المساعد",
+  "en": "Subsidiary Ledger",
+  "d": "دفتر تفصيلي لحسابات فرعية مثل كل عميل أو مورد، مجموعه يساوي الحساب الرئيسي",
+  "de": "A detailed ledger of sub-accounts such as each customer or supplier, totaling the control account"
+ },
+ {
+  "ar": "حساب مراقبة",
+  "en": "Control Account",
+  "d": "حساب إجمالي في الأستاذ العام يمثل مجموع الأستاذ المساعد",
+  "de": "A summary account in the general ledger representing the subsidiary ledger total"
+ },
+ {
+  "ar": "حساب مقابل",
+  "en": "Contra Account",
+  "d": "حساب رصيده عكس الحساب الأصلي ويخفض قيمته، مثل مجمع الإهلاك",
+  "de": "An account with a balance opposite to its parent that reduces it, such as accumulated depreciation"
+ },
+ {
+  "ar": "حساب معلق",
+  "en": "Suspense Account",
+  "d": "حساب مؤقت تُسجَّل فيه مبالغ لم يُحدَّد حسابها الصحيح بعد",
+  "de": "A temporary account holding amounts whose correct account is not yet known"
+ },
+ {
+  "ar": "قيد عكسي",
+  "en": "Reversing Entry",
+  "d": "قيد في أول الفترة التالية يلغي أثر قيد تسوية سابق لتسهيل التسجيل",
+  "de": "An entry at the start of the next period that cancels an earlier adjusting entry"
+ },
+ {
+  "ar": "قيد مركب",
+  "en": "Compound Entry",
+  "d": "قيد يحتوي على أكثر من حساب مدين أو دائن",
+  "de": "A journal entry with more than one debit or credit account"
+ },
+ {
+  "ar": "مستند مؤيِّد",
+  "en": "Source Document",
+  "d": "وثيقة تثبت حدوث العملية مثل الفاتورة وسند القبض",
+  "de": "A document proving a transaction occurred, such as an invoice or receipt voucher"
+ },
+ {
+  "ar": "مركز تكلفة",
+  "en": "Cost Center",
+  "d": "وحدة في المنشأة تُجمع عليها التكاليف دون تحقيق إيراد مباشر",
+  "de": "A unit where costs are collected without direct revenue"
+ },
+ {
+  "ar": "التكلفة المعيارية",
+  "en": "Standard Cost",
+  "d": "تكلفة محددة مسبقًا للوحدة تُقارن بالفعلية لقياس الانحراف",
+  "de": "A predetermined unit cost compared with actual cost to measure variance"
+ },
+ {
+  "ar": "تكلفة الفرصة البديلة",
+  "en": "Opportunity Cost",
+  "d": "قيمة أفضل بديل تم التخلي عنه عند اتخاذ قرار",
+  "de": "The value of the best alternative given up when making a decision"
+ },
+ {
+  "ar": "التكلفة الغارقة",
+  "en": "Sunk Cost",
+  "d": "تكلفة أُنفقت فعلًا ولا تتأثر بالقرار الحالي",
+  "de": "A cost already incurred that does not change with the current decision"
+ },
+ {
+  "ar": "التكلفة الحدية",
+  "en": "Marginal Cost",
+  "d": "تكلفة إنتاج وحدة إضافية واحدة",
+  "de": "The cost of producing one additional unit"
+ },
+ {
+  "ar": "التكلفة الشاملة",
+  "en": "Absorption Costing",
+  "d": "طريقة تحمّل المنتج بكل التكاليف الصناعية المباشرة وغير المباشرة",
+  "de": "A method that charges products with all direct and indirect manufacturing costs"
+ },
+ {
+  "ar": "التكلفة على أساس الأنشطة",
+  "en": "Activity-Based Costing (ABC)",
+  "d": "توزيع التكاليف غير المباشرة على المنتجات حسب الأنشطة المسببة لها",
+  "de": "Allocating overhead to products based on the activities that cause it"
+ },
+ {
+  "ar": "هامش الأمان",
+  "en": "Margin of Safety",
+  "d": "الفرق بين المبيعات الفعلية ومبيعات نقطة التعادل",
+  "de": "The gap between actual sales and break-even sales"
+ },
+ {
+  "ar": "الرافعة التشغيلية",
+  "en": "Operating Leverage",
+  "d": "أثر التكاليف الثابتة في تضخيم تغير الربح مع تغير المبيعات",
+  "de": "The effect of fixed costs on magnifying profit changes as sales change"
+ },
+ {
+  "ar": "الأرباح قبل الفوائد والضرائب والإهلاك",
+  "en": "EBITDA",
+  "d": "مقياس لربح التشغيل قبل الفوائد والضرائب والإهلاك والاستنفاد",
+  "de": "Operating profit before interest, taxes, depreciation and amortization"
+ },
+ {
+  "ar": "هامش مجمل الربح",
+  "en": "Gross Margin",
+  "d": "مجمل الربح مقسومًا على المبيعات",
+  "de": "Gross profit divided by sales"
+ },
+ {
+  "ar": "التدفق النقدي التشغيلي",
+  "en": "Operating Cash Flow",
+  "d": "النقد الناتج من أنشطة المنشأة الرئيسية خلال الفترة",
+  "de": "Cash generated by the entity's main activities during the period"
+ },
+ {
+  "ar": "التدفق النقدي الحر",
+  "en": "Free Cash Flow",
+  "d": "التدفق النقدي التشغيلي مطروحًا منه الإنفاق الرأسمالي",
+  "de": "Operating cash flow minus capital expenditure"
+ },
+ {
+  "ar": "الإنفاق الرأسمالي",
+  "en": "Capital Expenditure (CAPEX)",
+  "d": "إنفاق لشراء أو تطوير أصل طويل الأجل يُرسمل",
+  "de": "Spending to buy or improve a long-term asset that is capitalized"
+ },
+ {
+  "ar": "المصروفات التشغيلية",
+  "en": "Operating Expenses (OPEX)",
+  "d": "مصروفات التشغيل اليومي التي تُحمّل على قائمة الدخل",
+  "de": "Day-to-day operating costs charged to the income statement"
+ },
+ {
+  "ar": "صافي القيمة القابلة للتحقق",
+  "en": "Net Realizable Value (NRV)",
+  "d": "سعر البيع المقدّر مطروحًا منه تكاليف الإتمام والبيع",
+  "de": "Estimated selling price less costs to complete and sell"
+ },
+ {
+  "ar": "الانخفاض في القيمة",
+  "en": "Impairment",
+  "d": "تخفيض قيمة أصل دفترية لأنها تجاوزت مبلغه القابل للاسترداد",
+  "de": "Writing down an asset whose carrying amount exceeds its recoverable amount"
+ },
+ {
+  "ar": "إعادة التقييم",
+  "en": "Revaluation",
+  "d": "تعديل قيمة أصل ثابت إلى قيمته العادلة وفق السياسة المحاسبية",
+  "de": "Adjusting a fixed asset to fair value under the accounting policy"
+ },
+ {
+  "ar": "أصل حق الاستخدام",
+  "en": "Right-of-Use Asset",
+  "d": "أصل يمثل حق المستأجر في استخدام أصل مؤجَّر وفق معيار الإيجار IFRS 16",
+  "de": "An asset representing a lessee's right to use a leased asset under IFRS 16"
+ },
+ {
+  "ar": "التزام عقد الإيجار",
+  "en": "Lease Liability",
+  "d": "القيمة الحالية لدفعات الإيجار المستقبلية على المستأجر",
+  "de": "The present value of future lease payments owed by the lessee"
+ },
+ {
+  "ar": "الضريبة المؤجلة",
+  "en": "Deferred Tax",
+  "d": "ضريبة ناتجة عن فروق مؤقتة بين الربح المحاسبي والربح الضريبي",
+  "de": "Tax arising from temporary differences between accounting and taxable profit"
+ },
+ {
+  "ar": "مخصص",
+  "en": "Provision",
+  "d": "التزام غير مؤكد التوقيت أو المبلغ، يُثبت عند وجود التزام حالي وتقدير موثوق",
+  "de": "A liability of uncertain timing or amount, recognized with a present obligation and reliable estimate"
+ },
+ {
+  "ar": "احتياطي نظامي",
+  "en": "Statutory Reserve",
+  "d": "جزء من الأرباح يُحجز بنص النظام ولا يوزّع",
+  "de": "A part of profit retained as required by law and not distributed"
+ },
+ {
+  "ar": "توزيعات الأرباح",
+  "en": "Dividends",
+  "d": "جزء من الأرباح يُوزَّع على المساهمين",
+  "de": "A portion of profit distributed to shareholders"
+ },
+ {
+  "ar": "الأحداث اللاحقة",
+  "en": "Subsequent Events",
+  "d": "أحداث تقع بعد تاريخ القوائم وقبل إصدارها وقد تستلزم تعديلًا أو إفصاحًا",
+  "de": "Events after the reporting date and before issue that may need adjustment or disclosure"
+ },
+ {
+  "ar": "الأطراف ذوو العلاقة",
+  "en": "Related Parties",
+  "d": "أطراف لها سيطرة أو نفوذ مؤثر على المنشأة، ويجب الإفصاح عن معاملاتها",
+  "de": "Parties with control or significant influence over the entity; transactions must be disclosed"
+ },
+ {
+  "ar": "القوائم المالية الموحدة",
+  "en": "Consolidated Financial Statements",
+  "d": "قوائم المجموعة كوحدة واحدة تضم الشركة الأم وتابعاتها",
+  "de": "Group statements presenting the parent and its subsidiaries as one entity"
+ },
+ {
+  "ar": "شركة تابعة",
+  "en": "Subsidiary",
+  "d": "منشأة تسيطر عليها شركة أخرى (الأم)",
+  "de": "An entity controlled by another entity (the parent)"
+ },
+ {
+  "ar": "حقوق الأقلية",
+  "en": "Non-controlling Interest",
+  "d": "حصة في صافي أصول التابعة لا تملكها الشركة الأم",
+  "de": "The share of a subsidiary's net assets not owned by the parent"
+ },
+ {
+  "ar": "رأي مراجع غير متحفظ",
+  "en": "Unqualified Audit Opinion",
+  "d": "رأي بأن القوائم عادلة من كل جوانبها الجوهرية",
+  "de": "An opinion that the statements are fairly presented in all material respects"
+ },
+ {
+  "ar": "أدلة المراجعة",
+  "en": "Audit Evidence",
+  "d": "المعلومات التي يعتمد عليها المراجع في تكوين رأيه",
+  "de": "Information the auditor relies on to form an opinion"
+ },
+ {
+  "ar": "مخاطر المراجعة",
+  "en": "Audit Risk",
+  "d": "خطر إبداء رأي غير مناسب عندما تحتوي القوائم على أخطاء جوهرية",
+  "de": "The risk of giving an inappropriate opinion when statements are materially misstated"
+ },
+ {
+  "ar": "العينة في المراجعة",
+  "en": "Audit Sampling",
+  "d": "فحص جزء من البنود لاستنتاج حكم عن المجموع",
+  "de": "Testing part of a population to conclude on the whole"
+ },
+ {
+  "ar": "خطاب الإدارة",
+  "en": "Management Letter",
+  "d": "رسالة من المراجع للإدارة بملاحظات الرقابة الداخلية وتوصياته",
+  "de": "A letter from the auditor to management on internal control findings and recommendations"
+ },
+ {
+  "ar": "أوراق العمل",
+  "en": "Working Papers",
+  "d": "توثيق عمل المراجع وأدلته واستنتاجاته",
+  "de": "The auditor's documentation of work, evidence and conclusions"
+ },
+ {
+  "ar": "التسوية",
+  "en": "Reconciliation",
+  "d": "مطابقة رصيدين من مصدرين مختلفين وتفسير الفروق",
+  "de": "Matching two balances from different sources and explaining differences"
+ },
+ {
+  "ar": "أعمار الديون",
+  "en": "Aging Schedule",
+  "d": "جدول يصنّف أرصدة العملاء حسب مدة التأخر",
+  "de": "A schedule classifying customer balances by how overdue they are"
+ },
+ {
+  "ar": "حساب جاري مدين",
+  "en": "Bank Overdraft",
+  "d": "رصيد مسحوب على الحساب البنكي أكثر من المتاح ويُعد التزامًا",
+  "de": "A bank balance drawn beyond available funds, treated as a liability"
+ },
+ {
+  "ar": "اعتماد مستندي",
+  "en": "Letter of Credit",
+  "d": "تعهد من البنك بدفع قيمة صفقة للبائع عند تقديم مستندات محددة",
+  "de": "A bank's undertaking to pay a seller on presentation of specified documents"
+ },
+ {
+  "ar": "فاتورة ضريبية",
+  "en": "Tax Invoice",
+  "d": "فاتورة تحتوي بيانات ضريبة القيمة المضافة المطلوبة نظامًا",
+  "de": "An invoice with the VAT details required by law"
+ },
+ {
+  "ar": "الفوترة الإلكترونية (فاتورة)",
+  "en": "E-Invoicing (Fatoora)",
+  "d": "إصدار الفواتير إلكترونيًا وفق متطلبات هيئة الزكاة والضريبة والجمارك",
+  "de": "Issuing invoices electronically per ZATCA requirements"
+ },
+ {
+  "ar": "ضريبة الاستقطاع",
+  "en": "Withholding Tax",
+  "d": "ضريبة تُخصم من مدفوعات معينة لجهات غير مقيمة وتُورَّد للهيئة",
+  "de": "Tax deducted from certain payments to non-residents and remitted to the authority"
+ },
+ {
+  "ar": "الوعاء الزكوي",
+  "en": "Zakat Base",
+  "d": "الوعاء الذي تُحسب عليه الزكاة (٢٫٥٪) وفق أنظمة الهيئة",
+  "de": "The base on which zakat (2.5%) is calculated under the authority's rules"
+ },
+ {
+  "ar": "السنة المالية",
+  "en": "Fiscal Year",
+  "d": "فترة اثني عشر شهرًا تُعدّ عنها القوائم المالية",
+  "de": "A twelve-month period for which financial statements are prepared"
+ },
+ {
+  "ar": "القوائم المرحلية",
+  "en": "Interim Financial Statements",
+  "d": "قوائم عن فترة أقل من سنة، مثل ربع سنوية",
+  "de": "Statements covering a period shorter than a year, such as quarterly"
+ },
+ {
+  "ar": "ربحية السهم",
+  "en": "Earnings Per Share (EPS)",
+  "d": "صافي الربح العائد للمساهمين العاديين مقسومًا على عدد الأسهم",
+  "de": "Net profit attributable to ordinary shareholders divided by shares outstanding"
+ },
+ {
+  "ar": "مضاعف الربحية",
+  "en": "Price-Earnings Ratio (P/E)",
+  "d": "سعر السهم مقسومًا على ربحية السهم",
+  "de": "Share price divided by earnings per share"
+ },
+ {
+  "ar": "معدل دوران الأصول",
+  "en": "Asset Turnover",
+  "d": "المبيعات مقسومة على متوسط الأصول",
+  "de": "Sales divided by average assets"
+ },
+ {
+  "ar": "نسبة تغطية الفوائد",
+  "en": "Interest Coverage",
+  "d": "الربح قبل الفوائد والضرائب مقسومًا على مصروف الفوائد",
+  "de": "Earnings before interest and tax divided by interest expense"
+ },
+ {
+  "ar": "دورة التحويل النقدي",
+  "en": "Cash Conversion Cycle",
+  "d": "مدة تحويل الاستثمار في المخزون والعملاء إلى نقد بعد خصم مدة الدفع للموردين",
+  "de": "Days to turn inventory and receivables into cash, less supplier payment days"
+ },
+ {
+  "ar": "الأصل غير الملموس",
+  "en": "Intangible Asset",
+  "d": "أصل غير نقدي بلا كيان مادي كالبرمجيات والعلامة التجارية",
+  "de": "A non-monetary asset without physical form, such as software or a brand"
+ },
+ {
+  "ar": "القيمة العادلة",
+  "en": "Fair Value (IFRS 13)",
+  "d": "السعر المستلم لبيع أصل أو المدفوع لنقل التزام في معاملة منظمة بين متعاملين بالسوق",
+  "de": "The price received to sell an asset or paid to transfer a liability in an orderly market transaction"
+ },
+ {
+  "ar": "الإيراد المؤجل",
+  "en": "Deferred Revenue",
+  "d": "مبالغ مقبوضة مقدمًا عن خدمات لم تُقدَّم بعد وتُعد التزامًا",
+  "de": "Amounts received in advance for services not yet delivered, shown as a liability"
+ },
+ {
+  "ar": "التعثر في السداد",
+  "en": "Default",
+  "d": "عدم قدرة المدين على سداد التزامه في موعده",
+  "de": "A debtor's failure to pay an obligation when due"
+ },
+ {
+  "ar": "المقاصة",
+  "en": "Offsetting (Netting)",
+  "d": "عرض الأصل والالتزام بالصافي عند وجود حق نظامي وقصد التسوية بالصافي",
+  "de": "Presenting an asset and liability net when there is a legal right and intent to settle net"
  }
 ]
