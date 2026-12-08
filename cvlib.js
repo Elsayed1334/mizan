@@ -152,18 +152,19 @@ function zip(files){
   const all=parts.concat(cd,[end]);let n=0;all.forEach(x=>n+=x.length);
   const out=new Uint8Array(n);let p=0;all.forEach(x=>{out.set(x,p);p+=x.length});return out;
 }
-function docx(d,ar){
+function docx(d,ar,acc){
+  const AC=(/^#[0-9a-f]{6}$/i.test(acc||'')?acc.slice(1):'1E3A5F').toUpperCase();
   const H=(a,e)=>ar?a:e;
   const bidi=ar?'<w:bidi/>':'';
   const rt=ar?'<w:rtl/>':'';
   const font='<w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:cs="Arial"/>';
   const run=(t,o)=>{o=o||{};return '<w:r><w:rPr>'+font+(o.b?'<w:b/><w:bCs/>':'')+rt+'<w:color w:val="'+(o.c||'111111')+'"/><w:sz w:val="'+(o.sz||21)+'"/><w:szCs w:val="'+(o.sz||21)+'"/></w:rPr><w:t xml:space="preserve">'+xe(t)+'</w:t></w:r>'};
-  const para=(t,o)=>{o=o||{};return '<w:p><w:pPr>'+bidi+(o.h?'<w:keepNext/>':'')+'<w:spacing w:before="'+(o.before||0)+'" w:after="'+(o.after==null?40:o.after)+'"/>'+(o.ind?'<w:ind w:'+(ar?'right':'left')+'="'+o.ind+'" w:hanging="220"/>':'')+(o.jc?'<w:jc w:val="'+o.jc+'"/>':'')+(o.line?'<w:pBdr><w:bottom w:val="single" w:sz="6" w:space="1" w:color="1E3A5F"/></w:pBdr>':'')+'</w:pPr>'+(t?run(t,o):'')+'</w:p>'};
+  const para=(t,o)=>{o=o||{};return '<w:p><w:pPr>'+bidi+(o.h?'<w:keepNext/>':'')+'<w:spacing w:before="'+(o.before||0)+'" w:after="'+(o.after==null?40:o.after)+'"/>'+(o.ind?'<w:ind w:'+(ar?'right':'left')+'="'+o.ind+'" w:hanging="220"/>':'')+(o.jc?'<w:jc w:val="'+o.jc+'"/>':'')+(o.line?'<w:pBdr><w:bottom w:val="single" w:sz="6" w:space="1" w:color="'+AC+'"/></w:pBdr>':'')+'</w:pPr>'+(t?run(t,o):'')+'</w:p>'};
   const P=[];
-  P.push(para(d.name,{b:1,sz:36,c:'1E3A5F',after:20}));
-  if(d.title)P.push(para(d.title,{b:1,sz:24,c:'2C5282',after:20}));
+  P.push(para(d.name,{b:1,sz:36,c:AC,after:20}));
+  if(d.title)P.push(para(d.title,{b:1,sz:24,c:AC,after:20}));
   const ct=[d.phone,d.email,d.city].filter(Boolean).join('  |  ');if(ct)P.push(para(ct,{sz:20,c:'444444',after:100}));
-  const sec=(a,e)=>P.push(para(H(a,e),{b:1,sz:23,c:'1E3A5F',before:160,after:60,line:1,h:1}));
+  const sec=(a,e)=>P.push(para(H(a,e),{b:1,sz:23,c:AC,before:160,after:60,line:1,h:1}));
   const lines=t=>String(t).split('\n').map(x=>x.replace(BUL,'').trim()).filter(Boolean);
   if(d.summary.trim()){sec('نبذة مهنية','Professional Summary');P.push(para(d.summary.trim()))}
   if(d.exp.trim()){sec('الخبرات العملية','Work Experience');String(d.exp).split(/\n\s*\n/).filter(x=>x.trim()).forEach(b=>{const l=b.split('\n').filter(x=>x.trim());P.push(para(l[0],{b:1,before:80,after:20}));l.slice(1).forEach(x=>P.push(para('•  '+x.replace(BUL,''),{ind:360,after:20})))})}

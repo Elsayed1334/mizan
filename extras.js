@@ -221,7 +221,9 @@ const CVS={
 };
 let cvLevel='mid',cvStyle='ats',cvData=null,cvRole='apar',cvTimer=null;
 const CVF=[['name','الاسم','Name','input'],['title','المسمى الوظيفي','Job title','input'],['phone','الجوال','Phone','input'],['email','البريد','Email','input'],['city','المدينة','City','input'],['summary','نبذة مهنية','Summary','area'],['exp','الخبرات (أول سطر: المسمى، الشركة، المدة. بعده نقطة في كل سطر. سطر فارغ بين وظيفة وأخرى)','Experience (first line: title, company, dates; then one bullet per line; blank line between jobs)','area'],['edu','التعليم','Education','area'],['skills','المهارات (افصل بفاصلة)','Skills (comma separated)','area'],['certs','الدورات والشهادات','Courses & certificates','area'],['langs','اللغات','Languages','area']];
-const CVSTYLES=[['ats','كلاسيكي ATS','Classic ATS',1],['mod','عصري ATS','Modern ATS',1],['cmp','مضغوط ATS','Compact ATS',1],['exe','تنفيذي ATS','Executive ATS',1],['side','شريط جانبي (شكل فقط)','Sidebar (visual only)',0]];
+const CVSTYLES=[['ats','كلاسيكي','Classic',1,'#222'],['mod','عصري','Modern',1,'var(--cv-acc)'],['cmp','مضغوط','Compact',1,'#555'],['exe','تنفيذي','Executive',1,'#888'],['ele','أنيق','Elegant',1,'var(--cv-acc)'],['bld','ترويسة ملوّنة','Bold header',1,'var(--cv-acc)'],['tl','خط زمني','Timeline',1,'var(--cv-acc)'],['min','مينيماليست','Minimal',1,'#bbb'],['cen','متمركز','Centered',1,'var(--cv-acc)'],['int','دولي','International',1,'var(--cv-acc)'],['two','عمودين','Two columns',0,'linear-gradient(90deg,var(--cv-acc) 60%,#ddd 60%)'],['side','شريط جانبي داكن','Dark sidebar',0,'linear-gradient(90deg,var(--cv-acc) 30%,#fff 30%)'],['sidel','شريط جانبي فاتح','Light sidebar',0,'linear-gradient(90deg,color-mix(in srgb,var(--cv-acc) 20%,#fff) 30%,#fff 30%)']];
+const CVCOLS=['#1e3a5f','#0f766e','#7c2d12','#6b21a8','#1f2937','#9f1239'];
+let cvAcc=CVCOLS[0];
 const CVROLES=[['apar','محاسب ذمم وحسابات عامة','General / AP-AR accountant'],['mgr','محاسب إداري / مدير مالي','Management accountant / finance manager'],['aud','مراجع','Auditor'],['zakat','زكاة وضريبة','Zakat & tax']];
 function viewCv(){
   cvData=Object.assign({},CVS[cvLevel][LANG]);
@@ -232,13 +234,14 @@ function viewCv(){
    '<textarea id="cvPaste" rows="6" style="width:100%" placeholder="'+T('الصق السيرة هنا…','Paste your CV here…')+'"></textarea>'+
    '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center"><button class="btn" id="cvParse">'+T('نسّق وقيّم','Structure and score')+'</button><label class="btn ghost" style="cursor:pointer">'+T('رفع ملف','Upload file')+'<input type="file" id="cvFile" accept=".docx,.txt" style="display:none"></label><span class="muted" id="cvParseMsg"></span></div></div>'+
    '<div class="note-tabs" id="cvLv" style="margin-top:10px">'+lv.map(x=>'<button class="note-tab'+(x[0]===cvLevel?' active':'')+'" data-lv="'+x[0]+'">'+T(x[1],x[2])+'</button>').join('')+'</div>'+
-   '<div class="note-tabs" id="cvSt" style="margin-top:6px">'+CVSTYLES.map(x=>'<button class="note-tab'+(x[0]===cvStyle?' active':'')+'" data-st="'+x[0]+'">'+T(x[1],x[2])+'</button>').join('')+'</div>'+
+   '<div class="card"><b>'+T('التصميم','Design')+' ('+CVSTYLES.length+')</b><p class="muted" style="margin:2px 0 4px">'+T('✓ ATS يعني مناسب للتقديم الإلكتروني. «شكل فقط» للطباعة والتسليم باليد.','ATS ✓ is safe for online applications. "Visual only" is for print or hand delivery.')+'</p><div class="cv-gal" id="cvSt">'+CVSTYLES.map(x=>'<button class="cv-dsn'+(x[0]===cvStyle?' active':'')+'" data-st="'+x[0]+'"><i style="--sw:'+x[4]+';--cv-acc:'+cvAcc+'"></i><b>'+T(x[1],x[2])+'</b><small class="'+(x[3]?'ok':'no')+'">'+(x[3]?'ATS ✓':T('شكل فقط','Visual only'))+'</small></button>').join('')+'</div><b style="font-size:13px">'+T('اللون','Color')+'</b><div class="cv-sw" id="cvSw">'+CVCOLS.map(c=>'<button data-c="'+c+'" style="background:'+c+'"'+(c===cvAcc?' class="active"':'')+'></button>').join('')+'</div></div>'+
    '<div class="card cv-form" id="cvForm"><b>② '+T('راجع بياناتك','Review your data')+'</b>'+CVF.map(f=>'<label class="cf"><span>'+T(f[1],f[2])+'</span>'+(f[3]==='area'?'<textarea id="cv_'+f[0]+'" rows="'+(f[0]==='exp'?8:3)+'">':'<input id="cv_'+f[0]+'" type="text" value="')+(f[3]==='area'?esc(cvData[f[0]])+'</textarea>':esc(cvData[f[0]])+'">')+'</label>').join('')+'</div>'+
    '<div class="card" id="cvReport"></div>'+
    '<div class="card"><b>③ '+T('حمّل سيرتك','Export')+'</b><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn" id="cvPrint">🖨 '+T('PDF (طباعة وحفظ)','PDF (print and save)')+'</button><button class="btn" id="cvDocx">📝 '+T('Word (.docx)','Word (.docx)')+'</button><button class="btn ghost" id="cvTxt">'+T('نص .txt','Plain .txt')+'</button><button class="btn ghost" id="cvCopy">'+T('نسخ النص','Copy text')+'</button></div><p class="muted" id="cvExpMsg" style="margin-top:6px"></p></div>'+
    '<div class="cv-wrap"><div id="cvSheet" class="cv-sheet cv-'+cvStyle+'" dir="'+(LANG==='ar'?'rtl':'ltr')+'"></div></div>');
   s.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{cvLevel=b.dataset.lv;viewCv();show('cv');fixBack('cv')});
-  s.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{cvStyle=b.dataset.st;s.querySelectorAll('[data-st]').forEach(x=>x.classList.toggle('active',x===b));renderCv()});
+  s.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{cvStyle=b.dataset.st;s.querySelectorAll('[data-st]').forEach(x=>x.classList.toggle('active',x===b));renderCv();renderReport()});
+  s.querySelectorAll('#cvSw button').forEach(b=>b.onclick=()=>{cvAcc=b.dataset.c;s.querySelectorAll('#cvSw button').forEach(x=>x.classList.toggle('active',x===b));s.querySelectorAll('.cv-dsn i').forEach(i=>i.style.setProperty('--cv-acc',cvAcc));renderCv()});
   CVF.forEach(f=>{document.getElementById('cv_'+f[0]).oninput=()=>{renderCv();clearTimeout(cvTimer);cvTimer=setTimeout(renderReport,350)}});
   const setForm=d=>CVF.forEach(f=>{document.getElementById('cv_'+f[0]).value=d[f[0]]||''});
   const msg=document.getElementById('cvParseMsg');
@@ -256,7 +259,7 @@ function viewCv(){
   document.getElementById('cvPrint').onclick=()=>window.print();
   const dl=(blob,name)=>{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
   const fname=()=>((readCv().name||'CV').replace(/[^\w\u0600-\u06ff]+/g,'_')||'CV');
-  document.getElementById('cvDocx').onclick=()=>{try{dl(new Blob([CVLIB.docx(readCv(),cvLang(readCv())==='ar')],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}),fname()+'.docx');document.getElementById('cvExpMsg').textContent=T('تم تنزيل ملف Word.','Word file downloaded.')}catch(e){document.getElementById('cvExpMsg').textContent=T('تعذّر إنشاء الملف.','Could not create the file.')}};
+  document.getElementById('cvDocx').onclick=()=>{try{dl(new Blob([CVLIB.docx(readCv(),cvLang(readCv())==='ar',cvAcc)],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'}),fname()+'.docx');document.getElementById('cvExpMsg').textContent=T('تم تنزيل ملف Word.','Word file downloaded.')}catch(e){document.getElementById('cvExpMsg').textContent=T('تعذّر إنشاء الملف.','Could not create the file.')}};
   document.getElementById('cvTxt').onclick=()=>dl(new Blob([CVLIB.toText(readCv(),cvLang(readCv())==='ar')],{type:'text/plain;charset=utf-8'}),fname()+'.txt');
   document.getElementById('cvCopy').onclick=()=>{
     const t=CVLIB.toText(readCv(),cvLang(readCv())==='ar');
@@ -275,7 +278,7 @@ function renderReport(){
   const side=CVSTYLES.find(x=>x[0]===cvStyle);
   box.innerHTML='<b>④ '+T('تقييم ATS واقتراحات التحسين','ATS score and improvement tips')+'</b>'+
    '<div style="display:flex;align-items:center;gap:14px;margin:10px 0"><div style="min-width:74px;height:74px;border-radius:50%;border:6px solid '+col+';display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;color:'+col+'">'+num(a.score)+'</div><div class="muted">'+T('النتيجة من ١٠٠. اللي تحت ٧٠ محتاج شغل. هي تقدير مبني على قواعد عامة، مش ضمان قبول من نظام معين.','Score out of 100. Below 70 needs work. A rule-based estimate, not a guarantee for any specific system.')+'</div></div>'+
-   (side&&!side[3]?'<p class="cv-warn">⚠️ '+T('تصميم الشريط الجانبي للشكل فقط، وأنظمة ATS ممكن تقرأه بترتيب غلط. للتقديم الإلكتروني اختر تصميم ATS.','The sidebar layout is visual only; ATS may read it out of order. Use an ATS design for online applications.')+'</p>':'')+
+   (side&&!side[3]?'<p class="cv-warn">⚠️ '+T('التصميم ده للشكل فقط، وأنظمة ATS ممكن تقرأه بترتيب غلط. للتقديم الإلكتروني اختر تصميم عليه ATS ✓.','This layout is visual only; ATS may read it out of order. Use an ATS design for online applications.')+'</p>':'')+
    '<label class="cf"><span>'+T('الوظيفة المستهدفة (للكلمات المفتاحية)','Target role (for keywords)')+'</span><select id="cvRole">'+CVROLES.map(r=>'<option value="'+r[0]+'"'+(r[0]===cvRole?' selected':'')+'>'+T(r[1],r[2])+'</option>').join('')+'</select></label>'+
    '<div class="cv-checks">'+a.checks.map(c=>'<div class="cv-chk"><span>'+ic[c.st]+' '+c.title+'</span>'+(c.st!=='ok'?'<small>'+c.tip+'</small>':'')+'</div>').join('')+'</div>'+
    (a.missing.length?'<p><b>'+T('كلمات مفتاحية ناقصة (ضيف اللي ينطبق عليك فقط):','Missing keywords (add only what truly applies):')+'</b><br>'+a.missing.map(k=>'<span class="cv-kw">'+esc(k)+'</span>').join(' ')+'</p>':'')+
@@ -286,11 +289,12 @@ function renderReport(){
 }
 function renderCv(){
   const d=readCv(),sh=document.getElementById('cvSheet');if(!sh)return;
-  sh.className='cv-sheet cv-'+cvStyle;
+  sh.className='cv-sheet cv-'+cvStyle;sh.style.setProperty('--cv-acc',cvAcc);
   const lines=t=>t.split('\n').filter(x=>x.trim()).map(x=>'<li>'+esc(x.replace(/^[\s•\-*·]+/,''))+'</li>').join('');
   const jobs=d.exp.split(/\n\s*\n/).filter(x=>x.trim()).map(b=>{const l=b.split('\n').filter(x=>x.trim());return '<div class="cv-job"><div class="cv-jt">'+esc(l[0])+'</div><ul>'+l.slice(1).map(x=>'<li>'+esc(x.replace(/^[\s•\-*·]+/,''))+'</li>').join('')+'</ul></div>'}).join('');
   const sk=d.skills.split(/[,،]/).map(x=>x.trim()).filter(Boolean);
-  const skH=cvStyle==='side'?'<div>'+sk.map(x=>'<span class="cv-chip">'+esc(x)+'</span>').join('')+'</div>':'<p>'+sk.map(esc).join(' • ')+'</p>';
+  const chipy=cvStyle==='side'||cvStyle==='sidel';
+  const skH=chipy?'<div>'+sk.map(x=>'<span class="cv-chip">'+esc(x)+'</span>').join('')+'</div>':'<p>'+sk.map(esc).join(' • ')+'</p>';
   const contact='<div class="cv-contact">'+[d.phone,d.email,d.city].filter(Boolean).map(x=>'<bdi>'+esc(x)+'</bdi>').join(' &nbsp;|&nbsp; ')+'</div>';
   const ar=cvLang(d)==='ar';sh.setAttribute('dir',ar?'rtl':'ltr');
   const H=(a,e)=>'<h3>'+(ar?a:e)+'</h3>';
@@ -302,8 +306,10 @@ function renderCv(){
     ce:d.certs.trim()?H('الدورات والشهادات','Certifications and Courses')+'<ul>'+lines(d.certs)+'</ul>':'',
     lg:d.langs.trim()?H('اللغات','Languages')+'<ul>'+lines(d.langs)+'</ul>':''
   };
-  if(cvStyle==='side'){
+  if(chipy){
     sh.innerHTML='<div class="cv-side"><div class="cv-name">'+esc(d.name)+'</div><div class="cv-title">'+esc(d.title)+'</div>'+contact+secs.sk+secs.lg+secs.ce+'</div><div class="cv-body">'+secs.sum+secs.exp+secs.edu+'</div>';
+  }else if(cvStyle==='two'){
+    sh.innerHTML='<div class="cv-top"><div class="cv-name">'+esc(d.name)+'</div><div class="cv-title">'+esc(d.title)+'</div>'+contact+'</div><div class="cv-cols"><div>'+secs.sum+secs.exp+'</div><div>'+secs.sk+secs.edu+secs.ce+secs.lg+'</div></div>';
   }else{
     sh.innerHTML='<div class="cv-top"><div class="cv-name">'+esc(d.name)+'</div><div class="cv-title">'+esc(d.title)+'</div>'+contact+'</div>'+secs.sum+secs.exp+secs.edu+secs.sk+secs.ce+secs.lg;
   }
