@@ -4,7 +4,8 @@ const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
 const LS=(k,v)=>v===undefined?JSON.parse(localStorage.getItem(k)||'null'):localStorage.setItem(k,JSON.stringify(v));
 
 /* ---------- اللغة ---------- */
-let LANG=LS('mizan_lang')||'ar';
+let LANG=(function(){try{var q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='ar')return q;if(window.__FORCE_LANG)return window.__FORCE_LANG;if(/\/en(\/|$)/.test(location.pathname))return 'en'}catch(e){}return LS('mizan_lang')||'ar'})();
+function langURL(){try{var p=location.pathname,np;if(LANG==='en'){np=/\/en(\/|$)/.test(p)?p:(p.replace(/index\.html$/,'').replace(/\/?$/,'/'))+'en/'}else{np=p.replace(/\/en(\/index\.html)?$/,'')||'/'}history.replaceState(null,'',np+location.search)}catch(e){}}
 const T=(ar,en)=>LANG==='ar'?ar:en;
 const pick=(o,k)=>(LANG==='en'&&o[k+'e'])?o[k+'e']:o[k];
 const AR_D='٠١٢٣٤٥٦٧٨٩';
@@ -336,6 +337,12 @@ function applyLang(l){
   document.documentElement.dir=l==='ar'?'rtl':'ltr';
   document.title=T('ميزان — اختبارات محاسبية','Mizan — Accounting Quizzes');
   $('#langBtn').textContent=l==='ar'?'EN':'عربي';
+  document.querySelectorAll('[data-ar][data-en]').forEach(function(el){el.textContent=l==='ar'?el.getAttribute('data-ar'):el.getAttribute('data-en')});
+  var xb=document.querySelector('.xnet b'); if(xb) xb.textContent = l==='ar'?'مواقع شبكة إتقان':'Itqan network';
+  [['#officeTileTitle','الوورد والإكسل','Word & Excel'],
+   ['#officeTileSub','دروس قصيرة عملية + تمارين وملف تدريبي','Short practical lessons, exercises and a practice file'],
+   ['#officeTitle','الوورد والإكسل','Word & Excel'],
+   ['#officeIntro','دروس قصيرة عملية في Word وExcel، كل درس فيه خطوات تمشي عليها وتمرين تطبيقي. ومعاهم ملف تدريبي تحمّله وتشتغل عليه.','Short practical lessons in Word and Excel. Each one has steps to follow and an exercise, plus a practice file you can download and work on.']].forEach(function(x){var el=document.querySelector(x[0]);if(el)el.textContent=l==='ar'?x[1]:x[2]});
   /* النصوص الثابتة */
   const S={
    brandSub:T('اختبارات محاسبية','Accounting Quizzes'),
@@ -401,6 +408,7 @@ function applyLang(l){
 }
 $('#langBtn').onclick=()=>{
   applyLang(LANG==='ar'?'en':'ar');
+  langURL();
   topicCache={};noteCache={};
   const u=getUser();
   if(u){buildHome();show('home')}
@@ -603,11 +611,14 @@ async function openLesson(id){
   const o=L.find(x=>x.id===id); if(!o)return;
   $('#olTitle').textContent=pick(o,'title');
   let h='<div class="card"><p class="muted" style="margin:0 0 8px">'+T('الهدف: ','Goal: ')+pick(o,'goal')+'</p>';
-  h+='<ol style="margin:8px 18px 0 0;padding:0">'+o.steps.map(x=>'<li style="margin:6px 0">'+x+'</li>').join('')+'</ol>';
-  if(o.tip) h+='<p class="muted" style="margin:12px 0 0">💡 '+o.tip+'</p>';
+  const st=(LANG==='en'&&o.stepse)?o.stepse:o.steps;
+  h+='<ol style="margin:8px 18px 0 0;padding:0">'+st.map(x=>'<li style="margin:6px 0">'+x+'</li>').join('')+'</ol>';
+  const tip=(LANG==='en')?(o.tipe||''):o.tip;
+  if(tip) h+='<p class="muted" style="margin:12px 0 0">💡 '+tip+'</p>';
   h+='</div>';
-  h+='<div class="card" style="margin-top:12px"><div class="card-title">'+T('تمرين','Exercise')+'</div><p style="margin:8px 0 0">'+pick(o.task,'q')+'</p></div>';
-  h+='<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><a class="btn" href="files/office-practice.xlsx" download style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center">⬇ الملف التدريبي</a><button class="btn ghost" id="olDone">'+T('رجوع للدروس','Back to lessons')+'</button></div>';
+  var taskTxt=(LANG==='en')?(o.taske||''):pick(o.task,'q');
+  if(taskTxt) h+='<div class="card" style="margin-top:12px"><div class="card-title">'+T('تمرين','Exercise')+'</div><p style="margin:8px 0 0">'+taskTxt+'</p></div>';
+  h+='<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><a class="btn" href="files/office-practice.xlsx" download style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center">'+(LANG==='en'?'⬇ Practice file':'⬇ الملف التدريبي')+'</a><button class="btn ghost" id="olDone">'+T('رجوع للدروس','Back to lessons')+'</button></div>';
   $('#olBody').innerHTML=h;
   const b=$('#olDone'); if(b)b.onclick=()=>{show('office');buildOffice()};
   show('officeLesson');

@@ -7,6 +7,12 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>ميزان — اختبارات محاسبية</title>
+<link rel="canonical" href="https://elsayed1334.github.io/mizan/">
+<link rel="alternate" hreflang="ar" href="https://elsayed1334.github.io/mizan/">
+<link rel="alternate" hreflang="en" href="https://elsayed1334.github.io/mizan/en/">
+<link rel="alternate" hreflang="x-default" href="https://elsayed1334.github.io/mizan/">
+<meta property="og:title" content="ميزان — اختبارات محاسبية">
+<meta property="og:locale" content="ar_SA">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/icon-192.png">
@@ -46,7 +52,7 @@
       <div class="card home-tile" id="goDict"><span class="ht-ic">📖</span><div class="ht-t">قاموس المحاسب</div><div class="ht-s">أهم المصطلحات عربي - إنجليزي</div></div>
       <div class="card home-tile" id="goSupport"><span class="ht-ic">⭐</span><div class="ht-t">دعم التطبيق</div><div class="ht-s">التطبيق مجاني — دعمك تطوعي</div></div>
       <div class="card home-tile" id="goCommunity"><span class="ht-ic">💬</span><div class="ht-t">مجتمع المحاسبين</div><div class="ht-s">شات وأسئلة ولوحة وظائف</div></div>
-      <div class="card home-tile" id="goOffice"><span class="ht-ic">🧑‍💻</span><div class="ht-t">الوورد والإكسل</div><div class="ht-s">دروس قصيرة عملية + تمارين وملف تدريبي</div></div>
+      <div class="card home-tile" id="goOffice"><span class="ht-ic">🧑‍💻</span><div class="ht-t" id="officeTileTitle">الوورد والإكسل</div><div class="ht-s" id="officeTileSub">دروس قصيرة عملية + تمارين وملف تدريبي</div></div>
       <div class="card home-tile" id="goCourses"><span class="ht-ic">🎓</span><div class="ht-t">دورات مجانية</div><div class="ht-s">كورسات محققة بروابط مباشرة</div></div>
       <div class="card home-tile" id="goCareer"><span class="ht-ic">💼</span><div class="ht-t">كيف تحصل على وظيفة</div><div class="ht-s">خطوات عملية للمحاسب</div></div>
     </div>
@@ -58,7 +64,7 @@
   <section class="view" id="view-notes">
     <div id="notesTopicsWrap">
       <div class="reader-head">
-        <button class="btn ghost" id="notesBack">‹ الرئيسية</button>
+        <button class="btn ghost" id="notesBack" data-ar="‹ الرئيسية" data-en="‹ Home">‹ الرئيسية</button>
         <div class="reader-title" id="notesTitle">الشرح والملخصات</div>
         <span></span>
       </div>
@@ -83,7 +89,7 @@
   <!-- قاموس المحاسب -->
   <section class="view" id="view-dict">
     <div class="reader-head">
-      <button class="btn ghost" id="dictBack">‹ الرئيسية</button>
+      <button class="btn ghost" id="dictBack" data-ar="‹ الرئيسية" data-en="‹ Home">‹ الرئيسية</button>
       <div class="reader-title" id="dictTitle">قاموس المحاسب</div>
       <span></span>
     </div>
@@ -98,27 +104,27 @@
   <!-- الوورد والإكسل -->
   <section class="view" id="view-office">
     <div class="reader-head">
-      <button class="btn ghost" id="officeBack">‹ الرئيسية</button>
-      <div class="reader-title">الوورد والإكسل</div>
+      <button class="btn ghost" id="officeBack" data-ar="‹ الرئيسية" data-en="‹ Home">‹ الرئيسية</button>
+      <div class="reader-title" id="officeTitle">الوورد والإكسل</div>
     </div>
-    <p class="muted">دروس قصيرة عملية في Word وExcel، كل درس فيه خطوات تمشي عليها وتمرين تطبيقي. ومعاهم ملف تدريبي تحمّله وتشتغل عليه.</p>
+    <p class="muted" id="officeIntro">دروس قصيرة عملية في Word وExcel، كل درس فيه خطوات تمشي عليها وتمرين تطبيقي. ومعاهم ملف تدريبي تحمّله وتشتغل عليه.</p>
     <div class="card">
-      <div class="card-title">الملف التدريبي</div>
-      <p class="muted" style="margin:6px 0 10px">ملف إكسل فيه بيانات ٢٤ فاتورة + ورقة أسعار + ٨ تمارين + ورقة حلول، وملف وورد فيه مستند خام عشان تتدرّب على التنسيق.</p>
+      <div class="card-title" data-ar="الملف التدريبي" data-en="Practice file">الملف التدريبي</div>
+      <p class="muted" style="margin:6px 0 10px" data-ar="ملف إكسل فيه بيانات ٢٤ فاتورة + ورقة أسعار + ٨ تمارين + ورقة حلول، وملف وورد فيه نص تدريبي للتنسيق." data-en="An Excel file with 24 invoices, a price sheet, 8 exercises and an answers sheet, plus a Word file with sample text to format.">ملف إكسل فيه بيانات ٢٤ فاتورة + ورقة أسعار + ٨ تمارين + ورقة حلول، وملف وورد فيه نص تدريبي للتنسيق.</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
-        <a class="btn" href="files/office-practice.xlsx" download style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center">⬇ ملف الإكسل</a>
-        <a class="btn ghost" href="files/office-practice.docx" download style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center">⬇ ملف الوورد</a>
+        <a class="btn" href="files/office-practice.xlsx" download style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center" data-ar="⬇ ملف الإكسل" data-en="⬇ Excel file">⬇ ملف الإكسل</a>
+        <a class="btn ghost" href="files/office-practice.docx" download style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center" data-ar="⬇ ملف الوورد" data-en="⬇ Word file">⬇ ملف الوورد</a>
       </div>
     </div>
-    <div class="card-title sect">دروس الوورد</div>
+    <div class="card-title sect" data-ar="دروس الوورد" data-en="Word lessons">دروس الوورد</div>
     <div id="officeWord"></div>
-    <div class="card-title sect">دروس الإكسل</div>
+    <div class="card-title sect" data-ar="دروس الإكسل" data-en="Excel lessons">دروس الإكسل</div>
     <div id="officeExcel"></div>
   </section>
 
   <section class="view" id="view-officeLesson">
     <div class="reader-head">
-      <button class="btn ghost" id="olBack">‹ الدروس</button>
+      <button class="btn ghost" id="olBack" data-ar="‹ الدروس" data-en="‹ Lessons">‹ الدروس</button>
       <div class="reader-title" id="olTitle">درس</div>
     </div>
     <div id="olBody"></div>
@@ -126,7 +132,7 @@
 
   <section class="view" id="view-support">
     <div class="reader-head">
-      <button class="btn ghost" id="supBack">‹ الرئيسية</button>
+      <button class="btn ghost" id="supBack" data-ar="‹ الرئيسية" data-en="‹ Home">‹ الرئيسية</button>
       <div class="reader-title" id="supTitle">دعم التطبيق</div>
       <span></span>
     </div>
@@ -136,7 +142,7 @@
   <!-- مجتمع المحاسبين -->
   <section class="view" id="view-community">
     <div class="reader-head">
-      <button class="btn ghost" id="cmBack">‹ الرئيسية</button>
+      <button class="btn ghost" id="cmBack" data-ar="‹ الرئيسية" data-en="‹ Home">‹ الرئيسية</button>
       <div class="reader-title" id="cmTitle">مجتمع المحاسبين</div>
       <span></span>
     </div>
@@ -195,7 +201,7 @@
   <!-- دورات مجانية -->
   <section class="view" id="view-courses">
     <div class="reader-head">
-      <button class="btn ghost" id="crsBack">‹ الرئيسية</button>
+      <button class="btn ghost" id="crsBack" data-ar="‹ الرئيسية" data-en="‹ Home">‹ الرئيسية</button>
       <div class="reader-title" id="crsTitle">دورات مجانية</div>
       <span></span>
     </div>
@@ -206,7 +212,7 @@
   <!-- كيف تحصل على وظيفة -->
   <section class="view" id="view-career">
     <div class="reader-head">
-      <button class="btn ghost" id="carBack">‹ الرئيسية</button>
+      <button class="btn ghost" id="carBack" data-ar="‹ الرئيسية" data-en="‹ Home">‹ الرئيسية</button>
       <div class="reader-title" id="carTitle">كيف تحصل على وظيفة</div>
       <span></span>
     </div>
@@ -283,7 +289,7 @@
 <script src="vendor/firebase-app-compat.js" defer></script>
 <script src="vendor/firebase-auth-compat.js" defer></script>
 <script src="vendor/firebase-firestore-compat.js" defer></script>
-<script src="app.js?v=8"></script>
+<script src="app.js?v=9"></script>
 <script src="cvlib.js?v=2"></script>
 <script src="extras.js?v=4"></script>
 </body>
