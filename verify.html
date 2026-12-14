@@ -90,7 +90,6 @@
     var dateTxt = '';
     try { dateTxt = new Date(d.date || d.ts || 0).toLocaleDateString(EN ? 'en-GB' : 'ar-EG', { year: 'numeric', month: 'long', day: 'numeric' }); } catch (e) { }
     var rows = '';
-    rows += row(L.issuer, L.title);
     if (d.name) rows += row(L.name, d.name);
     if (d.exam) rows += row(L.exam, d.exam);
     if (d.score != null) rows += row(L.score, String(d.score) + ' / ' + String(d.total || 100) + (d.pct != null ? ' (' + d.pct + '%)' : ''), true);
