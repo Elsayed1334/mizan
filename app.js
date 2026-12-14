@@ -207,8 +207,8 @@ function renderDict(q){
   q=(q||'').trim().toLowerCase();
   const items=q?dictData.filter(t=>t.ar.includes(q)||t.en.toLowerCase().includes(q)):dictData;
   $('#dictList').innerHTML=items.length?items.map(t=>
-    '<div class="card dict-item"><div class="dict-ar">'+t.ar+'</div>'+
-    '<div class="dict-en" dir="ltr">'+t.en+'</div>'+
+    '<div class="card dict-item"><div class="dict-ar">'+(LANG==='ar'?t.ar:t.en)+'</div>'+
+    '<div class="dict-en" dir="ltr">'+(LANG==='ar'?t.en:t.ar)+'</div>'+
     '<div class="dict-d">'+pick(t,'d')+'</div></div>').join('')
     :'<div class="muted" style="text-align:center;padding:20px">'+T('لا نتائج — جرب كلمة أخرى','No results — try another word')+'</div>';
 }
