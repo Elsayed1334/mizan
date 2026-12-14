@@ -613,10 +613,10 @@ async function openLesson(id){
   let h='<div class="card"><p class="muted" style="margin:0 0 8px">'+T('الهدف: ','Goal: ')+pick(o,'goal')+'</p>';
   const st=(LANG==='en'&&o.stepse)?o.stepse:o.steps;
   h+='<ol style="margin:8px 18px 0 0;padding:0">'+st.map(x=>'<li style="margin:6px 0">'+x+'</li>').join('')+'</ol>';
-  const tip=(LANG==='en')?(o.tipe||''):o.tip;
+  const tip=(LANG==='en'&&o.tipe)?o.tipe:o.tip;
   if(tip) h+='<p class="muted" style="margin:12px 0 0">💡 '+tip+'</p>';
   h+='</div>';
-  var taskTxt=(LANG==='en')?(o.taske||''):pick(o.task,'q');
+  var taskTxt=(LANG==='en'&&o.taske)?o.taske:pick(o.task,'q');
   if(taskTxt) h+='<div class="card" style="margin-top:12px"><div class="card-title">'+T('تمرين','Exercise')+'</div><p style="margin:8px 0 0">'+taskTxt+'</p></div>';
   h+='<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><a class="btn" href="files/office-practice.xlsx" download style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center">'+(LANG==='en'?'⬇ Practice file':'⬇ الملف التدريبي')+'</a><button class="btn ghost" id="olDone">'+T('رجوع للدروس','Back to lessons')+'</button></div>';
   $('#olBody').innerHTML=h;
