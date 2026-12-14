@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>التحقق من الشهادات — ميزان</title>
+<meta name="description" content="تحقق من صحة شهادة إتمام صادرة من ميزان برقم الشهادة.">
+<meta name="theme-color" content="#0b1b3a">
+<link rel="icon" href="img/icon-192.png">
+<style>
+  @font-face{font-family:Cairo;src:url(fonts/cairo-400.woff2) format('woff2');font-weight:400;font-display:swap}
+  @font-face{font-family:Cairo;src:url(fonts/cairo-700.woff2) format('woff2');font-weight:700;font-display:swap}
+  *{box-sizing:border-box}
+  body{margin:0;background:#eef2f7;color:#0f2138;font-family:Cairo,Tahoma,Arial,sans-serif;line-height:1.7}
+  .wrap{max-width:560px;margin:0 auto;padding:28px 16px 60px}
+  .head{text-align:center;margin-bottom:18px}
+  .head b{display:block;font-size:1.35rem}
+  .head span{color:#5b7291;font-size:.9rem}
+  .card{background:#fff;border-radius:16px;padding:18px;box-shadow:0 8px 28px rgba(15,33,56,.08)}
+  .badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:.85rem;font-weight:700}
+  .ok{background:#e6f7ee;color:#1f7a4d}
+  .bad{background:#fdecea;color:#b3261e}
+  .wait{background:#eef2f7;color:#5b7291}
+  .row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed #e3e9f1;font-size:.95rem}
+  .row:last-child{border:0}
+  .row span{color:#5b7291}
+  .row b{font-weight:700;text-align:left}
+  .foot{margin-top:18px;text-align:center;color:#7b8ca6;font-size:.8rem}
+  .btn{display:inline-block;margin-top:16px;background:#0b1b3a;color:#fff;text-decoration:none;padding:10px 18px;border-radius:10px;font-weight:700}
+  .en{direction:ltr;text-align:left}
+  .lang{background:none;border:1px solid #c9d5e4;border-radius:8px;padding:4px 10px;font-family:inherit;cursor:pointer;color:#0f2138}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <b id="hTitle">ميزان</b>
+    <span id="hSub">التحقق من الشهادات</span>
+    <div style="margin-top:8px"><button class="lang" id="langBtn">EN</button></div>
+  </div>
+  <div class="card" id="card">
+    <div id="state" class="badge wait">جاري التحقق…</div>
+    <div id="rows"></div>
+    <div id="linkBox" style="text-align:center"></div>
+  </div>
+  <p class="foot" id="foot">شهادات إتمام تدريب من ميزان — ليست شهادة مهنية معتمدة.</p>
+</div>
+
+<script src="vendor/firebase-app-compat.js"></script>
+<script src="vendor/firebase-firestore-compat.js"></script>
+<script>
+(function () {
+  var CFG = { apiKey: "AIzaSyA92jahQCCt0aYGVnBqTK4zMhDCWpkzn8g", authDomain: "rafiq-fa6cd.firebaseapp.com", projectId: "rafiq-fa6cd", storageBucket: "rafiq-fa6cd.firebasestorage.app", messagingSenderId: "973586871018", appId: "1:973586871018:web:20c697561cfe01e788dd93" };
+  var EN = /(?:^|[?&])lang=en/.test(location.search);
+  var TXT = {
+    ar: { title: 'ميزان', sub: 'التحقق من الشهادات', ok: '✅ شهادة صحيحة', bad: '❌ شهادة غير موجودة', wait: 'جاري التحقق…', err: 'تعذّر التحقق دلوقتي',
+          issuer: 'صادرة من ميزان', name: 'الاسم', exam: 'الاختبار / المسار', score: 'الدرجة', date: 'التاريخ', num: 'رقم الشهادة',
+          open: 'افتح ميزان', foot: 'شهادات إتمام تدريب من ميزان — ليست شهادة مهنية معتمدة.', nonum: 'مفيش رقم شهادة في اللينك.' },
+    en: { title: 'Mizan', sub: 'Certificate verification', ok: '✅ Valid certificate', bad: '❌ Certificate not found', wait: 'Checking…', err: 'Verification unavailable right now',
+          issuer: 'Issued by Mizan', name: 'Name', exam: 'Exam / track', score: 'Score', date: 'Date', num: 'Certificate No.',
+          open: 'Open Mizan', foot: 'Training completion certificates from Mizan — not a professional accreditation.', nonum: 'No certificate number in the link.' }
+  };
+  var L = EN ? TXT.en : TXT.ar;
+  document.documentElement.lang = EN ? 'en' : 'ar';
+  document.documentElement.dir = EN ? 'ltr' : 'rtl';
+  document.getElementById('hTitle').textContent = L.title;
+  document.getElementById('hSub').textContent = L.sub;
+  document.getElementById('foot').textContent = L.foot;
+  document.getElementById('state').textContent = L.wait;
+  document.getElementById('langBtn').textContent = EN ? 'عربي' : 'EN';
+  document.getElementById('langBtn').onclick = function () {
+    var u = new URL(location.href); if (EN) u.searchParams.delete('lang'); else u.searchParams.set('lang', 'en'); location.href = u.toString();
+  };
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function setState(cls, txt) { var el = document.getElementById('state'); el.className = 'badge ' + cls; el.textContent = txt; }
+  function row(k, v, ltr) { return '<div class="row"><span>' + esc(k) + '</span><b' + (ltr ? ' dir="ltr" style="unicode-bidi:isolate"' : '') + '>' + esc(v) + '</b></div>'; }
+
+  var id = (new URLSearchParams(location.search)).get('id') || '';
+  if (!id) { setState('bad', L.bad); document.getElementById('rows').innerHTML = row('', L.nonum); return; }
+
+  try {
+    if (!firebase.apps.length) firebase.initializeApp(CFG);
+  } catch (e) { }
+
+  firebase.firestore().collection('mz_certs').doc(id).get().then(function (snap) {
+    if (!snap.exists) { setState('bad', L.bad); return; }
+    var d = snap.data() || {};
+    setState('ok', L.ok);
+    var dateTxt = '';
+    try { dateTxt = new Date(d.date || d.ts || 0).toLocaleDateString(EN ? 'en-GB' : 'ar-EG', { year: 'numeric', month: 'long', day: 'numeric' }); } catch (e) { }
+    var rows = '';
+    rows += row(L.issuer, L.title);
+    if (d.name) rows += row(L.name, d.name);
+    if (d.exam) rows += row(L.exam, d.exam);
+    if (d.score != null) rows += row(L.score, String(d.score) + ' / ' + String(d.total || 100) + (d.pct != null ? ' (' + d.pct + '%)' : ''), true);
+    if (d.detail) rows += row(EN ? 'Details' : 'التفصيل', d.detail, true);
+    if (dateTxt) rows += row(L.date, dateTxt);
+    rows += row(L.num, id, true);
+    document.getElementById('rows').innerHTML = rows;
+    document.getElementById('linkBox').innerHTML = '<a class="btn" href="./">' + esc(L.open) + '</a>';
+  }).catch(function (e) {
+    setState('wait', L.err);
+    document.getElementById('rows').innerHTML = row(L.num, id, true);
+  });
+})();
+</script>
+</body>
+</html>

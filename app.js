@@ -69,13 +69,13 @@ function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Ma
 const optsOf=q=>(LANG==='en'&&q.oe)?q.oe:q.o;
 async function startQuiz(t,lvl){
   const topic=await getTopic(t);
-  begin(topic.questions.filter(q=>q.lvl===lvl),{t,lvl,timed:false});
+  begin(topic.questions.filter(q=>q.lvl===lvl),{t,lvl,timed:false,title:pick(topic,'name')+' · '+T('مستوى ','Level ')+num(lvl)});
 }
 async function startMock(){
   const topics=await (await fetch('data/topics.json')).json();
   let all=[];
   for(const t of topics)all=all.concat((await getTopic(t.t)).questions);
-  begin(shuffle(all).slice(0,20),{mock:true,timed:true,secs:20*60});
+  begin(shuffle(all).slice(0,20),{mock:true,timed:true,secs:20*60,title:T('اختبار تجريبي شامل','Full mock exam')});
 }
 function begin(qs,cfg){
   clearInterval(timerInt);
@@ -140,7 +140,9 @@ function finish(){
   $('#resMsg').textContent=pct>=85?T('ممتاز! مستوى محترف 🏆','Excellent! Professional level 🏆'):pct>=60?T('جيد جدًا، اجتزت المستوى ✅','Very good, you passed the level ✅'):pct>=40?T('قريب — راجع الأخطاء وأعد المحاولة 💪','Close — review the mistakes and try again 💪'):T('تحتاج مراجعة الموضوع ثم أعد الاختبار 📚','Review the topic, then retake the quiz 📚');
   $('#resDetail').textContent=T('أجبت صحيحًا على ','You answered correctly ')+num(ok)+T(' من ',' of ')+num(total)+(quiz.cfg.timed?T(' (اختبار بمؤقت)',' (timed exam)'):'');
   $('#reviewList').innerHTML='';
+  window.__mzCert={exam:(quiz.cfg.title||T('اختبار ميزان','Mizan quiz')),score:pct,pct:pct,detail:num(ok)+' / '+num(total),ts:Date.now(),id:'',saved:false};
   show('result');
+  renderCertCard();
 }
 $('#resReview').onclick=()=>{
   const wrong=quiz.answers.filter(a=>!a.right);
@@ -626,3 +628,59 @@ async function openLesson(id){
 $('#goOffice').onclick=()=>{show('office');buildOffice()};
 $('#officeBack').onclick=()=>show('home');
 $('#olBack').onclick=()=>{show('office');buildOffice()};
+
+/* ---------- شهادة إتمام (موديول cert.js) ---------- */
+function mzCertData(){
+  const c=window.__mzCert||{};
+  const ts=c.ts||Date.now();
+  let dateAr='';
+  try{dateAr=new Date(ts).toLocaleDateString(LANG==='en'?'en-GB':'ar-EG',{year:'numeric',month:'long',day:'numeric'});}catch(e){dateAr='';}
+  return {id:c.id||'',name:(LS('mz_cm_name')||''),exam:c.exam||'',score:c.score||0,pct:(c.pct!=null?c.pct:c.score||0),
+          detail:c.detail||'',dateAr:dateAr,lang:LANG};
+}
+function drawCertCv(){const cv=$('#certCv');if(cv&&window.MZCERT)window.MZCERT.draw(cv,mzCertData());}
+function renderCertCard(){
+  const box=$('#certBox');if(!box)return;
+  const c=window.__mzCert;
+  if(!c||!window.MZCERT){box.innerHTML='';return;}
+  box.innerHTML='<div class="card" style="margin-top:12px;text-align:center">'+
+    '<b style="font-size:1.02em">\ud83c\udf93 '+T('شهادة إتمام','Certificate of completion')+'</b>'+
+    '<p class="muted" style="font-size:.85em;margin:6px 0 10px">'+T('شهادة باسمك ودرجتك في «','A certificate with your name and score for «')+mEsc(c.exam)+T('» — صورة تتنشر على لينكدإن أو واتساب، ولينك تحقق يقدر أي حد يفتحه.','» — an image for LinkedIn or WhatsApp, plus a verification link anyone can open.')+'</p>'+
+    '<button class="btn" id="certGo">'+T('استلم شهادتك','Get your certificate')+'</button></div>';
+  $('#certGo').onclick=openCert;
+}
+async function openCert(){
+  const box=$('#certBox');if(!box||!window.MZCERT)return;
+  const d=mzCertData();
+  box.innerHTML='<div class="card" style="margin-top:12px">'+
+    '<canvas id="certCv" style="width:100%;height:auto;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.16)"></canvas>'+
+    '<div style="margin-top:10px"><label class="muted" style="font-size:.84em">'+T('الاسم على الشهادة','Name on the certificate')+'</label>'+
+    '<input id="certName" maxlength="34" value="'+mEsc(d.name)+'" placeholder="'+T('اكتب اسمك زي ما تحب يظهر','Type your name')+'" style="width:100%;padding:9px;border-radius:9px;border:1px solid #c9d5e4;margin-top:4px;font-family:inherit;font-size:1em"></div>'+
+    '<div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">'+
+    '<button class="btn" id="certDl">'+T('تحميل الصورة','Download image')+'</button>'+
+    '<button class="btn ghost" id="certSh">'+T('مشاركة','Share')+'</button>'+
+    '<button class="btn ghost" id="certLink">'+T('لينك التحقق','Verification link')+'</button></div>'+
+    '<div id="certLinkBox" class="muted" style="margin-top:8px;font-size:.8em;word-break:break-all"></div>'+
+    '<p class="muted" style="font-size:.76em;margin:8px 0 0">'+T('شهادة إتمام تدريب — ليست شهادة مهنية معتمدة.','Training completion certificate — not a professional accreditation.')+'</p></div>';
+  drawCertCv();
+  const nm=$('#certName');
+  nm.oninput=nm.onchange=()=>{LS('mz_cm_name',nm.value.trim().slice(0,34));drawCertCv();};
+  $('#certDl').onclick=async()=>{try{await mzCertIssue();}catch(e){}const cv=$('#certCv');if(cv)window.MZCERT.download(cv,mzCertData());};
+  $('#certSh').onclick=async()=>{try{await mzCertIssue();}catch(e){}const cv=$('#certCv');if(!cv)return;
+    const r=await window.MZCERT.share(cv,mzCertData());
+    if(r==='none'){window.MZCERT.download(cv,mzCertData());}};
+  $('#certLink').onclick=async()=>{const ok=await mzCertIssue();
+    if(!ok){$('#certLinkBox').textContent=T('لينك التحقق محتاج تسجيل دخول — سجّل دخول وجرّب تاني.','The verification link needs a signed-in account.');return;}
+    const u=window.MZCERT.verifyUrl(window.__mzCert.id);
+    $('#certLinkBox').innerHTML='<a href="'+u+'" target="_blank" rel="noopener">'+mEsc(u)+'</a>';
+    try{await navigator.clipboard.writeText(u);}catch(e){}};
+}
+async function mzCertIssue(){
+  const c=window.__mzCert;if(!c||!window.MZCERT)return false;
+  if(c.saved)return true;
+  if(!window.MZCERT.user()){try{await mInit();}catch(e){}
+    try{if(!mauth)return false;if(!mauth.currentUser)await mauth.signInAnonymously();}catch(e){return false;}}
+  if(!c.id)c.id=window.MZCERT.newId();
+  const d=mzCertData();d.id=c.id;if(!d.name)d.name=T('ضيف','Guest');
+  try{const r=await window.MZCERT.issue(d);if(!r.saved)return false;c.saved=true;c.id=r.id;drawCertCv();return true;}catch(e){return false;}
+}
