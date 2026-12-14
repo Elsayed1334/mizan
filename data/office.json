@@ -1,0 +1,275 @@
+[
+ {
+  "id": "w1",
+  "grp": "word",
+  "ic": "📝",
+  "title": "تنسيق المستندات الأساسي",
+  "titlee": "Document formatting",
+  "mins": 6,
+  "goal": "تطلع مستند مرتب بشكل احترافي في ٥ دقايق، من غير ما تظبط كل سطر بإيدك.",
+  "goale": "Produce a clean, professional document in five minutes without hand-formatting every line.",
+  "steps": [
+   "اكتب النص الأول كله عادي، وبعدها ابدأ التنسيق. متظبطش وإنت بتكتب.",
+   "استخدم «أنماط» Styles: علّم عنوان المستند بـ Heading 1، والعناوين الفرعية Heading 2. ده اللي بيخلي الفهرس والتنقل شغال.",
+   "اضبط نوع الخط مرة واحدة: كليك يمين على النمط ← تعديل ← اختار الخط والمقاس، فيتطبق على كل العناوين.",
+   "المسافة بين السطور: من تبويب الصفحة الرئيسية ← المسافة بين الفقرات، اختار 1.15 أو 1.5، وشيل المسافة الزيادة قبل الفقرة الأولى.",
+   "المحاذاة: العربية بتتقرأ يمين، فخلي المحاذاة «ضبط» مش «يمين» عشان السطور تبقى متساوية من الجهتين."
+  ],
+  "tip": "لو المستند طويل، استخدم لوحة التنقل (View ← Navigation Pane) للتنقل بين العناوين بدل ما تعمل Scroll.",
+  "tipl": "For long documents use View > Navigation Pane to jump between headings.",
+  "task": {
+   "q": "افتح الملف التدريبي Word، وخلّي كل عنوان Heading، وخلي المسافة 1.15، والمحاذاة ضبط.",
+   "qe": "Open the practice Word file, apply Heading styles, set spacing 1.15 and justified alignment."
+  }
+ },
+ {
+  "id": "w2",
+  "grp": "word",
+  "ic": "🧮",
+  "title": "الجداول في الوورد",
+  "titlee": "Tables in Word",
+  "mins": 7,
+  "goal": "تعمل جدول منظم جوه المستند، وتظبط أعمدته وصفوفه من غير ما يتلخبط.",
+  "goale": "Build a tidy table inside a document and keep rows and columns under control.",
+  "steps": [
+   "إدراج ← جدول، واختار عدد الأعمدة اللي محتاجه. متعملش جدول بـ٥ أعمدة وتشيل بعدها.",
+   "ظبط عرض الأعمدة: علّم الجدول ← تخطيط ← توزيع الأعمدة بالتساوي، أو اسحب الحد الفاصل.",
+   "الصف الأول: علّمه كـ«صف رأس» (Repeat Header Rows) عشان يتكرر لو الجدول امتد لصفحة تانية.",
+   "الأرقام جوه الجدول: حطها في عمود واحد بمحاذاة يمين، والنص شمال أو وسط، عشان يتقرأ بسرعة.",
+   "لو الجدول كبير على الصفحة: تخطيط ← تحجيم تلقائي ← احتواء النافذة."
+  ],
+  "tip": "متعملش Enter جوه الخلية عشان تنزل صف جديد — ده بيكسر الجدول. استخدم Tab.",
+  "tipl": "Never press Enter inside a cell to move down; use Tab.",
+  "task": {
+   "q": "اعمل جدول ٤ أعمدة (التاريخ، البيان، مدين، دائن) وكرر صف الرأس لو امتد لصفحة تانية.",
+   "qe": "Create a 4-column table and repeat the header row across pages."
+  }
+ },
+ {
+  "id": "w3",
+  "grp": "word",
+  "ic": "🔢",
+  "title": "رأس وتذييل وأرقام صفحات",
+  "titlee": "Headers, footers, page numbers",
+  "mins": 4,
+  "goal": "تحط اسم الشركة فوق ورقم الصفحة تحت، وتخليهم يظهروا في كل الصفحات.",
+  "goale": "Put the company name on top and page numbers at the bottom of every page.",
+  "steps": [
+   "إدراج ← رأس الصفحة ← اختار تصميم، واكتب اسم الشركة أو اسم التقرير.",
+   "إدراج ← تذييل الصفحة ← رقم الصفحة ← أسفل الصفحة ← اختار النمط.",
+   "لو عايز الصفحة الأولى مختلفة (غلاف): علّم «صفحة أولى مختلفة» في تبويب الرأس والتذييل.",
+   "تقدر تكتب «صفحة X من Y» من إدراج ← أجزاء سريعة ← حقل ← NumPages."
+  ],
+  "tip": "الرأس والتذييل مش بيظهروا في وضع تحرير النص العادي — دوس دبل كليك فوق أو تحت الصفحة.",
+  "tipl": "Double-click the top or bottom margin to edit the header or footer.",
+  "task": {
+   "q": "حط في التذييل «صفحة X من Y» وخلي الصفحة الأولى من غير رقم.",
+   "qe": "Add 'Page X of Y' to the footer with a different first page."
+  }
+ },
+ {
+  "id": "w4",
+  "grp": "word",
+  "ic": "📑",
+  "title": "فهرس تلقائي وترقيم العناوين",
+  "titlee": "Automatic table of contents",
+  "mins": 6,
+  "goal": "تعمل فهرس بيتحدث لوحده لما تضيف أو تشيل عناوين.",
+  "goale": "Create a table of contents that updates itself when headings change.",
+  "steps": [
+   "اتأكد إن كل عنوان معمول عليه Heading 1 أو 2 (مش Bold يدوي).",
+   "حط المؤشر في أول المستند ← مراجع ← جدول المحتويات ← اختار النمط.",
+   "لو ضفت عنوان جديد: كليك يمين على الفهرس ← تحديث الحقل ← تحديث الجدول بالكامل.",
+   "لو عايز ترقيم للعناوين: الصفحة الرئيسية ← قائمة متعددة المستويات، واربطها بالأنماط."
+  ],
+  "tip": "الفهرس مش بيتحدث لوحده وقت الطباعة، لازم تعمل تحديث قبل ما تطبع.",
+  "tipl": "Update the table of contents right before printing.",
+  "task": {
+   "q": "اعمل فهرس في أول الملف التدريبي، وبعدين ضيف عنوان جديد وحدّث الفهرس.",
+   "qe": "Insert a TOC, add a new heading, then update the field."
+  }
+ },
+ {
+  "id": "w5",
+  "grp": "word",
+  "ic": "🖨️",
+  "title": "الطباعة وإعداد الصفحة",
+  "titlee": "Page setup and printing",
+  "mins": 5,
+  "goal": "تطبع المستند صح من أول مرة: هوامش مضبوطة، حجم ورق مناسب، ومفيش سطر مقطوع.",
+  "goale": "Print correctly the first time: right margins, paper size, no cut lines.",
+  "steps": [
+   "تخطيط ← هوامش ← عادي (2.54 سم) أو ضيق (1.27) للتقرير الكثيف.",
+   "حجم الورق: A4 لمصر والسعودية، Letter لأمريكا. اتأكد قبل الطباعة.",
+   "الاتجاه: عمودي للتقرير، أفقي للجداول العريضة.",
+   "قبل الطباعة: Ctrl+P واختار «معاينة»، وشوف آخر صفحة لو فيها سطرين بس — قلل الهوامش أو حجم الخط."
+  ],
+  "tip": "لو الصفحة الأخيرة فيها سطر واحد، قلل المسافة بين السطور لـ1.08 بدل ما تشيل محتوى.",
+  "tipl": "If the last page has one line, tighten line spacing instead of deleting content.",
+  "task": {
+   "q": "اضبط الملف على A4، هوامش 2.54، اتجاه عمودي، واعمل معاينة قبل الطباعة.",
+   "qe": "Set A4, 2.54 cm margins, portrait, then preview before printing."
+  }
+ },
+ {
+  "id": "e1",
+  "grp": "excel",
+  "ic": "📊",
+  "title": "أساسيات الورقة والتنسيق",
+  "titlee": "Sheet basics and formatting",
+  "mins": 6,
+  "goal": "تظبط ورقة عمل تقرأها بسرعة: أرقام منسقة، رؤوس ثابتة، وعيون مش تعبانة.",
+  "goale": "Set up a sheet that reads fast: formatted numbers, frozen headers, clean look.",
+  "steps": [
+   "علّم الصف الأول ← عرض ← تجميد الأجزاء العلوية، عشان الرؤوس تفضل ظاهرة وإنت بتنزل.",
+   "تنسيق الأرقام: كليك يمين ← تنسيق خلايا ← رقم، اختار فاصل الآلاف و٢ خانة عشرية، وللعملة اختار ريال.",
+   "التواريخ: اختار تنسيق تاريخ موحد، متكتبش التاريخ كنص.",
+   "تنسيق شرطي بسيط: علّم عمود المبيعات ← الصفحة الرئيسية ← تنسيق شرطي ← أشرطة بيانات أو تمييز القيم الأقل من الهدف.",
+   "الأعمدة: دبل كليك على الحد بين العناوين بتوسّع العمود على قد المحتوى."
+  ],
+  "tip": "متلوّنش الخلايا بإيدك بالألوان — التنسيق الشرطي بيتحدث لوحده لما الأرقام تتغير.",
+  "tipl": "Prefer conditional formatting over manual colors; it updates with the data.",
+  "task": {
+   "q": "في الملف التدريبي: جمّد الصف الأول، ونسّق عمود المبيعات بفاصل آلاف، ولوّن الأقل من ٥٠٠٠.",
+   "qe": "Freeze the header row, format sales with thousands separators, highlight values under 5,000."
+  }
+ },
+ {
+  "id": "e2",
+  "grp": "excel",
+  "ic": "➕",
+  "title": "دوال الجمع والإحصاء: SUM وAVERAGE وCOUNT",
+  "titlee": "SUM, AVERAGE, COUNT",
+  "mins": 5,
+  "goal": "تجمع وتعد وتطلع متوسط من غير ما تحسب بإيدك.",
+  "goale": "Sum, count and average data without manual arithmetic.",
+  "steps": [
+   "=SUM(B2:B21) بتجمع العمود كله. اختار المدى بالفأرة بدل ما تكتبه.",
+   "=AVERAGE(B2:B21) بتطلع المتوسط، =COUNT(B2:B21) بتعد الخلايا اللي فيها أرقام بس.",
+   "=COUNTA(A2:A21) بتعد الخلايا اللي فيها أي حاجة حتى لو نص.",
+   "=MAX و=MIN لأكبر وأصغر قيمة.",
+   "لو عندك جدول (Insert ← Table)، استخدم =SUM(Table1[المبيعات]) والمدى بيكبر لوحده."
+  ],
+  "tip": "لو النتيجة ظهرت ##### فالعمود ضيق — وسّعه دبل كليك على الحد.",
+  "tipl": "##### means the column is too narrow; double-click the column edge.",
+  "task": {
+   "q": "احسب إجمالي المبيعات ومتوسطها وعدد الفواتير في الملف التدريبي.",
+   "qe": "Compute total, average and count of invoices in the practice file."
+  }
+ },
+ {
+  "id": "e3",
+  "grp": "excel",
+  "ic": "🔀",
+  "title": "دالة IF والقرارات الشرطية",
+  "titlee": "IF and conditional logic",
+  "mins": 7,
+  "goal": "تخلي الإكسل يقرر بدالك: ناجح/راسب، مستحق/غير مستحق، عمولة أو لأ.",
+  "goale": "Let Excel decide for you: pass/fail, due/not due, commission or not.",
+  "steps": [
+   "الصيغة: =IF(الشرط؛ القيمة لو صح؛ القيمة لو غلط) — وبالإنجليزي بفاصلة: =IF(B2>=5000,\"مستحق\",\"لا\")",
+   "الشرط بيتكتب بمقارنة: >= أكبر من أو يساوي، <> لا يساوي، = يساوي.",
+   "IF متداخلة لتلات نتايج: =IF(B2>=10000,\"ممتاز\",IF(B2>=5000,\"جيد\",\"ضعيف\"))",
+   "مع AND و OR: =IF(AND(B2>=5000,C2=\"مسدد\"),\"موافَق\",\"مراجعة\")",
+   "بلاش تداخل أكتر من ٣ مستويات — استخدم IFS أو VLOOKUP بجدول بدل التعقيد."
+  ],
+  "tip": "نص الشرط لازم يكون بين علامتي تنصيص، والأرقام من غير تنصيص.",
+  "tipl": "Text results need quotes; numbers do not.",
+  "task": {
+   "q": "اعمل عمود «التقييم»: ممتاز لو المبيعات ≥ ١٠٠٠٠، جيد لو ≥ ٥٠٠٠، غير كده ضعيف.",
+   "qe": "Add a rating column: Excellent ≥ 10,000, Good ≥ 5,000, otherwise Weak."
+  }
+ },
+ {
+  "id": "e4",
+  "grp": "excel",
+  "ic": "🧾",
+  "title": "SUMIF وCOUNTIF: الجمع والعد بشرط",
+  "titlee": "SUMIF and COUNTIF",
+  "mins": 7,
+  "goal": "تجمع مبيعات فرع معين أو تعد فواتير عميل واحد، من غير فلترة يدوية.",
+  "goale": "Total one branch or count one customer's invoices without manual filtering.",
+  "steps": [
+   "=SUMIF(مدى الشرط؛ الشرط؛ مدى الجمع) — مثال: =SUMIF(A2:A100,\"الرياض\",D2:D100)",
+   "=COUNTIF(A2:A100,\"الرياض\") بتعد الصفوف اللي فيها الرياض.",
+   "شروط رقمية: =COUNTIF(D2:D100,\">5000\") — الشرط بين تنصيص.",
+   "أكتر من شرط: =SUMIFS(D2:D100,A2:A100,\"الرياض\",C2:C100,\"مدفوع\")",
+   "لو الشرط من خلية: =SUMIF(A2:A100,F2,D2:D100) عشان تغيّر المدينة من غير ما تعدل الصيغة."
+  ],
+  "tip": "SUMIFS بتتكتب بترتيب مختلف عن SUMIF: مدى الجمع الأول، وبعدين كل شرط بمداه.",
+  "tipl": "SUMIFS puts the sum range first, then each criteria range and criteria.",
+  "task": {
+   "q": "اجمع مبيعات فرع الرياض وعدد فواتيره، وبعدها مبيعات الرياض المدفوعة فقط.",
+   "qe": "Sum Riyadh sales, count its invoices, then sum only paid Riyadh invoices."
+  }
+ },
+ {
+  "id": "e5",
+  "grp": "excel",
+  "ic": "🔎",
+  "title": "VLOOKUP وXLOOKUP: ربط الجداول",
+  "titlee": "VLOOKUP and XLOOKUP",
+  "mins": 8,
+  "goal": "تجيب بيانات عميل أو سعر صنف من جدول تاني بدل البحث بإيدك.",
+  "goale": "Pull customer or price data from another table instead of searching by hand.",
+  "steps": [
+   "VLOOKUP: =VLOOKUP(القيمة اللي بتدور عليها؛ الجدول؛ رقم العمود؛ 0) — الصفر معناها مطابقة تامة.",
+   "مثال: =VLOOKUP(A2,الأسعار!$A$2:$C$50,3,0) بتجيب العمود الثالث من جدول الأسعار.",
+   "شرط VLOOKUP: القيمة المدوّر عليها لازم تكون في أول عمود من الجدول، والأفضل ترتب تصاعدي.",
+   "لو مش لاقي القيمة هتطلع #N/A — لفّها بـIFERROR: =IFERROR(VLOOKUP(...),\"غير موجود\")",
+   "XLOOKUP أحدث وأسهل: =XLOOKUP(A2,الأسعار!$A$2:$A$50,الأسعار!$C$2:$C$50,\"غير موجود\") — بتدور في أي عمود وترجع أي عمود."
+  ],
+  "tip": "ثبّت مدى الجدول بـ$ قبل ما تسحب الصيغة لتحت، وإلا المدى بيتحرك وتطلع نتايج غلط.",
+  "tipl": "Lock the lookup range with $ before dragging the formula down.",
+  "task": {
+   "q": "في الملف التدريبي: هات سعر كل صنف من ورقة «الأسعار» باستخدام VLOOKUP، وبعدها جرّب XLOOKUP.",
+   "qe": "Bring each item price from the Prices sheet with VLOOKUP, then try XLOOKUP."
+  }
+ },
+ {
+  "id": "e6",
+  "grp": "excel",
+  "ic": "🧩",
+  "title": "الجداول المحورية Pivot Tables",
+  "titlee": "Pivot tables",
+  "mins": 9,
+  "goal": "تلخص آلاف الصفوف في جدول واحد في دقيقة: مبيعات كل فرع، لكل شهر، لكل مندوب.",
+  "goale": "Summarize thousands of rows into one table in a minute: sales by branch, month, rep.",
+  "steps": [
+   "علّم أي خلية جوه البيانات ← إدراج ← جدول محوري ← موافق. متسيبش صفوف أو أعمدة فاضية جوه البيانات.",
+   "اسحب «الفرع» لمنطقة الصفوف، و«المبيعات» لمنطقة القيم.",
+   "لو القيم طلعت Count بدل Sum: كليك يمين على القيمة ← إعدادات الحقل ← Sum.",
+   "اسحب «الشهر» لمنطقة الأعمدة، أو «المندوب» لمنطقة التصفية للفلترة السريعة.",
+   "التنسيق: تصميم ← التخطيط الكلاسيكي، وشيل الأزرار لو مش محتاجها. التحديث: كليك يمين ← تحديث."
+  ],
+  "tip": "الجدول المحوري مش بيتحدث لوحده لما البيانات تتغير — دوس تحديث.",
+  "tipl": "Refresh the pivot after the source data changes.",
+  "task": {
+   "q": "اعمل جدول محوري: المبيعات حسب الفرع في الصفوف والشهر في الأعمدة، وبعدها فلتر على مندوب واحد.",
+   "qe": "Pivot sales by branch (rows) and month (columns), then filter one rep."
+  }
+ },
+ {
+  "id": "e7",
+  "grp": "excel",
+  "ic": "🖨️",
+  "title": "الطباعة والتنسيق النهائي",
+  "titlee": "Printing and final formatting",
+  "mins": 6,
+  "goal": "تطبع ورقة عريضة على صفحة واحدة من غير أعمدة مقطوعة أو رؤوس ضايعة.",
+  "goale": "Print a wide sheet on one page with no cut columns or missing headers.",
+  "steps": [
+   "تخطيط الصفحة ← الهوامش ← ضيق، والاتجاه أفقي للجداول العريضة.",
+   "منطقة الطباعة: علّم الجدول ← تخطيط الصفحة ← منطقة الطباعة ← تعيين منطقة الطباعة.",
+   "تكرار الرؤوس: تخطيط الصفحة ← طباعة العناوين ← صفوف متكررة ← اختار الصف الأول.",
+   "احتواء الصفحة: عرض ← ملاءمة كل الأعمدة في صفحة واحدة (Fit All Columns on One Page).",
+   "قبل الطباعة استخدم Ctrl+P وشوف المعاينة، وأضف رأس/تذييل فيه اسم التقرير والتاريخ."
+  ],
+  "tip": "لو الصفحة بقت صغيرة جدًا، استخدم Fit to 1 page wide بدل تصغير الخط.",
+  "tipl": "Use 'fit to 1 page wide' instead of shrinking the font.",
+  "task": {
+   "q": "اضبط ورقة البيانات للطباعة: أفقي، هوامش ضيقة، صف الرأس متكرر، وكل الأعمدة في صفحة واحدة.",
+   "qe": "Set landscape, narrow margins, repeated header row, all columns on one page."
+  }
+ }
+]

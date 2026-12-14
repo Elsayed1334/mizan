@@ -579,3 +579,39 @@ function renderCareer(){
       'نظام ERP واحد على الأقل: SAP أو Oracle أو Odoo.',
       'إنجليزية مهنية: معظم الإعلانات الجيدة تشترطها — ابدأ بمصطلحات «قاموس المحاسب» هنا في التطبيق.']);
 }
+
+/* ---------- الوورد والإكسل ---------- */
+let OFFICE=null;
+async function loadOffice(){
+  if(!OFFICE) OFFICE=await (await fetch('data/office.json')).json();
+  return OFFICE;
+}
+function officeCard(o){
+  return '<div class="topic-item" data-lesson="'+o.id+'">'+
+    '<div class="topic-num">'+o.ic+'</div>'+
+    '<div class="topic-name">'+pick(o,'title')+'</div>'+
+    '<div class="topic-meta">'+num(o.mins)+T(' دقايق',' min')+'</div></div>';
+}
+async function buildOffice(){
+  const L=await loadOffice();
+  $('#officeWord').innerHTML=L.filter(o=>o.grp==='word').map(officeCard).join('');
+  $('#officeExcel').innerHTML=L.filter(o=>o.grp==='excel').map(officeCard).join('');
+  $$('[data-lesson]').forEach(el=>el.onclick=()=>openLesson(el.dataset.lesson));
+}
+async function openLesson(id){
+  const L=await loadOffice();
+  const o=L.find(x=>x.id===id); if(!o)return;
+  $('#olTitle').textContent=pick(o,'title');
+  let h='<div class="card"><p class="muted" style="margin:0 0 8px">'+T('الهدف: ','Goal: ')+pick(o,'goal')+'</p>';
+  h+='<ol style="margin:8px 18px 0 0;padding:0">'+o.steps.map(x=>'<li style="margin:6px 0">'+x+'</li>').join('')+'</ol>';
+  if(o.tip) h+='<p class="muted" style="margin:12px 0 0">💡 '+o.tip+'</p>';
+  h+='</div>';
+  h+='<div class="card" style="margin-top:12px"><div class="card-title">'+T('تمرين','Exercise')+'</div><p style="margin:8px 0 0">'+pick(o.task,'q')+'</p></div>';
+  h+='<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><a class="btn" href="files/office-practice.xlsx" download style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center">⬇ الملف التدريبي</a><button class="btn ghost" id="olDone">'+T('رجوع للدروس','Back to lessons')+'</button></div>';
+  $('#olBody').innerHTML=h;
+  const b=$('#olDone'); if(b)b.onclick=()=>{show('office');buildOffice()};
+  show('officeLesson');
+}
+$('#goOffice').onclick=()=>{show('office');buildOffice()};
+$('#officeBack').onclick=()=>show('home');
+$('#olBack').onclick=()=>{show('office');buildOffice()};

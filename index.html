@@ -45,6 +45,7 @@
       <div class="card home-tile" id="goDict"><span class="ht-ic">📖</span><div class="ht-t">قاموس المحاسب</div><div class="ht-s">أهم المصطلحات عربي - إنجليزي</div></div>
       <div class="card home-tile" id="goSupport"><span class="ht-ic">⭐</span><div class="ht-t">دعم التطبيق</div><div class="ht-s">التطبيق مجاني — دعمك تطوعي</div></div>
       <div class="card home-tile" id="goCommunity"><span class="ht-ic">💬</span><div class="ht-t">مجتمع المحاسبين</div><div class="ht-s">شات وأسئلة ولوحة وظائف</div></div>
+      <div class="card home-tile" id="goOffice"><span class="ht-ic">🧑‍💻</span><div class="ht-t">الوورد والإكسل</div><div class="ht-s">دروس قصيرة عملية + تمارين وملف تدريبي</div></div>
       <div class="card home-tile" id="goCourses"><span class="ht-ic">🎓</span><div class="ht-t">دورات مجانية</div><div class="ht-s">كورسات محققة بروابط مباشرة</div></div>
       <div class="card home-tile" id="goCareer"><span class="ht-ic">💼</span><div class="ht-t">كيف تحصل على وظيفة</div><div class="ht-s">خطوات عملية للمحاسب</div></div>
     </div>
@@ -92,6 +93,36 @@
   </section>
 
   <!-- دعم التطبيق -->
+
+  <!-- الوورد والإكسل -->
+  <section class="view" id="view-office">
+    <div class="reader-head">
+      <button class="btn ghost" id="officeBack">‹ الرئيسية</button>
+      <div class="reader-title">الوورد والإكسل</div>
+    </div>
+    <p class="muted">دروس قصيرة عملية في Word وExcel، كل درس فيه خطوات تمشي عليها وتمرين تطبيقي. ومعاهم ملف تدريبي تحمّله وتشتغل عليه.</p>
+    <div class="card">
+      <div class="card-title">الملف التدريبي</div>
+      <p class="muted" style="margin:6px 0 10px">ملف إكسل فيه بيانات ٢٤ فاتورة + ورقة أسعار + ٨ تمارين + ورقة حلول، وملف وورد فيه مستند خام عشان تتدرّب على التنسيق.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="files/office-practice.xlsx" download style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center">⬇ ملف الإكسل</a>
+        <a class="btn ghost" href="files/office-practice.docx" download style="text-decoration:none;display:inline-flex;align-items:center;justify-content:center">⬇ ملف الوورد</a>
+      </div>
+    </div>
+    <div class="card-title sect">دروس الوورد</div>
+    <div id="officeWord"></div>
+    <div class="card-title sect">دروس الإكسل</div>
+    <div id="officeExcel"></div>
+  </section>
+
+  <section class="view" id="view-officeLesson">
+    <div class="reader-head">
+      <button class="btn ghost" id="olBack">‹ الدروس</button>
+      <div class="reader-title" id="olTitle">درس</div>
+    </div>
+    <div id="olBody"></div>
+  </section>
+
   <section class="view" id="view-support">
     <div class="reader-head">
       <button class="btn ghost" id="supBack">‹ الرئيسية</button>
@@ -251,7 +282,7 @@
 <script src="vendor/firebase-app-compat.js" defer></script>
 <script src="vendor/firebase-auth-compat.js" defer></script>
 <script src="vendor/firebase-firestore-compat.js" defer></script>
-<script src="app.js?v=7"></script>
+<script src="app.js?v=8"></script>
 <script src="cvlib.js?v=2"></script>
 <script src="extras.js?v=4"></script>
 </body>
