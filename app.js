@@ -564,28 +564,28 @@ function renderCourses(){
 $('#goCareer').onclick=()=>{show('career');renderCareer()};
 $('#carBack').onclick=()=>show('home');
 function renderCareer(){
-  const sites=[['LinkedIn','https://www.linkedin.com/'],['Indeed','https://www.indeed.com/'],['Bayt (بيت.كوم)','https://www.bayt.com/'],['Wuzzuf (وظف)','https://wuzzuf.net/'],['Tanqeeb (تنقيب)','https://tanqeeb.com/']];
+  const sites=[['LinkedIn','https://www.linkedin.com/'],['Indeed','https://www.indeed.com/'],[LANG==='en'?'Bayt':'Bayt (بيت.كوم)','https://www.bayt.com/'],[LANG==='en'?'Wuzzuf':'Wuzzuf (وظف)','https://wuzzuf.net/'],[LANG==='en'?'Tanqeeb':'Tanqeeb (تنقيب)','https://tanqeeb.com/']];
   const sec=(t,body)=>'<div class="card" style="padding:12px;margin:8px 0"><div class="card-title" style="font-size:15px">'+t+'</div>'+(Array.isArray(body)?'<ul style="margin:4px 0;padding-right:18px">'+body.map(i=>'<li style="margin:5px 0">'+i+'</li>').join('')+'</ul>':body)+'</div>';
   $('#carBody').innerHTML=
-    sec('١) جهّز سيرة ذاتية قوية',[
-      'صفحة واحدة تكفي في أول مشوارك، ورتّبها: بيانات التواصل، ملخص مهني، التعليم، الخبرات أو التدريب، المهارات، الشهادات.',
-      'اكتب إنجازات بأرقام: «أعددت إقرارات ضريبية لعشرين عميلًا» أقوى من «مسؤول عن الإقرارات».',
-      'احفظها PDF نظيفًا باسم واضح مثل: Name-Accountant-CV.pdf.'])
-   +sec('٢) شهادات ترفع فرصك',[
-      'CMA (المحاسب الإداري المعتمد): الأكثر طلبًا في مصر والخليج.',
-      'دبلومة IFRS من ACCA: ميزة قوية لوظائف القوائم والشركات المدرجة.',
-      'CPA: الأقوى لمن يستهدف الشركات الكبرى أو العمل بأمريكا.',
-      'ابدأ الآن مجانًا: قسم «دورات مجانية» هنا في التطبيق.'])
-   +sec('٣) فين تدور على وظائف',
-      '<div>'+sites.map(s=>'<a class="btn ghost" href="'+s[1]+'" target="_blank" rel="noopener" style="display:inline-block;margin:3px;text-decoration:none;padding:8px 12px">'+s[0]+' ↗</a>').join('')+'</div><p class="muted" style="margin:8px 0 0">فعّل تنبيهات الوظائف بكلمة «محاسب» ومدينتك، وقدّم كل يوم — الانتظام أهم من الكم في يوم واحد. وأعلن في لوحة «وظائف» بمجتمعنا أنك تبحث عن عمل.</p>')
-   +sec('٤) استعد للمقابلة',[
-      'راجع أساسياتك: القيود، التسويات، الإقرارات الضريبية، ومعايير IFRS الشائعة — اختبر نفسك هنا في ميزان قبل المقابلة.',
-      'تدرّب على إجابة «حدثني عن نفسك» في دقيقة واحدة بالعربي وبالإنجليزي.',
-      'اسأل في النهاية سؤالًا ذكيًا مثل: «ما نظام ERP المستخدم لديكم؟» — يترك انطباعًا احترافيًا.'])
-   +sec('٥) مهارات تفرق فعلًا',[
-      'Excel متقدم: XLOOKUP وPivot Tables وPower Query.',
-      'نظام ERP واحد على الأقل: SAP أو Oracle أو Odoo.',
-      'إنجليزية مهنية: معظم الإعلانات الجيدة تشترطها — ابدأ بمصطلحات «قاموس المحاسب» هنا في التطبيق.']);
+    sec(T('١) جهّز سيرة ذاتية قوية','1) Build a strong CV'),[
+      T('صفحة واحدة تكفي في أول مشوارك، ورتّبها: بيانات التواصل، ملخص مهني، التعليم، الخبرات أو التدريب، المهارات، الشهادات.','One page is enough to start: contact details, a professional summary, education, experience or training, skills and certificates.'),
+      T('اكتب إنجازات بأرقام: «أعددت إقرارات ضريبية لعشرين عميلًا» أقوى من «مسؤول عن الإقرارات».','Write achievements with numbers: "prepared tax returns for twenty clients" is stronger than "responsible for returns".'),
+      T('احفظها PDF نظيفًا باسم واضح مثل: Name-Accountant-CV.pdf.','Save it as a clean PDF with a clear name, such as Name-Accountant-CV.pdf.')])
+   +sec(T('٢) شهادات ترفع فرصك','2) Certificates that raise your chances'),[
+      T('CMA (المحاسب الإداري المعتمد): الأكثر طلبًا في مصر والخليج.','CMA (Certified Management Accountant): the most requested in Egypt and the Gulf.'),
+      T('دبلومة IFRS من ACCA: ميزة قوية لوظائف القوائم والشركات المدرجة.','The ACCA IFRS diploma: a strong advantage for financial-reporting roles and listed companies.'),
+      T('CPA: الأقوى لمن يستهدف الشركات الكبرى أو العمل بأمريكا.','CPA: the strongest for big companies or working in the US.'),
+      T('ابدأ الآن مجانًا: قسم «دورات مجانية» هنا في التطبيق.','Start for free now: the free courses section here in the app.')])
+   +sec(T('٣) فين تدور على وظائف','3) Where to look for jobs'),
+      '<div>'+sites.map(s=>'<a class="btn ghost" href="'+s[1]+'" target="_blank" rel="noopener" style="display:inline-block;margin:3px;text-decoration:none;padding:8px 12px">'+s[0]+' ↗</a>').join('')+'</div><p class="muted" style="margin:8px 0 0">'+(LANG==='en'?"Turn on job alerts for the word 'accountant' and your city, and apply every day. Consistency beats volume. You can also post in the jobs board in our community that you are looking for work.":"فعّل تنبيهات الوظائف بكلمة «محاسب» ومدينتك، وقدّم كل يوم — الانتظام أهم من الكم في يوم واحد. وأعلن في لوحة «وظائف» بمجتمعنا أنك تبحث عن عمل.")+'</p>')
+   +sec(T('٤) استعد للمقابلة','4) Prepare for the interview'),[
+      T('راجع أساسياتك: القيود، التسويات، الإقرارات الضريبية، ومعايير IFRS الشائعة — اختبر نفسك هنا في ميزان قبل المقابلة.','Review your basics: journal entries, adjustments, tax returns and the common IFRS standards. Test yourself here in Mizan before the interview.'),
+      T('تدرّب على إجابة «حدثني عن نفسك» في دقيقة واحدة بالعربي وبالإنجليزي.','Practise answering "tell me about yourself" in one minute, in both Arabic and English.'),
+      T('اسأل في النهاية سؤالًا ذكيًا مثل: «ما نظام ERP المستخدم لديكم؟» — يترك انطباعًا احترافيًا.','End with a smart question such as "which ERP do you use?" It leaves a professional impression.')])
+   +sec(T('٥) مهارات تفرق فعلًا','5) Skills that make a difference'),[
+      T('Excel متقدم: XLOOKUP وPivot Tables وPower Query.','Advanced Excel: XLOOKUP, Pivot Tables and Power Query.'),
+      T('نظام ERP واحد على الأقل: SAP أو Oracle أو Odoo.','At least one ERP: SAP, Oracle or Odoo.'),
+      T('إنجليزية مهنية: معظم الإعلانات الجيدة تشترطها — ابدأ بمصطلحات «قاموس المحاسب» هنا في التطبيق.','Professional English: most good adverts require it. Start with the terms in the accountant\'s glossary here in the app.')]);
 }
 
 /* ---------- الوورد والإكسل ---------- */
