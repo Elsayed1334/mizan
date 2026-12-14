@@ -31,7 +31,7 @@
   <div class="brand">
     <img src="img/icon-192.png" alt="ميزان" class="brand-logo">
     <div>
-      <div class="brand-name">ميزان</div>
+      <div class="brand-name" data-ar="ميزان" data-en="Mizan">ميزان</div>
       <div class="brand-sub" id="brandSub">اختبارات محاسبية</div>
     </div>
   </div>
@@ -128,7 +128,7 @@
   <section class="view" id="view-officeLesson">
     <div class="reader-head">
       <button class="btn ghost" id="olBack" data-ar="‹ الدروس" data-en="‹ Lessons">‹ الدروس</button>
-      <div class="reader-title" id="olTitle">درس</div>
+      <div class="reader-title" id="olTitle" data-ar="درس" data-en="Lesson">درس</div>
     </div>
     <div id="olBody"></div>
   </section>
@@ -158,11 +158,11 @@
       <div class="auth-err" id="cmGateErr"></div>
     </div>
     <div id="cmMain" style="display:none">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px"><span id="cmWho" class="muted" style="margin:0"></span><button class="btn ghost" id="cmOut" style="white-space:nowrap;padding:6px 10px">تغيير الاسم</button></div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px"><span id="cmWho" class="muted" style="margin:0"></span><button class="btn ghost" id="cmOut" data-ar="تغيير الاسم" data-en="Change name" style="white-space:nowrap;padding:6px 10px">تغيير الاسم</button></div>
       <div class="note-tabs">
-        <button class="note-tab active" data-mtab="chat">💬 الشات</button>
-        <button class="note-tab" data-mtab="qa">❓ أسئلة</button>
-        <button class="note-tab" data-mtab="jobs">💼 وظائف</button>
+        <button class="note-tab active" data-mtab="chat" data-ar="💬 الشات" data-en="💬 Chat">💬 الشات</button>
+        <button class="note-tab" data-mtab="qa" data-ar="❓ أسئلة" data-en="❓ Questions">❓ أسئلة</button>
+        <button class="note-tab" data-mtab="jobs" data-ar="💼 وظائف" data-en="💼 Jobs">💼 وظائف</button>
       </div>
       <div id="mTabChat">
         <div id="mChatList" class="card" style="max-height:380px;overflow:auto;padding:10px;margin-top:10px"></div>
@@ -172,7 +172,7 @@
       <div id="mTabQA" style="display:none">
         <div id="mQaMain">
           <textarea id="mQaText" maxlength="600" rows="3" placeholder="اكتب سؤالًا محاسبيًا واضحًا…" style="margin-top:8px"></textarea>
-          <button class="btn" id="mQaAsk" style="margin-top:8px">انشر السؤال</button>
+          <button class="btn" id="mQaAsk" data-ar="انشر السؤال" data-en="Post the question" style="margin-top:8px">انشر السؤال</button>
           <div id="mQaList" style="margin-top:10px"></div>
         </div>
         <div id="mQaDetail" style="display:none">
@@ -225,7 +225,7 @@
   <!-- الدخول -->
   <section class="view" id="view-auth">
     <div class="card auth-card">
-      <div class="auth-logo">ميزان</div>
+      <div class="auth-logo" data-ar="ميزان" data-en="Mizan">ميزان</div>
       <div class="auth-sub" id="authSub">اختبر وطوّر مهاراتك المحاسبية</div>
       <div id="authStep1">
         <button class="btn" id="authGuest">الدخول كضيف</button>
