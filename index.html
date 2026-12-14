@@ -164,7 +164,7 @@
       <div id="mTabChat">
         <div id="mChatList" class="card" style="max-height:380px;overflow:auto;padding:10px;margin-top:10px"></div>
         <textarea id="mChatText" maxlength="500" rows="2" placeholder="اكتب رسالتك…" style="margin-top:8px"></textarea>
-        <button class="btn" id="mChatSend" style="margin-top:8px">إرسال</button>
+        <button class="btn" id="mChatSend" data-ar="إرسال" data-en="Send" style="margin-top:8px">إرسال</button>
       </div>
       <div id="mTabQA" style="display:none">
         <div id="mQaMain">
@@ -173,20 +173,20 @@
           <div id="mQaList" style="margin-top:10px"></div>
         </div>
         <div id="mQaDetail" style="display:none">
-          <button class="btn ghost" id="mQaBack" style="margin:8px 0">‹ رجوع للأسئلة</button>
+          <button class="btn ghost" id="mQaBack" data-ar="‹ رجوع للأسئلة" data-en="‹ Back to questions" style="margin:8px 0">‹ رجوع للأسئلة</button>
           <div id="mQaBody"></div>
           <textarea id="mQaAnsText" maxlength="600" rows="3" placeholder="اكتب ردك…" style="margin-top:8px"></textarea>
-          <button class="btn" id="mQaAnsSend" style="margin-top:8px">إرسال الرد</button>
+          <button class="btn" id="mQaAnsSend" data-ar="إرسال الرد" data-en="Send reply" style="margin-top:8px">إرسال الرد</button>
         </div>
       </div>
       <div id="mTabJobs" style="display:none">
         <div class="card" style="margin-top:10px">
-          <select id="mJobKind"><option value="offer">أعرض وظيفة محاسبية</option><option value="seek">أبحث عن وظيفة</option></select>
+          <select id="mJobKind"><option value="offer" data-ar="أعرض وظيفة محاسبية" data-en="I am offering a job">أعرض وظيفة محاسبية</option><option value="seek" data-ar="أبحث عن وظيفة" data-en="I am looking for a job">أبحث عن وظيفة</option></select>
           <input type="text" id="mJobTitle" maxlength="60" placeholder="المسمى (مثال: محاسب عام)" style="margin-top:8px">
           <input type="text" id="mJobCity" maxlength="40" placeholder="المدينة" style="margin-top:8px">
           <input type="text" id="mJobContact" maxlength="60" placeholder="وسيلة التواصل (جوال/بريد)" style="margin-top:8px">
           <textarea id="mJobText" maxlength="600" rows="3" placeholder="تفاصيل: المهام، الخبرة المطلوبة، الراتب…" style="margin-top:8px"></textarea>
-          <button class="btn" id="mJobAdd" style="margin-top:8px">انشر</button>
+          <button class="btn" id="mJobAdd" data-ar="انشر" data-en="Post" style="margin-top:8px">انشر</button>
         </div>
         <div class="note-tabs" style="margin-top:4px">
           <button class="note-tab active" data-mjf="all">الكل</button>
@@ -231,7 +231,7 @@
           <span id="authFieldLbl">سجّل ببريدك الإلكتروني لحفظ تقدمك بحسابك</span>
           <input type="email" id="authEmail" placeholder="name@email.com" dir="ltr" style="text-align:left">
         </div>
-        <button class="btn" id="authSend">إرسال كود التحقق</button>
+        <button class="btn" id="authSend" data-ar="إرسال كود التحقق" data-en="Send verification code">إرسال كود التحقق</button>
         <div class="auth-err" id="authErr1"></div>
       </div>
       <div id="authStep2" style="display:none">

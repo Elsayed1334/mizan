@@ -443,7 +443,7 @@ function cmOpen(){
 }
 $('#cmEnter').onclick=async()=>{
   const n=$('#cmName').value.trim().slice(0,30);
-  if(!n){$('#cmGateErr').textContent='اكتب الاسم أولًا';return}
+  if(!n){$('#cmGateErr').textContent=T('اكتب الاسم أولًا','Type your name first');return}
   $('#cmGateErr').textContent='';
   if(!mInit()){$('#cmGateErr').textContent='المجتمع يحتاج اتصالًا بالإنترنت.';return}
   try{await mauth.signInAnonymously();LS('mz_cm_name',n);enterCm(n);}catch(e){$('#cmGateErr').textContent='تعذر الدخول، حاول مرة أخرى.';}
