@@ -545,19 +545,19 @@ $('#mJobAdd').onclick=async()=>{
 
 /* ---------- دورات مجانية ---------- */
 const COURSES=[
-  {t:'المحاسبة والإدارة المالية (AFM101)',p:'إدراك',lang:'عربي',note:'مساق عربي كامل للمبتدئين من منصة إدراك',u:'https://courses.edraak.org/courses/course-v1:edraak+AFM101+T4_2019/course/'},
-  {t:'كورس محاسبة مالية (سلسلة فيديوهات)',p:'يوتيوب',lang:'عربي',note:'شرح عربي عملي من الأساسيات — ابدأ من الجزء الأول وأكمل السلسلة',u:'https://www.youtube.com/watch?v=A7M2AwuPdOI'},
-  {t:'Financial Accounting Fundamentals',p:'Coursera — University of Virginia (Darden)',lang:'English',note:'مجاني للمشاهدة (Audit)؛ الشهادة المدفوعة اختيارية',u:'https://www.coursera.org/learn/uva-darden-financial-accounting'},
-  {t:'Introduction to Bookkeeping',p:'edX — ACCA-X',lang:'English',note:'من ACCA العالمية؛ مجاني للمشاهدة (Audit)',u:'https://www.edx.org/learn/bookkeeping/acca-introduction-to-bookkeeping'},
-  {t:'Financial Accounting (BUS103)',p:'Saylor Academy',lang:'English',note:'مجاني بالكامل مع شهادة مجانية بعد اجتياز الامتحان',u:'https://learn.saylor.org/course/bus103'},
-  {t:'Accounting Fundamentals',p:'Corporate Finance Institute',lang:'English',note:'كورس مجاني من CFI مع شهادة إتمام',u:'https://corporatefinanceinstitute.com/course/learn-accounting-fundamentals-corporate-finance/'},
-  {t:'Accounting Courses',p:'Alison',lang:'English',note:'مجموعة كورسات مجانية في المحاسبة والقيود والقوائم',u:'https://alison.com/tag/accounting'},
-  {t:'AccountingCoach',p:'AccountingCoach',lang:'English',note:'شروحات وتمارين مجانية تغطي كل موضوعات المحاسبة',u:'https://www.accountingcoach.com/'},
+  {t:'المحاسبة والإدارة المالية (AFM101)',tE:'Accounting and financial management (AFM101)',p:'إدراك',pE:'Edraak',lang:'عربي',note:'مساق عربي كامل للمبتدئين من منصة إدراك',noteE:'A complete Arabic course for beginners from the Edraak platform',u:'https://courses.edraak.org/courses/course-v1:edraak+AFM101+T4_2019/course/'},
+  {t:'كورس محاسبة مالية (سلسلة فيديوهات)',tE:'Financial accounting course (video series)',p:'يوتيوب',pE:'YouTube',lang:'عربي',note:'شرح عربي عملي من الأساسيات — ابدأ من الجزء الأول وأكمل السلسلة',noteE:'Practical Arabic explanation from the basics; start with part one and follow the series',u:'https://www.youtube.com/watch?v=A7M2AwuPdOI'},
+  {t:'Financial Accounting Fundamentals',p:'Coursera — University of Virginia (Darden)',lang:'English',note:'مجاني للمشاهدة (Audit)؛ الشهادة المدفوعة اختيارية',noteE:'Free to audit; the certificate is paid and optional',u:'https://www.coursera.org/learn/uva-darden-financial-accounting'},
+  {t:'Introduction to Bookkeeping',p:'edX — ACCA-X',lang:'English',note:'من ACCA العالمية؛ مجاني للمشاهدة (Audit)',noteE:'From ACCA; free to audit',u:'https://www.edx.org/learn/bookkeeping/acca-introduction-to-bookkeeping'},
+  {t:'Financial Accounting (BUS103)',p:'Saylor Academy',lang:'English',note:'مجاني بالكامل مع شهادة مجانية بعد اجتياز الامتحان',noteE:'Completely free, with a free certificate after passing the exam',u:'https://learn.saylor.org/course/bus103'},
+  {t:'Accounting Fundamentals',p:'Corporate Finance Institute',lang:'English',note:'كورس مجاني من CFI مع شهادة إتمام',noteE:'A free course from CFI with a certificate of completion',u:'https://corporatefinanceinstitute.com/course/learn-accounting-fundamentals-corporate-finance/'},
+  {t:'Accounting Courses',p:'Alison',lang:'English',note:'مجموعة كورسات مجانية في المحاسبة والقيود والقوائم',noteE:'A set of free courses on accounting, journal entries and statements',u:'https://alison.com/tag/accounting'},
+  {t:'AccountingCoach',p:'AccountingCoach',lang:'English',note:'شروحات وتمارين مجانية تغطي كل موضوعات المحاسبة',noteE:'Free explanations and exercises covering every accounting topic',u:'https://www.accountingcoach.com/'},
 ];
 $('#goCourses').onclick=()=>{show('courses');renderCourses()};
 $('#crsBack').onclick=()=>show('home');
 function renderCourses(){
-  $('#crsList').innerHTML=COURSES.map(c=>'<div class="card" style="padding:12px;margin:8px 0"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b>'+mEsc(c.t)+'</b><span class="badge">'+c.lang+'</span></div><div class="muted" style="margin:6px 0">'+mEsc(c.p)+' — '+mEsc(c.note)+'</div><a class="btn" href="'+c.u+'" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none;margin-top:2px">افتح الدورة ↗</a></div>').join('');
+  $('#crsList').innerHTML=COURSES.map(c=>'<div class="card" style="padding:12px;margin:8px 0"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b>'+mEsc(LANG==='en'&&c.tE?c.tE:c.t)+'</b><span class="badge">'+c.lang+'</span></div><div class="muted" style="margin:6px 0">'+mEsc(LANG==='en'&&c.pE?c.pE:c.p)+' — '+mEsc(LANG==='en'&&c.noteE?c.noteE:c.note)+'</div><a class="btn" href="'+c.u+'" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none;margin-top:2px">'+T('افتح الدورة ↗','Open the course ↗')+'</a></div>').join('');
 }
 
 /* ---------- كيف تحصل على وظيفة ---------- */
