@@ -74,7 +74,7 @@
     'padding:7px 13px;font:600 13px/1 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;cursor:pointer;flex:0 0 auto;',
     'white-space:nowrap;margin-inline-end:auto;order:-1;box-shadow:none}',
     '.mz-navbtn:hover{filter:brightness(1.08)}',
-    '.mz-navbtn b{display:inline-block;width:7px;height:7px;border-radius:50%;background:#3FBF7F;flex:0 0 auto}',
+    '.mz-navbtn svg{flex:0 0 auto}',
     '.mz-navbtn.mz-float{position:fixed;left:12px;top:12px;z-index:9000;box-shadow:0 6px 18px rgba(15,23,42,.25)}',
     '.mz-panel{position:fixed;z-index:9001;width:370px;max-width:calc(100vw - 16px);height:480px;max-height:calc(100vh - 120px);',
     'background:#fff;border:1px solid #E3E0D5;border-radius:16px;box-shadow:0 18px 50px rgba(15,23,42,.24);display:none;flex-direction:column;overflow:hidden;direction:inherit}',
@@ -269,7 +269,7 @@
     fab.type = 'button';
     fab.className = 'mz-navbtn';
     fab.setAttribute('aria-label', T.title);
-    fab.innerHTML = '<b></b><span>' + esc(T.btn || T.fab) + '</span>';
+    fab.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 9 9 0 0 1-3.8-.8L3 21l1.8-5.2A8.4 8.4 0 0 1 12.5 3 8.4 8.4 0 0 1 21 11.5z"/></svg><span>' + esc(T.btn || T.fab) + '</span>';
     var host = null;
     var sels = ['.xnet', '.xnet-row', '#xnet', '.site-nav', '.mainnav', 'header nav', 'nav', 'header .wrap', 'header', '.topbar', '.navbar'];
     for (var si = 0; si < sels.length && !host; si++) {
