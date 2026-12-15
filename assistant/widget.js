@@ -353,6 +353,11 @@
     loadIndex(function () {
       var hits = search(text, 3);
       var ctx = hits.map(function (h) { return { t: (h.g ? h.g + ' — ' : '') + (h.t || ''), u: h.u, x: h.x }; });
+      if (PAGES && PAGES.length) {
+        ctx.unshift({ t: (EN ? 'Pages that exist on this site' : 'صفحات الموقع الموجودة'),
+          u: '',
+          x: (EN ? 'Allowed links only: ' : 'اللينكات المسموحة بس: ') + PAGES.slice(0, 32).join(' , ') });
+      }
       var hist = msgs.slice(-7, -1).map(function (m) { return { role: m.role === 'user' ? 'user' : 'model', text: m.text }; });
 
       var done = function (answer, local, src) {
