@@ -114,14 +114,20 @@
   function esc(s) {
     return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
+  var PAGES = null;
+  function pageOk(u) {
+    if (!PAGES) return false;
+    u = String(u || '').replace(/^\.\//, '').replace(/^\//, '');
+    return PAGES.indexOf(u) >= 0;
+  }
   function linkify(s) {
     var h = esc(s);
     h = h.replace(/\[([^\]\n]{1,80})\]\(((?:[\w\-]+\/)*[\w\-]+\.html)\)/g, function (m, txt, href) {
-      return '<a href="' + BASE + href + '">' + txt + '</a>';
+      return pageOk(href) ? '<a href="' + BASE + href + '">' + txt + '</a>' : txt;
     });
     h = h.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
     h = h.replace(/(^|[\s(])((?:[\w\-]+\/)*[\w\-]+\.html)(?=[\s).,،؛:]|$)/g, function (m, p1, p2) {
-      return p1 + '<a href="' + BASE + p2 + '">' + p2 + '</a>';
+      return p1 + (pageOk(p2) ? '<a href="' + BASE + p2 + '">' + p2 + '</a>' : p2);
     });
     h = h.replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, function (m, p1, p2) {
       return p1 + '<a href="' + p2 + '" target="_blank" rel="noopener">' + p2 + '</a>';
@@ -159,6 +165,12 @@
       .then(function (d) {
         if (d && d.items) {
           idx = d;
+          var pu = {}, pl = [];
+          for (var q2 = 0; q2 < d.items.length; q2++) {
+            var uu = d.items[q2].u;
+            if (uu && !pu[uu]) { pu[uu] = 1; pl.push(uu); }
+          }
+          PAGES = pl;
           try { localStorage.setItem(IDX_KEY, JSON.stringify(d)); } catch (e) {}
         }
         cb(idx);
@@ -361,7 +373,7 @@
         }
       };
 
-      var body = JSON.stringify({ q: text, cid: cid(), history: hist, ctx: ctx, site: C.site });
+      var body = JSON.stringify({ q: text, cid: cid(), history: hist, ctx: ctx, site: C.site, pages: (PAGES || []).slice(0, 80) });
       var to = setTimeout(function () { fallback(); }, 25000);
       fetch(C.endpoint, {
         method: 'POST',
@@ -370,7 +382,7 @@
       }).then(function (r) { return r.json(); }).then(function (d) {
         clearTimeout(to);
         if (d && d.ok && d.answer) {
-          var cited = hits.filter(function (h) { return d.answer.indexOf(h.u) >= 0; });
+          var cited = hits.filter(function (h) { return d.answer.indexOf(h.u) >= 0 && pageOk(h.u); });
           var picked = cited.length ? cited : hits.slice(0, 1);
           done(d.answer, false, picked.map(function (h) { return { u: h.u, t: h.t }; }));
         } else if (d && d.error === 'rate_limited') {
