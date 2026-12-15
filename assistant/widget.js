@@ -125,6 +125,12 @@
     return PAGES.indexOf(u) >= 0;
   }
   function linkify(s) {
+    s = String(s || '').replace(/<a\s[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi, function (m, href, txt) {
+      txt = String(txt).replace(/<[^>]*>/g, '').trim();
+      href = String(href).trim();
+      return /^(?:[\w\-]+\/)*[\w\-]+\.html$/.test(href) ? '[' + txt + '](' + href + ')' : txt;
+    });
+    s = s.replace(/<br\s*\/?>/gi, '\n').replace(/<\/?(?:b|strong|i|em|p|div|span|ul|ol|li)\s*>/gi, '');
     var h = esc(s);
     h = h.replace(/\[([^\]\n]{1,80})\]\(((?:[\w\-]+\/)*[\w\-]+\.html)\)/g, function (m, txt, href) {
       return pageOk(href) ? '<a href="' + BASE + href + '">' + txt + '</a>' : txt;
