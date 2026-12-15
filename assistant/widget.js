@@ -168,7 +168,9 @@
           var pu = {}, pl = [];
           for (var q2 = 0; q2 < d.items.length; q2++) {
             var uu = d.items[q2].u;
-            if (uu && !pu[uu]) { pu[uu] = 1; pl.push(uu); }
+            if (!uu || pu[uu]) continue;
+            if (!EN && uu.indexOf('en/') === 0) continue;
+            pu[uu] = 1; pl.push(uu);
           }
           PAGES = pl;
           try { localStorage.setItem(IDX_KEY, JSON.stringify(d)); } catch (e) {}
