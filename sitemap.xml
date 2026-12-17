@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://elsayed1334.github.io/mizan/</loc>
+    <loc>https://mizan.itqan-ifrs.com/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
-    <loc>https://elsayed1334.github.io/mizan/en/</loc>
+    <loc>https://mizan.itqan-ifrs.com/en/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
+  <url><loc>https://mizan.itqan-ifrs.com/verify.html</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>
