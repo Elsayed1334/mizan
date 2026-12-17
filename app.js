@@ -337,7 +337,7 @@ function applyLang(l){
   LANG=l;LS('mizan_lang',l);
   document.documentElement.lang=l;
   document.documentElement.dir=l==='ar'?'rtl':'ltr';
-  document.title=T('ميزان — اختبارات محاسبية','Mizan — Accounting Quizzes');
+  document.title=T('ميزان — اختبارات محاسبية بالعربي والإنجليزي','Mizan — accounting quizzes in Arabic and English');
   $('#langBtn').textContent=l==='ar'?'EN':'عربي';
   document.querySelectorAll('[data-ar][data-en]').forEach(function(el){el.textContent=l==='ar'?el.getAttribute('data-ar'):el.getAttribute('data-en')});
   var xb=document.querySelector('.xnet b'); if(xb) xb.textContent = l==='ar'?'مواقع شبكة إتقان':'Itqan network';
