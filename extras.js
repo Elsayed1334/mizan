@@ -182,7 +182,7 @@ async function viewDaily(){
     box.querySelectorAll('#dqOpts .opt').forEach(b=>{const oi=+b.dataset.ix;b.disabled=true;if(oi===q.a)b.classList.add('correct');else if(oi===ix)b.classList.add('wrong');else b.classList.add('dim')});
     const ex=document.getElementById('dqExp');ex.innerHTML='<b>'+(ix===q.a?T('أحسنت، إجابة صحيحة.','Well done, correct answer.'):T('الإجابة الصحيحة: ','The correct answer: ')+esc(opts[q.a]))+'</b><br>'+esc(pick(q,'exp'));ex.style.display='';
     const sb=document.getElementById('dqShare');sb.style.display='';
-    sb.onclick=()=>{const u='https://elsayed1334.github.io/mizan/';const txt=T('سؤال اليوم من ميزان:\n','Mizan question of the day:\n')+pick(q,'q')+'\n'+u;if(navigator.share)navigator.share({text:txt}).catch(()=>{});else window.open('https://wa.me/?text='+encodeURIComponent(txt),'_blank')};
+    sb.onclick=()=>{const u='https://mizan.itqan-ifrs.com/';const txt=T('سؤال اليوم من ميزان:\n','Mizan question of the day:\n')+pick(q,'q')+'\n'+u;if(navigator.share)navigator.share({text:txt}).catch(()=>{});else window.open('https://wa.me/?text='+encodeURIComponent(txt),'_blank')};
   };
   if(doneToday!=null){reveal(doneToday);return}
   box.querySelectorAll('#dqOpts .opt').forEach(b=>b.onclick=()=>{
